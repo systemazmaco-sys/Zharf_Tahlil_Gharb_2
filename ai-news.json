@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-11-28T14:42:18.747Z",
+  "updated_at": "2026-11-28T23:04:00.964Z",
   "items": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-11-28T20:45:00.000Z",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "title": "کشف راهی عجیب برای ارتباط مخفیانه مدل‌های هوش مصنوعی!",
+      "url": "https://www.zoomit.ir/ai-articles/471976-sandboxed-ai-covert-communication-channel/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-28T20:00:00.000Z",
+      "summary": "پژوهشگران نشان دادند مدل‌های هوش مصنوعی ایزوله‌شده روی سرور پردازشی مشترک می‌توانند از طریق خطاهای محاسباتی ریز پردازنده ارتباط برقرار کنند."
+    },
+    {
+      "title": "ابراز نگرانی عمیق اخترشناسان از برنامه پرتاب یک میلیون ماهواره هوش مصنوعی اسپیس‌ایکس",
+      "url": "https://www.zoomit.ir/space/472071-astronomer-decision-spacex-datacenters/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-28T18:45:00.000Z",
+      "summary": "ماهواره‌های هوش مصنوعی نه‌تنها می‌توانند در پژوهش‌های نجومی اختلال ایجاد کنند، بلکه با تولید زباله‌های مداری برای محیط‌زیست نیز خطرناک خواهند بود."
+    },
+    {
+      "title": "هوش مصنوعی در حمله به زیرساخت برق، آب و مخابرات سوئیس نقش داشت",
+      "url": "https://www.zoomit.ir/ai-articles/471972-switzerland-critical-infrastructure-ai-cyberattacks/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-28T18:00:00.000Z",
+      "summary": "حملات سایبری پیشرفته با عاملیت هوش مصنوعی موفق شدند سامانه‌های زیرساخت حیاتی در سوئیس را هدف نفوذ قرار دهند."
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-11-28T17:46:47.000Z",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "title": "رئیس کمیسیون تحول، نوآوری و بهره‌وری اتاق تهران: بخش خصوصی با تمام توان جلوی پروانه اپراتوری هوش مصنوعی می‌ایستد",
+      "url": "https://digiato.com/iran-technology-news/tehran-chamber-private-sector-opposes-ai-operator-license",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-11-28T14:57:25.000Z",
+      "summary": "به گفته نوربخش این مصوبه ایرادات بسیار زیادی دارد و ممکن است برای بخش خصولتی رانت‌ ایجاد کند. The post رئیس کمیسیون تحول، نوآوری و بهره‌وری اتاق تهران: بخش خصوصی با تمام توان جلوی پروانه اپراتوری هوش مصنوعی می‌ایستد appe"
+    },
     {
       "title": "سیستم نظارت بر محتوا در متا پس از جایگزینی نیروی انسانی با هوش مصنوعی دچار مشکل شده است",
       "url": "https://digiato.com/artificial-intelligence/metas-content-moderation-broken-due-to-ai-reviewers",
@@ -16,46 +64,6 @@
       "lang": "en",
       "published": "2026-11-28T14:00:00.000Z",
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-    },
-    {
-      "title": "معاون وزیر آموزش‌وپرورش: هوش مصنوعی به ۲۰۰ هزار معلم آموزش داده می‌شود",
-      "url": "https://www.zoomit.ir/iran-news/472038-ai-training-for-iranian-teachers/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-28T10:07:26.000Z",
-      "summary": "معاونت آموزش متوسطه وزارت آموزش‌وپرورش از اجرای طرح جامع آموزش هوش مصنوعی برای ۲۰۰ هزار معلم با همکاری دانشگاه شریف خبر داد."
-    },
-    {
-      "title": "هوش مصنوعی حالا می‌تواند گوشی واقعی شما را کنترل کند؛ بدون نیاز به جیلبریک",
-      "url": "https://www.zoomit.ir/ai-articles/471980-phone-harness-ai-agent-smartphone-control/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-28T09:55:00.000Z",
-      "summary": "ابزار متن‌باز Phone Harness به عامل‌های هوش مصنوعی مانند کلاد کد و کدکس اجازه می‌دهد با گوشی واقعی تعامل داشته باشند و وظایف مختلفی انجام دهند."
-    },
-    {
-      "title": "تهدید تازه برای گوگل و آمازون؛ کاربران خریدهایشان را به هوش مصنوعی می‌سپارند",
-      "url": "https://www.zoomit.ir/ai-articles/471961-ai-shopping-agents-ecommerce-advertising-war/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-28T08:55:00.000Z",
-      "summary": "دستیارهای هوش مصنوعی با تغییر عادت‌های خرید کاربران، کسب‌وکار تبلیغاتی گوگل، آمازون و متا را با تهدیدی جدی مواجه کرده‌اند."
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-11-26T20:03:54.000Z",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-11-26T16:00:00.000Z",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
     },
     {
       "title": "AI is straining America’s open records systems",
@@ -88,14 +96,6 @@
       "lang": "en",
       "published": "2026-11-24T00:00:00.000Z",
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-    },
-    {
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-11-23T17:36:08.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be co"
     }
   ]
 }
