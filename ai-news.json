@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-11-29T04:26:55.963Z",
+  "updated_at": "2026-11-29T14:42:28.908Z",
   "items": [
     {
-      "title": "هوش مصنوعی احتمالاً ۱۰ هزار شغل دیگر را در غول نرم‌افزاری آلمان حذف می‌کند",
-      "url": "https://www.zoomit.ir/business/471985-sap-plans-10000-job-cuts/",
+      "title": "ارتش لهستان به هوش مصنوعی آمریکایی مجهز می‌شود؛ همکاری بزرگ با پالانتیر",
+      "url": "https://www.zoomit.ir/ai-articles/472019-poland-signs-palantir-deal/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-11-29T02:30:00.000Z",
-      "summary": "بزرگ‌ترین شرکت نرم‌افزاری اروپا در واکنش به پیشرفت هوش مصنوعی، اخراج دست‌کم ۱۰ هزار کارمند خود را بررسی می‌کند."
+      "published": "2026-11-29T14:05:00.000Z",
+      "summary": "لهستان قراردادی ۵ ساله به ارزش ۳۰۰ میلیون دلار برای تجهیز ارتش به نرم‌افزار نظامی پالانتیر امضا کرد."
+    },
+    {
+      "title": "از هوش مصنوعی تا ارز دیجیتال؛ محورهای هیأت ایرانی در اجلاس فقهی جهان اسلام",
+      "url": "https://www.zoomit.ir/tech-iran/472108-islamic-jurisprudence-ai-gene-editing/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-29T13:30:00.000Z",
+      "summary": "فقهای ایرانی با ۱۹ پژوهش به سراغ پرسش‌های هوش مصنوعی، قراردادهای هوشمند، ارز دیجیتال و فناوری‌های زیستی رفته‌اند."
+    },
+    {
+      "title": "پاستاکلود: اگر اینترنت بین‌الملل قطع شود، چه بر سر قابلیت‌های هوش مصنوعی یک برنامه می‌آید؟",
+      "url": "https://www.zoomit.ir/pr/472126-iran-hosted-ai-models-local-server/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-29T13:00:53.000Z",
+      "summary": "با میزبانی مدل‌های هوش مصنوعی روی سرورهای داخل کشور، قابلیت‌های چت‌بات و پاسخ‌دهی به کاربران هنگام اختلال اینترنت بین‌الملل فعال می‌مانند."
     },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -18,44 +34,12 @@
       "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
     },
     {
-      "title": "کشف راهی عجیب برای ارتباط مخفیانه مدل‌های هوش مصنوعی!",
-      "url": "https://www.zoomit.ir/ai-articles/471976-sandboxed-ai-covert-communication-channel/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-28T20:00:00.000Z",
-      "summary": "پژوهشگران نشان دادند مدل‌های هوش مصنوعی ایزوله‌شده روی سرور پردازشی مشترک می‌توانند از طریق خطاهای محاسباتی ریز پردازنده ارتباط برقرار کنند."
-    },
-    {
-      "title": "ابراز نگرانی عمیق اخترشناسان از برنامه پرتاب یک میلیون ماهواره هوش مصنوعی اسپیس‌ایکس",
-      "url": "https://www.zoomit.ir/space/472071-astronomer-decision-spacex-datacenters/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-28T18:45:00.000Z",
-      "summary": "ماهواره‌های هوش مصنوعی نه‌تنها می‌توانند در پژوهش‌های نجومی اختلال ایجاد کنند، بلکه با تولید زباله‌های مداری برای محیط‌زیست نیز خطرناک خواهند بود."
-    },
-    {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-11-28T17:46:47.000Z",
       "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-    },
-    {
-      "title": "رئیس کمیسیون تحول، نوآوری و بهره‌وری اتاق تهران: بخش خصوصی با تمام توان جلوی پروانه اپراتوری هوش مصنوعی می‌ایستد",
-      "url": "https://digiato.com/iran-technology-news/tehran-chamber-private-sector-opposes-ai-operator-license",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-11-28T14:57:25.000Z",
-      "summary": "به گفته نوربخش این مصوبه ایرادات بسیار زیادی دارد و ممکن است برای بخش خصولتی رانت‌ ایجاد کند. The post رئیس کمیسیون تحول، نوآوری و بهره‌وری اتاق تهران: بخش خصوصی با تمام توان جلوی پروانه اپراتوری هوش مصنوعی می‌ایستد appe"
-    },
-    {
-      "title": "سیستم نظارت بر محتوا در متا پس از جایگزینی نیروی انسانی با هوش مصنوعی دچار مشکل شده است",
-      "url": "https://digiato.com/artificial-intelligence/metas-content-moderation-broken-due-to-ai-reviewers",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-11-28T14:16:22.000Z",
-      "summary": "کارکنان متا می‌گویند هوش مصنوعی در تشخیص ظرافت‌های معنایی زبان‌های غیرانگلیسی ضعیف عمل می‌کند. The post سیستم نظارت بر محتوا در متا پس از جایگزینی نیروی انسانی با هوش مصنوعی دچار مشکل شده است appeared first on دیجیاتو."
     },
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -74,14 +58,6 @@
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During mor"
     },
     {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-11-24T13:07:53.000Z",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
-    },
-    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "source": "OpenAI",
@@ -96,6 +72,30 @@
       "lang": "en",
       "published": "2026-11-24T11:00:00.000Z",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-11-24T00:00:00.000Z",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+    },
+    {
+      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-11-23T17:36:08.000Z",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be co"
+    },
+    {
+      "title": "The most misunderstood graph in AI just got a major update",
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-11-20T18:15:15.000Z",
+      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require ju"
     }
   ]
 }
