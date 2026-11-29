@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-11-28T23:04:00.964Z",
+  "updated_at": "2026-11-29T04:26:55.963Z",
   "items": [
+    {
+      "title": "هوش مصنوعی احتمالاً ۱۰ هزار شغل دیگر را در غول نرم‌افزاری آلمان حذف می‌کند",
+      "url": "https://www.zoomit.ir/business/471985-sap-plans-10000-job-cuts/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-29T02:30:00.000Z",
+      "summary": "بزرگ‌ترین شرکت نرم‌افزاری اروپا در واکنش به پیشرفت هوش مصنوعی، اخراج دست‌کم ۱۰ هزار کارمند خود را بررسی می‌کند."
+    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -24,14 +32,6 @@
       "lang": "fa",
       "published": "2026-11-28T18:45:00.000Z",
       "summary": "ماهواره‌های هوش مصنوعی نه‌تنها می‌توانند در پژوهش‌های نجومی اختلال ایجاد کنند، بلکه با تولید زباله‌های مداری برای محیط‌زیست نیز خطرناک خواهند بود."
-    },
-    {
-      "title": "هوش مصنوعی در حمله به زیرساخت برق، آب و مخابرات سوئیس نقش داشت",
-      "url": "https://www.zoomit.ir/ai-articles/471972-switzerland-critical-infrastructure-ai-cyberattacks/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-28T18:00:00.000Z",
-      "summary": "حملات سایبری پیشرفته با عاملیت هوش مصنوعی موفق شدند سامانه‌های زیرساخت حیاتی در سوئیس را هدف نفوذ قرار دهند."
     },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -74,6 +74,14 @@
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During mor"
     },
     {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "published": "2026-11-24T13:07:53.000Z",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+    },
+    {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "source": "OpenAI",
@@ -88,14 +96,6 @@
       "lang": "en",
       "published": "2026-11-24T11:00:00.000Z",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-11-24T00:00:00.000Z",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     }
   ]
 }
