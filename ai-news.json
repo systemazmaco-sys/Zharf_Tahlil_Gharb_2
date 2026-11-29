@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-11-29T14:42:28.908Z",
+  "updated_at": "2026-11-29T23:27:43.368Z",
   "items": [
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-11-29T21:54:57.000Z",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    },
+    {
+      "title": "هوش مصنوعی چین ۹ ماه از آمریکا عقب می‌افتد؟",
+      "url": "https://www.zoomit.ir/ai-articles/472022-china-ai-models-lag-nine-months/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-29T21:40:00.000Z",
+      "summary": "محدودیت‌های صادراتی تراشه، فاصله‌ی زمانی مدل‌های هوش مصنوعی چین با رقبای غربی را به ۹ ماه رسانده است."
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-11-29T21:29:31.000Z",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    },
+    {
+      "title": "آیا هوش مصنوعی قفل رمزنگاری‌ها را می‌شکند و اسرار جهان را فاش می‌کند؟",
+      "url": "https://www.zoomit.ir/ai-articles/472120-ai-breakthroughs-break-encryption-featured/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-11-29T17:30:00.000Z",
+      "summary": "پیشرفت هوش مصنوعی در حل مسائل ریاضی این احتمال را مطرح کرده که رمزنگاری داده‌ها زودتر از ورود کامپیوترهای کوانتومی تضعیف شود."
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-11-29T15:36:00.000Z",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+    },
     {
       "title": "ارتش لهستان به هوش مصنوعی آمریکایی مجهز می‌شود؛ همکاری بزرگ با پالانتیر",
       "url": "https://www.zoomit.ir/ai-articles/472019-poland-signs-palantir-deal/",
@@ -10,52 +50,20 @@
       "summary": "لهستان قراردادی ۵ ساله به ارزش ۳۰۰ میلیون دلار برای تجهیز ارتش به نرم‌افزار نظامی پالانتیر امضا کرد."
     },
     {
-      "title": "از هوش مصنوعی تا ارز دیجیتال؛ محورهای هیأت ایرانی در اجلاس فقهی جهان اسلام",
-      "url": "https://www.zoomit.ir/tech-iran/472108-islamic-jurisprudence-ai-gene-editing/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-29T13:30:00.000Z",
-      "summary": "فقهای ایرانی با ۱۹ پژوهش به سراغ پرسش‌های هوش مصنوعی، قراردادهای هوشمند، ارز دیجیتال و فناوری‌های زیستی رفته‌اند."
-    },
-    {
-      "title": "پاستاکلود: اگر اینترنت بین‌الملل قطع شود، چه بر سر قابلیت‌های هوش مصنوعی یک برنامه می‌آید؟",
-      "url": "https://www.zoomit.ir/pr/472126-iran-hosted-ai-models-local-server/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-11-29T13:00:53.000Z",
-      "summary": "با میزبانی مدل‌های هوش مصنوعی روی سرورهای داخل کشور، قابلیت‌های چت‌بات و پاسخ‌دهی به کاربران هنگام اختلال اینترنت بین‌الملل فعال می‌مانند."
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-11-28T20:45:00.000Z",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-11-28T17:46:47.000Z",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-11-28T14:00:00.000Z",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-    },
-    {
       "title": "AI is straining America’s open records systems",
       "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
       "source": "MIT Technology Review",
       "lang": "en",
       "published": "2026-11-25T10:00:00.000Z",
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During mor"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "published": "2026-11-24T13:07:53.000Z",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -88,14 +96,6 @@
       "lang": "en",
       "published": "2026-11-23T17:36:08.000Z",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be co"
-    },
-    {
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-11-20T18:15:15.000Z",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require ju"
     }
   ]
 }
