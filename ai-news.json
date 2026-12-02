@@ -1,101 +1,101 @@
 {
-  "updated_at": "2026-12-01T08:02:14.556Z",
+  "updated_at": "2026-12-02T09:41:16.075Z",
   "items": [
     {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-01T08:00:00.000Z",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
-    },
-    {
-      "title": "آموزش تبدیل متن به صدای فارسی؛ ساخت نریشن و مکالمه دونفره با هوش مصنوعی",
-      "url": "https://www.zoomit.ir/ai-articles/472133-google-gemini-persian-text-to-speech/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-01T07:30:00.000Z",
-      "summary": "با استفاده از مدل Gemini 3.8 Flash TTS در پلتفرم هوش مصنوعی گوگل، می‌توان متن فارسی را به نریشن طبیعی یا مکالمه چندنفره با لحن و احساسات تبدیل کرد."
-    },
-    {
-      "title": "کشف غافلگیرکننده هوش مصنوعی؛ رمزنگاری‌های پساکوانتومی آسیب‌پذیرند؟",
-      "url": "https://www.zoomit.ir/ai-articles/472227-anthropic-claude-post-quantum-cryptography/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-01T07:05:59.000Z",
-      "summary": "آنتروپیک با کمک هوش مصنوعی کلاد، روشی نظری برای حمله به استانداردهای رمزنگاری پساکوانتومی کشف کرده است؛ اما این روش فعلا کاربرد عملی ندارد."
-    },
-    {
-      "title": "هوش مصنوعی مسائل دشوار ریاضی را حل می‌کند؛ اما حتی ریاضی‌دانان در درک اثبات‌ها مشکل دارند",
-      "url": "https://www.zoomit.ir/ai-articles/472147-ai-mathematics-crisis-and-breakthroughs/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-01T06:40:00.000Z",
-      "summary": "انتشار ناگهانی صدها مقاله‌ی هوش مصنوعی حاوی راه‌حل مسائل حل‌نشده‌ی ریاضی، جامعه‌ی علمی جهانی را در بهت و نگرانی فرو برده است."
-    },
-    {
-      "title": "عرضه مدل جدید Claude عقب افتاد؛ آنتروپیک و OpenAI خواستار کاهش سرعت توسعه هوش مصنوعی شدند",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-openai-ai-development-limits",
+      "title": "اولین مدل هوش مصنوعی وزن‌باز آمازون با نام Ergo معرفی شد",
+      "url": "https://digiato.com/artificial-intelligence/amazon-ergo-open-weight-ai-model",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-01T05:48:13.000Z",
-      "summary": "همزمان با درخواست مجدد آنتروپیک و OpenAI برای کاهش سرعت توسعه هوش مصنوعی، گفته شده که مدل بعدی Claude فعلاً به بازار نمی‌آید. The post عرضه مدل جدید Claude عقب افتاد؛ آنتروپیک و OpenAI خواستار کاهش سرعت توسعه هوش مصنوعی "
+      "published": "2026-12-02T08:46:58.000Z",
+      "summary": "مدل Ergo با ۱.۱ تریلیون پارامتر برای برنامه‌نویسی و ایجنت‌‌های هوش مصنوعی طراحی شده است. The post اولین مدل هوش مصنوعی وزن‌باز آمازون با نام Ergo معرفی شد appeared first on دیجیاتو."
     },
     {
-      "title": "آنتروپیک: هوش مصنوعی رمزنگاری‌های فعلی را نشکسته است",
-      "url": "https://digiato.com/security/anthropic-ai-post-quantum-cryptography",
-      "source": "دیجیاتو",
+      "title": "اوپن‌ای‌آی هوش مصنوعی امنیتی GPT-6.2 Cyber را وارد زیرساخت‌های آمازون می‌کند",
+      "url": "https://www.zoomit.ir/ai-articles/472280-openai-aws-cybersecurity-partnership/",
+      "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-01T05:26:07.000Z",
-      "summary": "مدل‌های آنتروپیک روشی نظری برای حمله به برخی روش‌های رمزنگاری پساکوانتومی پیدا کرده‌اند، اما RSA-2048 همچنان در برابر این یافته‌ها ایمن هستند. The post آنتروپیک: هوش مصنوعی رمزنگاری‌های فعلی را نشکسته است appeared first "
+      "published": "2026-12-02T08:00:00.000Z",
+      "summary": "اوپن‌ای‌آی با گسترش همکاری خود با آمازون، مدل‌های تخصصی امنیت سایبری و ۲۵ میلیون دلار اعتبار ابری در اختیار سازمان‌های واجد شرایط قرار می‌دهد."
     },
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "پزشکیان: بهره‌گیری از هوش مصنوعی باید از مرحله نظری به عرصه اجرا برسد/ نقدها و اظهارنظرها باید بر اساس داده باشند",
+      "url": "https://www.zoomit.ir/iran-news/472277-pezeshkian-ai-exhibition-data-management/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-02T07:00:21.000Z",
+      "summary": "رئیس‌جمهور در بازدید از نمایشگاه هوش مصنوعی تأکید کرد: تصمیم‌گیری در کشور باید مبتنی بر داده باشد و ظرفیت فناوری نوین به مرحله اجرا برسد."
+    },
+    {
+      "title": "آمازون از هوش مصنوعی ۱٫۱ تریلیون پارامتری Ergo رونمایی کرد",
+      "url": "https://www.zoomit.ir/ai-articles/472260-amazon-ergo-open-weights-ai/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-02T05:30:04.000Z",
+      "summary": "آمازون مدل هوش مصنوعی Ergo را با ۱٫۱ تریلیون پارامتر و وزن‌های باز معرفی کرد؛ مدلی که می‌تواند ۲۲۰۰ توکن در ثانیه تولید کند."
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-11-30T21:17:40.000Z",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+      "published": "2026-12-01T23:45:58.000Z",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
     },
     {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-11-30T20:09:28.000Z",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+      "published": "2026-12-01T23:25:16.000Z",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
     },
     {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Technology Review",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-11-30T18:19:07.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a math"
+      "published": "2026-12-01T21:31:12.000Z",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Technology Review",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
       "lang": "en",
-      "published": "2026-11-30T16:40:30.000Z",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to "
+      "published": "2026-12-01T17:01:46.000Z",
+      "summary": ""
     },
     {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "MIT Technology Review",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
       "lang": "en",
-      "published": "2026-11-30T13:00:00.000Z",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense"
+      "published": "2026-12-01T16:58:29.000Z",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source": "OpenAI",
       "lang": "en",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+      "published": "2026-12-01T16:30:00.000Z",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-01T15:00:00.000Z",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and da"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-01T13:00:00.000Z",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result"
     }
   ]
 }
