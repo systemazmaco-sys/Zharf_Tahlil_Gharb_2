@@ -1,101 +1,101 @@
 {
-  "updated_at": "2026-12-02T09:41:16.075Z",
+  "updated_at": "2026-12-03T14:04:05.094Z",
   "items": [
     {
-      "title": "اولین مدل هوش مصنوعی وزن‌باز آمازون با نام Ergo معرفی شد",
-      "url": "https://digiato.com/artificial-intelligence/amazon-ergo-open-weight-ai-model",
+      "title": "از ۶۱۵ متقاضی تا ۵ استارتاپ؛ روایت کارخانه هوش مصنوعی ایران از کارآفرینی در عصر AI",
+      "url": "https://www.zoomit.ir/tech-iran/472368-iran-ai-factory-report/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-03T12:49:46.000Z",
+      "summary": "از ۶۱۵ تیم متقاضی، فقط هفت تیم پذیرفته شدند و پنج تیم در مسیر ساخت استارتاپ ماندند؛ گزارشی از کارآفرینی هوش مصنوعی در ایران."
+    },
+    {
+      "title": "ایجنت‌های هوش مصنوعی Dots به اشتراک ۲۰ دلاری ChatGPT Plus آمدند",
+      "url": "https://digiato.com/artificial-intelligence/openai-dots-ai-agents-chatgpt-plus-rollout",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-02T08:46:58.000Z",
-      "summary": "مدل Ergo با ۱.۱ تریلیون پارامتر برای برنامه‌نویسی و ایجنت‌‌های هوش مصنوعی طراحی شده است. The post اولین مدل هوش مصنوعی وزن‌باز آمازون با نام Ergo معرفی شد appeared first on دیجیاتو."
+      "published": "2026-12-03T11:53:48.000Z",
+      "summary": "اپلیکیشن موبایل ChatGPT نیز هم‌زمان با این به‌روزرسانی، طراحی جدیدی با تب اختصاصی برای دستیارهای شخصی دریافت می‌کند. The post ایجنت‌های هوش مصنوعی Dots به اشتراک ۲۰ دلاری ChatGPT Plus آمدند appeared first on دیجیاتو."
     },
     {
-      "title": "اوپن‌ای‌آی هوش مصنوعی امنیتی GPT-6.2 Cyber را وارد زیرساخت‌های آمازون می‌کند",
-      "url": "https://www.zoomit.ir/ai-articles/472280-openai-aws-cybersecurity-partnership/",
+      "title": "وزیر ارتباطات در گفت‌وگو با زومیت: ارائه زیرساخت پردازشی بدون مجوز اپراتور هوش مصنوعی هم ممکن است",
+      "url": "https://www.zoomit.ir/interviews/472303-ai-operator-license-processing-infrastructure/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-02T08:00:00.000Z",
-      "summary": "اوپن‌ای‌آی با گسترش همکاری خود با آمازون، مدل‌های تخصصی امنیت سایبری و ۲۵ میلیون دلار اعتبار ابری در اختیار سازمان‌های واجد شرایط قرار می‌دهد."
+      "published": "2026-12-03T10:30:00.000Z",
+      "summary": "وزیر ارتباطات اعلام کرد ارائه زیرساخت پردازشی نیازی به مجوز اپراتور هوش مصنوعی ندارد، مگر اینکه هدف ارائه خدمت پایدار به دستگاه‌های دولتی باشد."
     },
     {
-      "title": "پزشکیان: بهره‌گیری از هوش مصنوعی باید از مرحله نظری به عرصه اجرا برسد/ نقدها و اظهارنظرها باید بر اساس داده باشند",
-      "url": "https://www.zoomit.ir/iran-news/472277-pezeshkian-ai-exhibition-data-management/",
+      "title": "هوش مصنوعی به‌زودی طلا را بی‌ارزش می‌کند؛ ادعای عجیب پژوهشگر سابق اوپن‌ای‌آی",
+      "url": "https://www.zoomit.ir/ai-articles/472328-ai-impact-gold-value-crash/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-02T07:00:21.000Z",
-      "summary": "رئیس‌جمهور در بازدید از نمایشگاه هوش مصنوعی تأکید کرد: تصمیم‌گیری در کشور باید مبتنی بر داده باشد و ظرفیت فناوری نوین به مرحله اجرا برسد."
+      "published": "2026-12-03T10:25:00.000Z",
+      "summary": "لئوپولد اشنبرنر معتقد است پیشرفت هوش مصنوعی می‌تواند قیمت طلا را به‌شدت کاهش دهد و تا ۵۰۰ تریلیون دلار از ثروت جهان را نابود کند."
     },
     {
-      "title": "آمازون از هوش مصنوعی ۱٫۱ تریلیون پارامتری Ergo رونمایی کرد",
-      "url": "https://www.zoomit.ir/ai-articles/472260-amazon-ergo-open-weights-ai/",
-      "source": "زومیت",
+      "title": "سقوط بیت‌کوین؛ آیا هوش مصنوعی امنیت رمزنگاری ارزهای دیجیتال را تهدید می‌کند؟",
+      "url": "https://digiato.com/security/us-ai-security-warning-bitcoin-cryptography-math",
+      "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-02T05:30:04.000Z",
-      "summary": "آمازون مدل هوش مصنوعی Ergo را با ۱٫۱ تریلیون پارامتر و وزن‌های باز معرفی کرد؛ مدلی که می‌تواند ۲۲۰۰ توکن در ثانیه تولید کند."
+      "published": "2026-12-03T10:22:50.000Z",
+      "summary": "قیمت بیت‌کوین به کمی بیشتر از ۵۵ هزار دلار رسیده است. The post سقوط بیت‌کوین؛ آیا هوش مصنوعی امنیت رمزنگاری ارزهای دیجیتال را تهدید می‌کند؟ appeared first on دیجیاتو."
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "title": "از OpenAI تا گوگل و اپل؛ غول‌های فناوری خواستار مهاجرت فوری به رمزنگاری پساکوانتومی شدند",
+      "url": "https://digiato.com/security/tech-giants-urge-post-quantum-cryptography-migration",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-03T07:39:22.000Z",
+      "summary": "این فراخوان اضطراری به دنبال هشدار آژانس امنیت ملی آمریکا درباره کشفیات جدید شرکت‌های هوش مصنوعی و آسیب‌پذیری سیستم‌های رمزنگاری فعلی منتشر شده است. The post از OpenAI تا گوگل و اپل؛ غول‌های فناوری خواستار مهاجرت فوری به"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-01T23:45:58.000Z",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+      "published": "2026-12-03T02:10:36.000Z",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "title": "Euronews Persian. . پلتفرم‌های هوش مصنوعی که با هدف تولید تصاویر خصوصی و صمیمانه بدون رضایت افراد طراحی شده‌اند، اکنون در اتحادیه اروپا ممنوع هستند. اما آیا این قانون می‌تواند جلوی نفوذ و انتشار تمامی محتواهای غیرقانونی را بگیرد؟",
+      "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQbkQ1b0RXWWtKc2tjckhrS3VMaFNlNlRXTHhFdnFYcU9JNHhDa2szQklYbEFKUGNYSjlNWW5WUmU5Y1VJS3RYZ3pHaVRaS3Z3NXY0Vnd0N19OZkNxZ3ZwRVVBWlFKVVdlZVd4MzFIU0JFRGVIWGFfWFlnTjdOZlRSY05Sa3hUWVlPb3BoQnh6NTIxYVRvQ0dzX280djB0ODBtWVdmeEdfQVJIVTVXbmRhbkRiTlRWYTFCM3FoSllUQm5FT181bTFUdFA4NEtxUmcwcDJkYnlVZVlPWmxzZ3pGQk5mbXplUWZ4VXQ3RUhxNnBfektJX2pzdklWbWxrTzFhYXFXbXhKNWRrQXdLUXBQbnBlWEpMcEJBa09SY2JfZHF5ejNYVTBsa0ViYmpPV3IzRGl1b0pmcWtCd3A5dU16anc5TG85TkI4QzE1dkdSRC1YZmw2VEJHSEtqbDJ4UnVlRnZqX1F6RURWVHl6bVBLXzdtd2VsSnp0UlhBRVpzTDlsTUg2aERwRjliaHhXNkw5MVBTeE53Q3dOWFNQcWRjRHBNZk1sWkFNUENKRFFGTmlXSTFyN0R0U05ldU83NXVhTklGRXVIR21wM1VNR1FGZjYzeFloNkZmQ2tiaERtSEtOWDllWmhGRE1XbXk5S3ZBSlVZLWRiR09RYWFBSXhwa3NJdDY1SXZXZjZzNm1XQkNSQTU1aGhXbU9iYlZPMHctLU5qeW91Nmd1V0dGNVRRNFd2eDVsdndqUF9jclI2MDd5OFZob0I0VTZhODQyZGdRT3hiX1VUcVZqdTdHS29XS01Ndw?oc=5",
+      "source": "Facebook",
+      "lang": "fa",
+      "published": "2026-12-03T01:05:18.000Z",
+      "summary": "Euronews Persian. . پلتفرم‌های هوش مصنوعی که با هدف تولید تصاویر خصوصی و صمیمانه بدون رضایت افراد طراحی شده‌اند، اکنون در اتحادیه اروپا ممنوع هستند. اما آیا این قانون می‌تواند جلوی نفوذ و انتشار تمامی محتواهای غیرقانونی "
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-01T23:25:16.000Z",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+      "published": "2026-12-02T20:46:53.000Z",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-01T21:31:12.000Z",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-01T17:01:46.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-01T16:58:29.000Z",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-01T16:30:00.000Z",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      "published": "2026-12-02T20:00:00.000Z",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
     },
     {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Technology Review",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-01T15:00:00.000Z",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and da"
+      "published": "2026-12-02T20:00:00.000Z",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
     },
     {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-01T13:00:00.000Z",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result"
+      "published": "2026-12-02T19:29:16.000Z",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
     }
   ]
 }
