@@ -1,21 +1,61 @@
 {
-  "updated_at": "2026-12-04T09:21:33.604Z",
+  "updated_at": "2026-12-04T20:01:33.969Z",
   "items": [
     {
-      "title": "گوگل ابزار هوش مصنوعی Pillowfort را برای ساخت بازی معرفی کرد [تماشا کنید]",
-      "url": "https://digiato.com/artificial-intelligence/google-pillowfort-ai-game-creation-tool",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-04T05:08:14.000Z",
-      "summary": "ابزار آزمایشی Pillowfort پلتفرمی مبتنی‌بر جمینای ۴ برای ساخت، ویرایش، بازآفرینی و انتشار بازی‌های دوبعدی و سه‌بعدی با امکان همکاری گروهی است. The post گوگل ابزار هوش مصنوعی Pillowfort را برای ساخت بازی معرفی کرد [تماشا ک"
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-04T18:52:15.000Z",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect."
     },
     {
-      "title": "AI Assistant for Clinicians Reads Full Patient Lab Records - Kantesti",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2tLQVFEQmdFdnZYYjV5SGVzWDMyLTA4eklUR1BiNGhCYTZ5VmkteEgxdlhNeUdDLWdPTjlSY2xvRDdtQ0duQkZzNXlnR2NZUnVPc042d2NYWUVuRHpKQlZwQzllUXozUXVQN3JYSkZvWXRsWVI4QklMNzZNTW1qSFo2MnJteDJENU5iUGZxZzNkNUNzTGxYQ09hckdnamRMaVQwSjRBamdUdw?oc=5",
-      "source": "AI Blood Test Analyzer",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "title": "چین از ربات انسان‌نمای سرباز و گرگ‌های رباتیک رونمایی کرد [تماشا کنید]",
+      "url": "https://digiato.com/robotics/china-humanoid-robot-soldier",
+      "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-04T02:06:46.000Z",
-      "summary": "AI Assistant for Clinicians Reads Full Patient Lab Records Kantesti - AI Blood Test Analyzer"
+      "published": "2026-12-04T15:30:00.000Z",
+      "summary": "این ربات‌ها برای انجام مأموریت‌های تخریبی بدون سرنشین طراحی شده‌اند. The post چین از ربات انسان‌نمای سرباز و گرگ‌های رباتیک رونمایی کرد [تماشا کنید] appeared first on دیجیاتو."
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-04T13:00:00.000Z",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    },
+    {
+      "title": "هوش مصنوعی به سلاح هکرها تبدیل شده است؛ آیا سازندگان آن مسئول‌اند؟",
+      "url": "https://www.zoomit.ir/ai-articles/472361-ai-cyberattacks-liability-debate-next/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-04T11:45:00.000Z",
+      "summary": "افزایش حملات سایبری با هوش مصنوعی مناقشه‌ای جدی میان مدیران صنعتی درباره‌ی مسئولیت مالی و حقوقی سازندگان این فناوری برانگیخته است."
+    },
+    {
+      "title": "ارزش مدرک دانشگاهی کاهش می‌یابد؛ تحولات بازار کار در سال‌های آینده بر اثر فراگیری هوش مصنوعی",
+      "url": "https://www.zoomit.ir/business/472353-wef-global-jobs-report-2032/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-04T11:00:00.000Z",
+      "summary": "گزارش مجمع جهانی اقتصاد نشان می‌دهد اقتصاد دنیا تا سال ۲۰۳۲ با ایجاد ۸۹ میلیون شغل خالص روبه‌رو خواهد شد."
+    },
+    {
+      "title": "پرونده آلودگی زیست‌محیطی OpenAI به شورای حقوق بشر سازمان ملل رسید",
+      "url": "https://www.zoomit.ir/energy-environment/472392-openai-human-rights-climate-complaint/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-04T10:10:00.000Z",
+      "summary": "سازمان‌های زیست‌محیطی شکایتی علیه OpenAI در شورای حقوق بشر سازمان ملل ثبت کردند که از آسیب‌های اقلیمی دیتاسنترها ناشی می‌شود."
     },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -24,46 +64,6 @@
       "lang": "en",
       "published": "2026-12-04T00:35:52.000Z",
       "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-04T00:14:12.000Z",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-03T22:22:38.000Z",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
-    },
-    {
-      "title": "سرباز رباتیک انسان‌نمای چین رونمایی شد؛ جنگ در کنار گرگ‌های مکانیکی",
-      "url": "https://www.zoomit.ir/robotics-smart-machines/472386-china-humanoid-robotic-soldier-robot-wolves/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-03T18:46:12.000Z",
-      "summary": "چین از سرباز رباتیک انسان‌نمایی رونمایی کرد که می‌تواند در کنار گرگ‌های رباتیک مأموریت‌های نظامی انجام دهد."
-    },
-    {
-      "title": "هوش مصنوعی جدید گوگل، بدون اینترنت به پزشکان کمک می‌کند؛ از تحلیل تصاویر تا بررسی سوابق بیمار",
-      "url": "https://www.zoomit.ir/health-medical/472383-google-medgemma-2-medical-ai-model/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-03T17:49:09.000Z",
-      "summary": "گوگل از هوش مصنوعی پزشکی مدجما ۲ با قابلیت تحلیل تصاویر و بررسی سوابق بیماران رونمایی کرد؛ مدلی که حتی بدون اینترنت روی گوشی اجرا می‌شود."
-    },
-    {
-      "title": "عصر هوش مصنوعی چگونه ظاهر محصولات گوگل را تغییر داد؟",
-      "url": "https://www.zoomit.ir/software-news/472357-google-gradient-redesign-details/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-03T15:45:00.000Z",
-      "summary": "گوگل جزییات بازطراحی هویت بصری خود بر پایه‌ی مفهوم انرژی را پس از یک دهه تشریح کرد."
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
