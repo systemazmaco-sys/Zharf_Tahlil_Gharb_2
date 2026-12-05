@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-04T20:01:33.969Z",
+  "updated_at": "2026-12-05T05:03:06.424Z",
   "items": [
     {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-04T18:52:15.000Z",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect."
+      "published": "2026-12-05T01:29:08.000Z",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-05T00:14:47.000Z",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "title": "دیتاسنترهای هوش مصنوعی در آمریکا ملزم به پرداخت هزینه‌های زیرساخت برق شدند",
+      "url": "https://www.zoomit.ir/ai-articles/472402-trump-data-centers-grid-costs/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-04T23:15:00.000Z",
+      "summary": "دونالد ترامپ لایحه‌ای را امضا کرد که دیتاسنترهای هوش مصنوعی و استخراج رمزارز را ملزم به پرداخت هزینه‌های شبکه‌ی برق می‌کند."
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-04T22:07:35.000Z",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -26,14 +50,6 @@
       "summary": "این ربات‌ها برای انجام مأموریت‌های تخریبی بدون سرنشین طراحی شده‌اند. The post چین از ربات انسان‌نمای سرباز و گرگ‌های رباتیک رونمایی کرد [تماشا کنید] appeared first on دیجیاتو."
     },
     {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-04T13:00:00.000Z",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
-    },
-    {
       "title": "هوش مصنوعی به سلاح هکرها تبدیل شده است؛ آیا سازندگان آن مسئول‌اند؟",
       "url": "https://www.zoomit.ir/ai-articles/472361-ai-cyberattacks-liability-debate-next/",
       "source": "زومیت",
@@ -50,20 +66,20 @@
       "summary": "گزارش مجمع جهانی اقتصاد نشان می‌دهد اقتصاد دنیا تا سال ۲۰۳۲ با ایجاد ۸۹ میلیون شغل خالص روبه‌رو خواهد شد."
     },
     {
-      "title": "پرونده آلودگی زیست‌محیطی OpenAI به شورای حقوق بشر سازمان ملل رسید",
-      "url": "https://www.zoomit.ir/energy-environment/472392-openai-human-rights-climate-complaint/",
-      "source": "زومیت",
+      "title": "AI Assistant for Clinicians Reads Full Patient Lab Records - Kantesti",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2tLQVFEQmdFdnZYYjV5SGVzWDMyLTA4eklUR1BiNGhCYTZ5VmkteEgxdlhNeUdDLWdPTjlSY2xvRDdtQ0duQkZzNXlnR2NZUnVPc042d2NYWUVuRHpKQlZwQzllUXozUXVQN3JYSkZvWXRsWVI4QklMNzZNTW1qSFo2MnJteDJENU5iUGZxZzNkNUNzTGxYQ09hckdnamRMaVQwSjRBamdUdw?oc=5",
+      "source": "AI Blood Test Analyzer",
       "lang": "fa",
-      "published": "2026-12-04T10:10:00.000Z",
-      "summary": "سازمان‌های زیست‌محیطی شکایتی علیه OpenAI در شورای حقوق بشر سازمان ملل ثبت کردند که از آسیب‌های اقلیمی دیتاسنترها ناشی می‌شود."
+      "published": "2026-12-04T02:06:46.000Z",
+      "summary": "AI Assistant for Clinicians Reads Full Patient Lab Records Kantesti - AI Blood Test Analyzer"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch AI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-04T00:35:52.000Z",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+      "published": "2026-12-04T00:00:00.000Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -80,22 +96,6 @@
       "lang": "en",
       "published": "2026-12-03T14:00:00.000Z",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-03T14:00:00.000Z",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2"
-    },
-    {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-03T12:00:00.000Z",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
     }
   ]
 }
