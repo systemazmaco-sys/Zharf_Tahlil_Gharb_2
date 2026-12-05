@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-05T14:51:29.396Z",
+  "updated_at": "2026-12-05T23:34:58.566Z",
   "items": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-05T20:22:40.000Z",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-05T18:51:03.000Z",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "title": "آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی",
+      "url": "https://digiato.com/artificial-intelligence/is-the-age-of-encryption-coming-to-an-end",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-05T18:30:00.000Z",
+      "summary": "آیا واقعاً دلیلی برای نگرانی درباره امنیت دارایی‌های دیجیتال وجود دارد؟ The post آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی appeared first on دیجیاتو."
+    },
+    {
+      "title": "کوالکام می‌خواهد قدرت هوش مصنوعی گوشی‌ها را افزایش دهد",
+      "url": "https://www.zoomit.ir/processor/472442-qualcomm-dedicated-ai-coprocessor-phones/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-05T17:40:00.000Z",
+      "summary": "کوالکام از توسعه‌ی پردازنده‌ی کمکی اختصاصی برای هوش مصنوعی خبر داد که اسفندماه در کنگره‌ی جهانی موبایل معرفی می‌شود."
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-05T16:45:11.000Z",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    },
+    {
+      "title": "آمازون با تراشه هوش مصنوعی ۱۰ برابر قدرتمندتر به مصاف انویدیا می‌رود",
+      "url": "https://www.zoomit.ir/ai-articles/472441-amazon-trainium4-hbm4-samsung-sk-hynix/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-05T15:10:00.000Z",
+      "summary": "آمازون برای تامین حافظه‌های HBM4 و HBM4E در پردازنده‌ی هوش مصنوعی نسل بعد خود با سامسونگ و اس‌کی هاینیکس وارد مذاکره شد."
+    },
     {
       "title": "یوتوب درآمدزایی کاربران از آهنگ‌های ساخت هوش مصنوعی را محدود می‌کند",
       "url": "https://digiato.com/artificial-intelligence/youtube-exclude-tracks-fully-ai-from-subscription-payouts",
@@ -18,14 +66,6 @@
       "summary": "پیش از خرید جارو رباتیک، باید نوع کف‌پوش، میزان فرش، حساسیت سطح به رطوبت، متراژ و امکانات مدیریت فرش را بررسی کرد. The post تی‌کش رولی، چرخشی یا سونیک؛ کدام فناوری جارو رباتیک برای خانه‌های ایرانی بهتر است؟ appeared firs"
     },
     {
-      "title": "تغییر استراتژی OpenAI: تمرکز همه‌جانبه بر رشد درآمد به‌جای جذب کاربر در مسیر عرضه اولیه سهام",
-      "url": "https://digiato.com/business/openai-new-north-star-revenue-growth-ipo",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-05T13:40:59.000Z",
-      "summary": "مدیران ارشد OpenAI در آستانه عرضه اولیه سهام، تمرکز شرکت را از ایمنی و جذب کاربر به پروژه‌های درآمدزای کوتاه‌مدت تغییر داده‌اند. The post تغییر استراتژی OpenAI: تمرکز همه‌جانبه بر رشد درآمد به‌جای جذب کاربر در مسیر عرضه "
-    },
-    {
       "title": "سقوط تاریخی بیت‌کوین؛ چرا بازار از هوش مصنوعی و تهدیدهای کوانتومی می‌ترسد؟",
       "url": "https://www.zoomit.ir/cryptocurrency/472472-bitcoin-ai-quantum-threat-featured/",
       "source": "زومیت",
@@ -34,44 +74,12 @@
       "summary": "پس از هشدار امنیتی آمریکا و هشت شرکت فناوری درباره‌ی رمزنگاری، ۲۰۰ میلیارد دلار از بازار رمزارزها کاسته شد و بیت‌کوین به زیر ۵۰ هزار دلار رسید."
     },
     {
-      "title": "قائم‌پناه: هوش مصنوعی به تصمیم‌گیری دقیق‌تر دولت کمک می‌کند",
-      "url": "https://www.zoomit.ir/iran-news/472474-ai-data-driven-governance-iran/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-05T11:47:06.000Z",
-      "summary": "قائم‌پناه در بازدید از نمایشگاه ملی هوش مصنوعی، این فناوری را ابزاری برای تحلیل داده‌ها، بهبود حکمرانی و تقویت شرکت‌های دانش‌بنیان دانست."
-    },
-    {
-      "title": "تماشای دنیا با چشمان هوش مصنوعی؛ مصاحبه با فعال و تولیدکننده محتوای حوزه نابینایان",
-      "url": "https://www.zoomit.ir/interviews/472316--living-independently-in-a-digital-world-/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-05T06:57:33.000Z",
-      "summary": "سارا یوسفی با کمک هوش مصنوعی عکس‌هایش را توصیف می‌کند و در شبکه‌های اجتماعی فعالیت دارد؛ اما جهان دیجیتال هنوز برای زندگی نابینایان چیزهایی کم دارد."
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch AI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-05T01:29:08.000Z",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-05T00:14:47.000Z",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-04T22:07:35.000Z",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+      "published": "2026-12-05T09:00:00.000Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -88,14 +96,6 @@
       "lang": "fa",
       "published": "2026-12-04T02:06:46.000Z",
       "summary": "AI Assistant for Clinicians Reads Full Patient Lab Records Kantesti - AI Blood Test Analyzer"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-04T00:00:00.000Z",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     }
   ]
 }
