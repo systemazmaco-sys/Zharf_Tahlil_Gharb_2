@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-06T14:50:24.850Z",
+  "updated_at": "2026-12-06T23:42:57.584Z",
   "items": [
     {
-      "title": "کوالکام در مارس ۲۰۲۷ تراشه هوش مصنوعی برای موبایل‌ها و تبلت‌ها معرفی می‌کند",
-      "url": "https://digiato.com/mobile/qualcomm-dedicated-ai-chip-phones-tablets-march",
-      "source": "دیجیاتو",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-06T21:42:49.000Z",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-06T21:03:40.000Z",
+      "summary": "This was probably inevitable."
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-06T20:29:22.000Z",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
+      "title": "مانیتور جدیدی که با هوش مصنوعی وضوح تصاویر را افزایش می‌دهد",
+      "url": "https://www.zoomit.ir/monitor/472506-tcl-thunderbird-32u8b-gaming-monitor/",
+      "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-06T12:58:00.000Z",
-      "summary": "چیپ هوش مصنوعی کوالکام برای گوشی‌ها و تبلت‌ها، تراشه‌ای کوچک با پردازنده مستقل و فناوری HBC خواهد بود. The post کوالکام در مارس ۲۰۲۷ تراشه هوش مصنوعی برای موبایل‌ها و تبلت‌ها معرفی می‌کند appeared first on دیجیاتو."
+      "published": "2026-12-06T17:45:00.000Z",
+      "summary": "تی‌سی‌ال مانیتور گیمینگ ۳۱٫۵ اینچی جدیدش را با پنل QD-Mini LED، حالت دوگانه‌ی تصویر و پردازنده‌ی عصبی اختصاصی برای ارتقای وضوح معرفی کرد."
     },
     {
       "title": "ولکان سرور و هزینه‌های پنهان هوش مصنوعی",
@@ -24,38 +48,6 @@
       "lang": "fa",
       "published": "2026-12-06T07:55:52.000Z",
       "summary": "گزارش مرکز پژوهش‌های مجلس نشان می‌دهد بازار هوش مصنوعی ایران در ۱۴۰۳ حدود ۵٫۵ همت بوده و ضعف زیرساخت، داده و حکمرانی مانع رشد صنعتی آن است."
-    },
-    {
-      "title": "رئیس سرویس اطلاعاتی بریتانیا از خطرات بی‌سابقه هوش مصنوعی می‌گوید",
-      "url": "https://www.zoomit.ir/ai-articles/472513-mi6-chief-ai-crisis-hotlines/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-06T07:00:00.000Z",
-      "summary": "رئیس سرویس اطلاعات خارجی بریتانیا خواستار ایجاد خطوط تماس اضطراری میان غرب و چین برای مهار تهدیدهای فزاینده‌ی هوش مصنوعی شد."
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-05T20:22:40.000Z",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-05T18:51:03.000Z",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-05T16:45:11.000Z",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -96,6 +88,14 @@
       "lang": "en",
       "published": "2026-12-03T14:00:00.000Z",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-03T14:00:00.000Z",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2"
     }
   ]
 }
