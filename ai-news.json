@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-06T04:43:44.866Z",
+  "updated_at": "2026-12-06T14:50:24.850Z",
   "items": [
     {
-      "title": "تصاویر این دوربین‌های خانگی ممکن است برای آموزش هوش مصنوعی استفاده شوند",
-      "url": "https://www.zoomit.ir/ai-articles/472449-chamberlain-myq-ai-tos-license/",
+      "title": "کوالکام در مارس ۲۰۲۷ تراشه هوش مصنوعی برای موبایل‌ها و تبلت‌ها معرفی می‌کند",
+      "url": "https://digiato.com/mobile/qualcomm-dedicated-ai-chip-phones-tablets-march",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-06T12:58:00.000Z",
+      "summary": "چیپ هوش مصنوعی کوالکام برای گوشی‌ها و تبلت‌ها، تراشه‌ای کوچک با پردازنده مستقل و فناوری HBC خواهد بود. The post کوالکام در مارس ۲۰۲۷ تراشه هوش مصنوعی برای موبایل‌ها و تبلت‌ها معرفی می‌کند appeared first on دیجیاتو."
+    },
+    {
+      "title": "ولکان سرور و هزینه‌های پنهان هوش مصنوعی",
+      "url": "https://www.zoomit.ir/pr/472456-hidden-costs-enterprise-ai-infrastructure/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-06T04:15:00.000Z",
-      "summary": "چمبرلین با به‌روزرسانی شرایط استفاده، حق دائمی و غیرقابل‌فسخ دسترسی به داده‌ها و ویدیوهای ثبت‌شده توسط دستگاه‌های هوشمند خانگی را دریافت می‌کند."
+      "published": "2026-12-06T10:30:00.000Z",
+      "summary": "برق، گرما، پاور و UPS هزینه‌هایی هستند که معمولا در بودجه‌ی هوش مصنوعی سازمان دیده نمی‌شوند."
+    },
+    {
+      "title": "گزارش مرکز پژوهش‌های مجلس از هوش مصنوعی ایران؛ ظرفیت علمی بالا، بازار کوچک و زیرساخت ناکافی",
+      "url": "https://www.zoomit.ir/report/472530-iran-ai-market-infrastructure-report/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-06T07:55:52.000Z",
+      "summary": "گزارش مرکز پژوهش‌های مجلس نشان می‌دهد بازار هوش مصنوعی ایران در ۱۴۰۳ حدود ۵٫۵ همت بوده و ضعف زیرساخت، داده و حکمرانی مانع رشد صنعتی آن است."
+    },
+    {
+      "title": "رئیس سرویس اطلاعاتی بریتانیا از خطرات بی‌سابقه هوش مصنوعی می‌گوید",
+      "url": "https://www.zoomit.ir/ai-articles/472513-mi6-chief-ai-crisis-hotlines/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-06T07:00:00.000Z",
+      "summary": "رئیس سرویس اطلاعات خارجی بریتانیا خواستار ایجاد خطوط تماس اضطراری میان غرب و چین برای مهار تهدیدهای فزاینده‌ی هوش مصنوعی شد."
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -26,52 +50,12 @@
       "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
     },
     {
-      "title": "آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی",
-      "url": "https://digiato.com/artificial-intelligence/is-the-age-of-encryption-coming-to-an-end",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-05T18:30:00.000Z",
-      "summary": "آیا واقعاً دلیلی برای نگرانی درباره امنیت دارایی‌های دیجیتال وجود دارد؟ The post آیا عصر رمزنگاری امن به پایان رسیده است؟ نبرد هوش مصنوعی و رمزنگاری پساکوانتومی appeared first on دیجیاتو."
-    },
-    {
-      "title": "کوالکام می‌خواهد قدرت هوش مصنوعی گوشی‌ها را افزایش دهد",
-      "url": "https://www.zoomit.ir/processor/472442-qualcomm-dedicated-ai-coprocessor-phones/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-05T17:40:00.000Z",
-      "summary": "کوالکام از توسعه‌ی پردازنده‌ی کمکی اختصاصی برای هوش مصنوعی خبر داد که اسفندماه در کنگره‌ی جهانی موبایل معرفی می‌شود."
-    },
-    {
       "title": "Jensen Huang does not recall",
       "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-05T16:45:11.000Z",
       "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
-    },
-    {
-      "title": "آمازون با تراشه هوش مصنوعی ۱۰ برابر قدرتمندتر به مصاف انویدیا می‌رود",
-      "url": "https://www.zoomit.ir/ai-articles/472441-amazon-trainium4-hbm4-samsung-sk-hynix/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-05T15:10:00.000Z",
-      "summary": "آمازون برای تامین حافظه‌های HBM4 و HBM4E در پردازنده‌ی هوش مصنوعی نسل بعد خود با سامسونگ و اس‌کی هاینیکس وارد مذاکره شد."
-    },
-    {
-      "title": "یوتوب درآمدزایی کاربران از آهنگ‌های ساخت هوش مصنوعی را محدود می‌کند",
-      "url": "https://digiato.com/artificial-intelligence/youtube-exclude-tracks-fully-ai-from-subscription-payouts",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-05T14:27:42.000Z",
-      "summary": "این آثار همچنان در پلتفرم باقی می‌مانند و ممکن است تحت شرایطی از طریق تبلیغات درآمد کسب کنند. The post یوتوب درآمدزایی کاربران از آهنگ‌های ساخت هوش مصنوعی را محدود می‌کند appeared first on دیجیاتو."
-    },
-    {
-      "title": "تی‌کش رولی، چرخشی یا سونیک؛ کدام فناوری جارو رباتیک برای خانه‌های ایرانی بهتر است؟",
-      "url": "https://digiato.com/promoted/which-robot-vacuum-technologies-are-better-for-iranian-homes",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-05T13:45:00.000Z",
-      "summary": "پیش از خرید جارو رباتیک، باید نوع کف‌پوش، میزان فرش، حساسیت سطح به رطوبت، متراژ و امکانات مدیریت فرش را بررسی کرد. The post تی‌کش رولی، چرخشی یا سونیک؛ کدام فناوری جارو رباتیک برای خانه‌های ایرانی بهتر است؟ appeared firs"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -96,6 +80,22 @@
       "lang": "fa",
       "published": "2026-12-04T02:06:46.000Z",
       "summary": "AI Assistant for Clinicians Reads Full Patient Lab Records Kantesti - AI Blood Test Analyzer"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-04T00:00:00.000Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-03T14:00:00.000Z",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d"
     }
   ]
 }
