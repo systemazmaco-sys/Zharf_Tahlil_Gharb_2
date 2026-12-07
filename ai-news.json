@@ -1,53 +1,69 @@
 {
-  "updated_at": "2026-12-07T05:01:18.452Z",
+  "updated_at": "2026-12-07T17:48:26.454Z",
   "items": [
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-06T21:42:49.000Z",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
-    },
-    {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-06T21:03:40.000Z",
-      "summary": "This was probably inevitable."
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-06T20:29:22.000Z",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
-    },
-    {
-      "title": "مانیتور جدیدی که با هوش مصنوعی وضوح تصاویر را افزایش می‌دهد",
-      "url": "https://www.zoomit.ir/monitor/472506-tcl-thunderbird-32u8b-gaming-monitor/",
+      "title": "با این دستور هوش مصنوعی، از یک عکس ۱۰ زاویه دوربین متفاوت بسازید",
+      "url": "https://www.zoomit.ir/ai-articles/472545-ai-camera-angle-image-prompts/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-06T17:45:00.000Z",
-      "summary": "تی‌سی‌ال مانیتور گیمینگ ۳۱٫۵ اینچی جدیدش را با پنل QD-Mini LED، حالت دوگانه‌ی تصویر و پردازنده‌ی عصبی اختصاصی برای ارتقای وضوح معرفی کرد."
+      "published": "2026-12-07T16:30:00.000Z",
+      "summary": "با تعریف یک پرامپت اولیه و ۱۰ فرمان کوتاه در ChatGPT می‌توانید یک عکس مرجع را با حفظ هویت سوژه، از زاویه‌های مختلف دوربین بازسازی کنید."
     },
     {
-      "title": "ولکان سرور و هزینه‌های پنهان هوش مصنوعی",
-      "url": "https://www.zoomit.ir/pr/472456-hidden-costs-enterprise-ai-infrastructure/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-06T10:30:00.000Z",
-      "summary": "برق، گرما، پاور و UPS هزینه‌هایی هستند که معمولا در بودجه‌ی هوش مصنوعی سازمان دیده نمی‌شوند."
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-07T15:47:33.000Z",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
     },
     {
-      "title": "گزارش مرکز پژوهش‌های مجلس از هوش مصنوعی ایران؛ ظرفیت علمی بالا، بازار کوچک و زیرساخت ناکافی",
-      "url": "https://www.zoomit.ir/report/472530-iran-ai-market-infrastructure-report/",
+      "title": "ریل‌گذاری یا مداخله: پروانه اپراتوری چگونه بازار هوش مصنوعی را برای استارتاپ‌ها باز می‌کند؟",
+      "url": "https://www.zoomit.ir/op-ed/472614-ai-operator-license-iran-startups/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-06T07:55:52.000Z",
-      "summary": "گزارش مرکز پژوهش‌های مجلس نشان می‌دهد بازار هوش مصنوعی ایران در ۱۴۰۳ حدود ۵٫۵ همت بوده و ضعف زیرساخت، داده و حکمرانی مانع رشد صنعتی آن است."
+      "published": "2026-12-07T15:45:00.000Z",
+      "summary": "محسن محمودی، پژوهشگر علوم سیاسی در یادداشتی برای زومیت از نقش پروانه اپراتوری هوش مصنوعی در کاهش موانع ورود استارتاپ‌ها به بازار و توسعه رقابت نوشت."
+    },
+    {
+      "title": "اخترشناسان آماتور به کمک هوش مصنوعی کلاد جرمی شبیه سیاره کوتوله کشف کردند",
+      "url": "https://www.zoomit.ir/space/472255-claude-ai-helps-find-dwarf-planet/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-07T15:25:00.000Z",
+      "summary": "اخترشناسان آماتور با کمک هوش مصنوعی کلاد، جرمی به قطر احتمالی ۵۹۰ کیلومتر در آن‌سوی مدار نپتون کشف کردند که ممکن است سیاره‌ای کوتوله باشد."
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-07T14:09:15.000Z",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+    },
+    {
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-07T14:00:00.000Z",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+    },
+    {
+      "title": "مدیرعامل آنتروپیک از توقف جهانی توسعه هوش مصنوعی به شرط مشارکت چین حمایت کرد",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-ceo-global-ai-pause-china",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-07T13:56:00.000Z",
+      "summary": "«داریو آمودی» با رد توقف یک‌جانبه آمریکا، کنترل صادرات تراشه و سخت‌گیری بر چین را راهکار واقعی برای کاهش سرعت توسعه هوش مصنوعی می‌داند. The post مدیرعامل آنتروپیک از توقف جهانی توسعه هوش مصنوعی به شرط مشارکت چین حمایت کر"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-07T11:21:08.000Z",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -80,22 +96,6 @@
       "lang": "en",
       "published": "2026-12-04T00:00:00.000Z",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-03T14:00:00.000Z",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-03T14:00:00.000Z",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2"
     }
   ]
 }
