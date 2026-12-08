@@ -1,61 +1,69 @@
 {
-  "updated_at": "2026-12-07T17:48:26.454Z",
+  "updated_at": "2026-12-08T05:52:52.876Z",
   "items": [
     {
-      "title": "با این دستور هوش مصنوعی، از یک عکس ۱۰ زاویه دوربین متفاوت بسازید",
-      "url": "https://www.zoomit.ir/ai-articles/472545-ai-camera-angle-image-prompts/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-07T16:30:00.000Z",
-      "summary": "با تعریف یک پرامپت اولیه و ۱۰ فرمان کوتاه در ChatGPT می‌توانید یک عکس مرجع را با حفظ هویت سوژه، از زاویه‌های مختلف دوربین بازسازی کنید."
-    },
-    {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-07T15:47:33.000Z",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
-    },
-    {
-      "title": "ریل‌گذاری یا مداخله: پروانه اپراتوری چگونه بازار هوش مصنوعی را برای استارتاپ‌ها باز می‌کند؟",
-      "url": "https://www.zoomit.ir/op-ed/472614-ai-operator-license-iran-startups/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-07T15:45:00.000Z",
-      "summary": "محسن محمودی، پژوهشگر علوم سیاسی در یادداشتی برای زومیت از نقش پروانه اپراتوری هوش مصنوعی در کاهش موانع ورود استارتاپ‌ها به بازار و توسعه رقابت نوشت."
-    },
-    {
-      "title": "اخترشناسان آماتور به کمک هوش مصنوعی کلاد جرمی شبیه سیاره کوتوله کشف کردند",
-      "url": "https://www.zoomit.ir/space/472255-claude-ai-helps-find-dwarf-planet/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-07T15:25:00.000Z",
-      "summary": "اخترشناسان آماتور با کمک هوش مصنوعی کلاد، جرمی به قطر احتمالی ۵۹۰ کیلومتر در آن‌سوی مدار نپتون کشف کردند که ممکن است سیاره‌ای کوتوله باشد."
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-07T14:09:15.000Z",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
-    },
-    {
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-07T14:00:00.000Z",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
-    },
-    {
-      "title": "مدیرعامل آنتروپیک از توقف جهانی توسعه هوش مصنوعی به شرط مشارکت چین حمایت کرد",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-ceo-global-ai-pause-china",
+      "title": "همکاری انویدیا، مایکروسافت و OpenAI؛ ایجنت‌های هوش مصنوعی به یکدیگر متصل می‌شوند",
+      "url": "https://digiato.com/artificial-intelligence/nvidia-microsoft-openai-ai-agents-interoperability",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-07T13:56:00.000Z",
-      "summary": "«داریو آمودی» با رد توقف یک‌جانبه آمریکا، کنترل صادرات تراشه و سخت‌گیری بر چین را راهکار واقعی برای کاهش سرعت توسعه هوش مصنوعی می‌داند. The post مدیرعامل آنتروپیک از توقف جهانی توسعه هوش مصنوعی به شرط مشارکت چین حمایت کر"
+      "published": "2026-12-08T05:23:00.000Z",
+      "summary": "انویدیا، مایکروسافت و OpenAI برای ایجاد استانداردهای مشترک همکاری می‌کنند تا ایجنت‌های هوش مصنوعی بتوانند مهارت‌های خود را به اشتراک بگذارند. The post همکاری انویدیا، مایکروسافت و OpenAI؛ ایجنت‌های هوش مصنوعی به یکدیگر م"
+    },
+    {
+      "title": "هوش مصنوعی Qwen 4 35B تا ۳ برابر سریع‌تر روی کارت‌های گرافیک ۸ گیگابایتی اجرا شد!",
+      "url": "https://www.zoomit.ir/ai-articles/472639-atomic-chat-qwen-4-faster-local-inference/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-08T05:21:21.000Z",
+      "summary": "توسعه‌دهندگان Atomic.Chat از بهینه‌سازی موتور پردازشی این اپلیکیشن برای اجرای سریع‌تر مدل‌های هوش مصنوعی روی سخت‌افزارهای میان‌رده خبر دادند."
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-07T23:21:34.000Z",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-07T21:23:35.000Z",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-07T20:00:00.000Z",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+    },
+    {
+      "title": "بزرگان صنعت فناوری برای یکپارچه‌سازی عامل‌های هوش مصنوعی متحد شدند",
+      "url": "https://www.zoomit.ir/ai-articles/472632-openai-nvidia-microsoft-interoperable-ai-agents/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-07T18:42:04.000Z",
+      "summary": "اوپن‌ای‌آی، انویدیا و مایکروسافت برای انتقال مهارت‌ها، دستورالعمل‌ها و اطلاعات میان عامل‌های هوش مصنوعی، استاندارد مشترکی توسعه می‌دهند."
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-07T18:28:21.000Z",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be"
+    },
+    {
+      "title": "نسخه وزیر ارتباطات برای AI: هوش مصنوعی بومی را باید با تکیه بر مدل جهانی توسعه دهیم",
+      "url": "https://www.zoomit.ir/report/472550-iran-ai-strategy-sattar-hashemi/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-07T18:00:00.000Z",
+      "summary": "وزیر ارتباطات از توسعه مدل‌های بومی متکی به دانش جهانی و واگذاری اپراتورهای هوش مصنوعی به بخش خصوصی دفاع می‌کند؛ اما این از تردید منتقدان کم نمی‌کند."
     },
     {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -80,14 +88,6 @@
       "lang": "en",
       "published": "2026-12-04T16:00:00.000Z",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-    },
-    {
-      "title": "AI Assistant for Clinicians Reads Full Patient Lab Records - Kantesti",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2tLQVFEQmdFdnZYYjV5SGVzWDMyLTA4eklUR1BiNGhCYTZ5VmkteEgxdlhNeUdDLWdPTjlSY2xvRDdtQ0duQkZzNXlnR2NZUnVPc042d2NYWUVuRHpKQlZwQzllUXozUXVQN3JYSkZvWXRsWVI4QklMNzZNTW1qSFo2MnJteDJENU5iUGZxZzNkNUNzTGxYQ09hckdnamRMaVQwSjRBamdUdw?oc=5",
-      "source": "AI Blood Test Analyzer",
-      "lang": "fa",
-      "published": "2026-12-04T02:06:46.000Z",
-      "summary": "AI Assistant for Clinicians Reads Full Patient Lab Records Kantesti - AI Blood Test Analyzer"
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
