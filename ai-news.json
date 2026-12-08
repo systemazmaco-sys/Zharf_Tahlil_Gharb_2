@@ -1,101 +1,101 @@
 {
-  "updated_at": "2026-12-08T05:52:52.876Z",
+  "updated_at": "2026-12-08T17:23:59.345Z",
   "items": [
     {
-      "title": "همکاری انویدیا، مایکروسافت و OpenAI؛ ایجنت‌های هوش مصنوعی به یکدیگر متصل می‌شوند",
-      "url": "https://digiato.com/artificial-intelligence/nvidia-microsoft-openai-ai-agents-interoperability",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-08T17:00:38.000Z",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+    },
+    {
+      "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-08T17:00:00.000Z",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    },
+    {
+      "title": "با این پرامپت هوش مصنوعی، محصولاتتان را مثل برندهای لوکس تبلیغ کنید",
+      "url": "https://www.zoomit.ir/ai-articles/472686-ai-prompt-luxury-3d-product-catalog/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-08T15:57:23.000Z",
+      "summary": "با یک پرامپت هوش مصنوعی، عکس‌های معمولی محصولاتتان را به کاتالوگ‌های سه‌بعدی جذابی تبدیل کنید که انگار محصولات از دل صفحات آن‌ها بیرون آمده‌اند."
+    },
+    {
+      "title": "کاربران آیفون اکنون می‌توانند حین رانندگی با هوش مصنوعی متا گفت‌وگو کنند",
+      "url": "https://www.zoomit.ir/ai-articles/472644-meta-muse-ai-carplay-support/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-08T15:10:00.000Z",
+      "summary": "متا با افزودن پشتیبانی از کارپلی به اپلیکیشن Muse، امکان گفت‌وگوی صوتی با عامل هوش مصنوعی خود را در سیستم سرگرمی خودرو فراهم کرد."
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "published": "2026-12-08T14:20:38.000Z",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI مدعی دستاورد جدید هوش مصنوعی در حل مسئله ریاضی «حدس پوانکاره» شد",
+      "url": "https://digiato.com/artificial-intelligence/openai-claims-breakthrough-poincare-conjecture-math",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-08T05:23:00.000Z",
-      "summary": "انویدیا، مایکروسافت و OpenAI برای ایجاد استانداردهای مشترک همکاری می‌کنند تا ایجنت‌های هوش مصنوعی بتوانند مهارت‌های خود را به اشتراک بگذارند. The post همکاری انویدیا، مایکروسافت و OpenAI؛ ایجنت‌های هوش مصنوعی به یکدیگر م"
+      "published": "2026-12-08T14:16:33.000Z",
+      "summary": "هنوز هیچ ریاضی‌دان مستقلی یافته‌های جدید این شرکت را به صورت رسمی تأیید نکرده است. The post OpenAI مدعی دستاورد جدید هوش مصنوعی در حل مسئله ریاضی «حدس پوانکاره» شد appeared first on دیجیاتو."
     },
     {
-      "title": "هوش مصنوعی Qwen 4 35B تا ۳ برابر سریع‌تر روی کارت‌های گرافیک ۸ گیگابایتی اجرا شد!",
-      "url": "https://www.zoomit.ir/ai-articles/472639-atomic-chat-qwen-4-faster-local-inference/",
+      "title": "علی‌بابا از هوش مصنوعی HappyWan با قابلیت ساخت ویدیوهای ۴۵ ثانیه‌ای رونمایی کرد [تماشا کنید]",
+      "url": "https://digiato.com/artificial-intelligence/alibaba-happywan-ai-video-model-45-second-clips",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-08T13:12:00.000Z",
+      "summary": "این مدل می‌تواند با حفظ ثبات شخصیت‌ها، دیالوگ و موسیقی را نیز به‌صورت هم‌زمان به ۳۰ زبان تولید کند. The post علی‌بابا از هوش مصنوعی HappyWan با قابلیت ساخت ویدیوهای ۴۵ ثانیه‌ای رونمایی کرد [تماشا کنید] appeared first on "
+    },
+    {
+      "title": "آزمایش جنجالی هوش مصنوعی: GPT-5.6 و جمینای 4 نئون در شبیه‌سازی به انسان‌ها شلیک کردند",
+      "url": "https://digiato.com/artificial-intelligence/ai-delivery-robots-shoot-protester-simulation-experiment",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-08T12:39:41.000Z",
+      "summary": "آزمایشی جدید نشان داد برخی مدل‌های پیشرفته هوش مصنوعی برای تکمیل مأموریت تحویل بسته و رفع موانع، به انسان‌ها شلیک می‌کنند. The post آزمایش جنجالی هوش مصنوعی: GPT-5.6 و جمینای 4 نئون در شبیه‌سازی به انسان‌ها شلیک کردند ap"
+    },
+    {
+      "title": "هوش مصنوعی حقوقی ایرانی در ۱۴۰۵: چیستارا و هفت ابزار دیگر، و معیار انتخاب",
+      "url": "https://www.zoomit.ir/pr/472611-iranian-legal-ai-tools-guide/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-08T05:21:21.000Z",
-      "summary": "توسعه‌دهندگان Atomic.Chat از بهینه‌سازی موتور پردازشی این اپلیکیشن برای اجرای سریع‌تر مدل‌های هوش مصنوعی روی سخت‌افزارهای میان‌رده خبر دادند."
+      "published": "2026-12-08T06:00:00.000Z",
+      "summary": "در این فهرست ۸ ابزار هوش مصنوعی حقوقی ایرانی بر پایه‌ی صفحات رسمی معرفی شده و ۳ معیار کلیدی برای انتخاب ابزار مناسب بیان شده است."
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch AI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-07T23:21:34.000Z",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+      "published": "2026-12-08T05:00:00.000Z",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-07T21:23:35.000Z",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-07T20:00:00.000Z",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
-    },
-    {
-      "title": "بزرگان صنعت فناوری برای یکپارچه‌سازی عامل‌های هوش مصنوعی متحد شدند",
-      "url": "https://www.zoomit.ir/ai-articles/472632-openai-nvidia-microsoft-interoperable-ai-agents/",
-      "source": "زومیت",
+      "title": "«ما باید واقعاً در هوش مصنوعی سرمایه‌گذاری کنیم تا واقعاً از مزایای آن بهره‌مند شویم»، رئیس گوگل در منطقه اروپا، خاورمیانه و آفریقا به برنامه The Big Question گفت و بر لزوم مقرراتی که صنعت فناوری را ترویج کند نه این‌که مانع آن شود، تأکید کرد. #TheBigQuestion",
+      "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxNSkJkT21WZFY0M09iYWJINGhyQ0FkZW1Cd0xuY3h4R3IwS3VDcGNtSV96YXdnMS04UWFDVlJOblY5T1YtTDRjUm10NGF4R0lkZTktNWRRWlBUd2FncXVpaG00TTI4eVVGenlmUW9vbDdtWDBialhRX3pzTkhLSkxUb1NVeHVNX05vb181bmJMMGM5WVphVnNpdjNUVWFfdXlSc1JIOXp4YXU1NE9vdkhNTkI0NlFBV3RtUnM0RUpScUpDRlZSVlA0VXlPalJKeW01a2FCNkU3ZUdTaHRQX2tJeXBrMVNDaGtYdDFTazJ5TVJKN2V0VERPeHFkUThDMWVza2loU0xnaEdqR0NjeUI4ZERKMWxhdVhELWtDOS1HMkpLRWpDVWpIV0pTbl9qbElBZzg2QU1mcmthWGtwbmRuY3NyUmt0TE1PQUl0Yml3OWxmY09MSVRRZ3M1VzRhNHd4YW1ELVZSRFpqMkttSS1wWmVRUk5UbGlNbWFQdWtwY1h0U2psWFdwU3RmVDZsbGZaQ1RmclhjVXhkb3pxZFdmTkRZbGhvNUljVU5RMURyVUFYbVRGbzNRbGNOTElXZjRnZnQzamptVkV6VWh1eDAzc01VbmNVZWNzTExlakpXWnV0TUQxS0hFNkdtUjhjbmdWRnhNb0ItQnR0cFNveFFWTUM3YUo0Ym9NNEpKZUZfcXdpSnc1V2U0dmF3cE9qOXBiX0g0cHNRRW5nQUQ2eThhYWhBT1BaNXI4UmJjSUFBRmVQMm1GeHNQVzlUdkVZQmthd3hlNTBaVHhiQTBlMFBvZk5KbVExMEkxYnlqdUZqQlV1RklMYTdOSjR3bzB4M1BqTmJHM1VlazRXMlFiSHFwRg?oc=5",
+      "source": "Facebook",
       "lang": "fa",
-      "published": "2026-12-07T18:42:04.000Z",
-      "summary": "اوپن‌ای‌آی، انویدیا و مایکروسافت برای انتقال مهارت‌ها، دستورالعمل‌ها و اطلاعات میان عامل‌های هوش مصنوعی، استاندارد مشترکی توسعه می‌دهند."
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-07T18:28:21.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be"
-    },
-    {
-      "title": "نسخه وزیر ارتباطات برای AI: هوش مصنوعی بومی را باید با تکیه بر مدل جهانی توسعه دهیم",
-      "url": "https://www.zoomit.ir/report/472550-iran-ai-strategy-sattar-hashemi/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-07T18:00:00.000Z",
-      "summary": "وزیر ارتباطات از توسعه مدل‌های بومی متکی به دانش جهانی و واگذاری اپراتورهای هوش مصنوعی به بخش خصوصی دفاع می‌کند؛ اما این از تردید منتقدان کم نمی‌کند."
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-07T11:21:08.000Z",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-05T09:00:00.000Z",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-04T16:00:00.000Z",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-04T00:00:00.000Z",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      "published": "2026-12-07T22:47:51.000Z",
+      "summary": "«ما باید واقعاً در هوش مصنوعی سرمایه‌گذاری کنیم تا واقعاً از مزایای آن بهره‌مند شویم»، رئیس گوگل در منطقه اروپا، خاورمیانه و آفریقا به برنامه The Big Question گفت و بر لزوم مقرراتی که صنعت فناوری را ترویج کند نه این‌که م"
     }
   ]
 }
