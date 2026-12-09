@@ -1,53 +1,85 @@
 {
-  "updated_at": "2026-12-09T02:59:49.182Z",
+  "updated_at": "2026-12-09T19:36:28.176Z",
   "items": [
     {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-08T23:54:44.000Z",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      "published": "2026-12-09T19:00:00.000Z",
+      "summary": "Anthropic is also releasing a curated page of public artifacts."
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "با اطلس استایل شخصی، هوش مصنوعی استایلیست شخصی شما می‌شود",
+      "url": "https://www.zoomit.ir/ai-articles/472790-ai-personal-style-atlas-prompt/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-09T18:11:27.000Z",
+      "summary": "پرامپت اطلس استایل شخصی با تحلیل چهره، پیشنهادهای رنگ لباس، مدل مو و ست‌های پوششی را در چهار صفحه‌ی تصویری به زبان فارسی طراحی می‌کند."
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-08T23:06:51.000Z",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building "
+      "published": "2026-12-09T17:50:19.000Z",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-08T20:32:13.000Z",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing "
+      "published": "2026-12-09T17:47:47.000Z",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
     },
     {
-      "title": "آپدیت جدید گوگل‌ پلی با پیش‌نمایش قابلیت‌های هوش مصنوعی و ویدیوهای آموزشی از راه رسید",
-      "url": "https://www.zoomit.ir/software-news/472650-december-2026-google-system-updates/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-08T19:45:00.000Z",
-      "summary": "گوگل با انتشار به‌روزرسانی جدید، قابلیت اشتراک‌گذاری لمسی عکس‌ها، پیش‌نمایش هوش مصنوعی در پلی استور و حالت آفلاین بازی‌ها را به اندروید اضافه کرد."
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-09T16:00:00.000Z",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
     },
     {
-      "title": "هشدار ترسناک مایکروسافت: انسان کنترل هوش مصنوعی را از دست داده است",
-      "url": "https://www.zoomit.ir/tech/472708-microsoft-brad-smith-ai-loss-of-control-warning/",
+      "title": "اپل سال آینده «نمایشگر هوشمند مجهزبه بازوی رباتیک» عرضه می‌کند",
+      "url": "https://www.zoomit.ir/appliances/472727-apple-robot-homeview-2027/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-08T18:33:54.000Z",
-      "summary": "رئیس مایکروسافت با هشدار درباره‌ی ازدست‌رفتن کنترل بشر بر هوش مصنوعی، خواستار تصویب قوانین الزام‌آور برای مهار خطرات این فناوری شد."
+      "published": "2026-12-09T15:30:00.000Z",
+      "summary": "اپل قصد دارد نسخه‌ی رباتیک نمایشگر هوشمند هوم‌ویو را با بازوی متحرک و صفحه‌ی ۹ اینچی در سال ۲۰۲۷ عرضه کند."
     },
     {
-      "title": "هندزفری هوش مصنوعی ناتینگ، صدا هم ضبط می‌کند؛ رونمایی رسمی «ایر نوت»",
-      "url": "https://www.zoomit.ir/headset/472707-nothing-ear-note-ai-recording-earbuds/",
+      "title": "مصطفی سلیمان: هوش مصنوعی درد را حس نمی‌کند، آن را تقلید می‌کند",
+      "url": "https://digiato.com/artificial-intelligence/microsoft-ai-ceo-warns-against-illusion-of-ai-consciousness",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-09T15:30:00.000Z",
+      "summary": "مدیر بخش هوش مصنوعی مایکروسافت از پیامدهای اعطای حق رضایت و رفاه به چت‌بات‌ها سخن گفت. The post مصطفی سلیمان: هوش مصنوعی درد را حس نمی‌کند، آن را تقلید می‌کند appeared first on دیجیاتو."
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-09T14:54:05.000Z",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont"
+    },
+    {
+      "title": "گوگل از «جمنای مینی» رونمایی کرد؛ هوش مصنوعی بامزه و رنگارنگ در نقش همکار شما",
+      "url": "https://www.zoomit.ir/ai-articles/472782-google-gemini-minis-ai-coworkers/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-08T18:07:21.000Z",
-      "summary": "هدفون ۱۹۹ دلاری جدید ناتینگ با کیس شارژ مجهز به میکروفون، مکالمات و جلسات کاری را ضبط می‌کند."
+      "published": "2026-12-09T14:49:17.000Z",
+      "summary": "دستیارهای رنگارنگ مینی گوگل می‌توانند ایمیل اختصاصی داشته باشند، وظایف کاری کاربران را انجام دهند و مانند اعضای یک تیم فعالیت کنند."
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-09T14:22:13.000Z",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe"
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -58,44 +90,12 @@
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     },
     {
-      "title": "هشدار رئیس مایکروسافت: هوش مصنوعی دارد از کنترل ما خارج می‌شود",
-      "url": "https://digiato.com/artificial-intelligence/microsoft-ai-safety-regulation-2027",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-08T17:30:00.000Z",
-      "summary": "رئیس مایکروسافت خواستار تصویب قانون ایمنی هوش مصنوعی در آمریکا تا نیمه نخست ۲۰۲۷ و اعطای اختیار توقف انتشار مدل‌های خطرناک به دولت شد. The post هشدار رئیس مایکروسافت: هوش مصنوعی دارد از کنترل ما خارج می‌شود appeared firs"
-    },
-    {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "source": "MIT Technology Review",
       "lang": "en",
       "published": "2026-12-08T17:00:00.000Z",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu"
-    },
-    {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-08T14:20:38.000Z",
-      "summary": ""
-    },
-    {
-      "title": "OpenAI مدعی دستاورد جدید هوش مصنوعی در حل مسئله ریاضی «حدس پوانکاره» شد",
-      "url": "https://digiato.com/artificial-intelligence/openai-claims-breakthrough-poincare-conjecture-math",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-08T14:16:33.000Z",
-      "summary": "هنوز هیچ ریاضی‌دان مستقلی یافته‌های جدید این شرکت را به صورت رسمی تأیید نکرده است. The post OpenAI مدعی دستاورد جدید هوش مصنوعی در حل مسئله ریاضی «حدس پوانکاره» شد appeared first on دیجیاتو."
-    },
-    {
-      "title": "علی‌بابا از هوش مصنوعی HappyWan با قابلیت ساخت ویدیوهای ۴۵ ثانیه‌ای رونمایی کرد [تماشا کنید]",
-      "url": "https://digiato.com/artificial-intelligence/alibaba-happywan-ai-video-model-45-second-clips",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-08T13:12:00.000Z",
-      "summary": "این مدل می‌تواند با حفظ ثبات شخصیت‌ها، دیالوگ و موسیقی را نیز به‌صورت هم‌زمان به ۳۰ زبان تولید کند. The post علی‌بابا از هوش مصنوعی HappyWan با قابلیت ساخت ویدیوهای ۴۵ ثانیه‌ای رونمایی کرد [تماشا کنید] appeared first on "
     }
   ]
 }
