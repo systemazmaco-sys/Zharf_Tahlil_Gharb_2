@@ -1,45 +1,77 @@
 {
-  "updated_at": "2026-12-08T17:23:59.345Z",
+  "updated_at": "2026-12-09T02:59:49.182Z",
   "items": [
     {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-08T17:00:38.000Z",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+      "published": "2026-12-08T23:54:44.000Z",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
     },
     {
-      "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-08T23:06:51.000Z",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building "
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-08T20:32:13.000Z",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing "
+    },
+    {
+      "title": "آپدیت جدید گوگل‌ پلی با پیش‌نمایش قابلیت‌های هوش مصنوعی و ویدیوهای آموزشی از راه رسید",
+      "url": "https://www.zoomit.ir/software-news/472650-december-2026-google-system-updates/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-08T19:45:00.000Z",
+      "summary": "گوگل با انتشار به‌روزرسانی جدید، قابلیت اشتراک‌گذاری لمسی عکس‌ها، پیش‌نمایش هوش مصنوعی در پلی استور و حالت آفلاین بازی‌ها را به اندروید اضافه کرد."
+    },
+    {
+      "title": "هشدار ترسناک مایکروسافت: انسان کنترل هوش مصنوعی را از دست داده است",
+      "url": "https://www.zoomit.ir/tech/472708-microsoft-brad-smith-ai-loss-of-control-warning/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-08T18:33:54.000Z",
+      "summary": "رئیس مایکروسافت با هشدار درباره‌ی ازدست‌رفتن کنترل بشر بر هوش مصنوعی، خواستار تصویب قوانین الزام‌آور برای مهار خطرات این فناوری شد."
+    },
+    {
+      "title": "هندزفری هوش مصنوعی ناتینگ، صدا هم ضبط می‌کند؛ رونمایی رسمی «ایر نوت»",
+      "url": "https://www.zoomit.ir/headset/472707-nothing-ear-note-ai-recording-earbuds/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-08T18:07:21.000Z",
+      "summary": "هدفون ۱۹۹ دلاری جدید ناتینگ با کیس شارژ مجهز به میکروفون، مکالمات و جلسات کاری را ضبط می‌کند."
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-08T18:00:00.000Z",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "title": "هشدار رئیس مایکروسافت: هوش مصنوعی دارد از کنترل ما خارج می‌شود",
+      "url": "https://digiato.com/artificial-intelligence/microsoft-ai-safety-regulation-2027",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-08T17:30:00.000Z",
+      "summary": "رئیس مایکروسافت خواستار تصویب قانون ایمنی هوش مصنوعی در آمریکا تا نیمه نخست ۲۰۲۷ و اعطای اختیار توقف انتشار مدل‌های خطرناک به دولت شد. The post هشدار رئیس مایکروسافت: هوش مصنوعی دارد از کنترل ما خارج می‌شود appeared firs"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
       "lang": "en",
       "published": "2026-12-08T17:00:00.000Z",
-      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
-    },
-    {
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-08T16:00:00.000Z",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
-    },
-    {
-      "title": "با این پرامپت هوش مصنوعی، محصولاتتان را مثل برندهای لوکس تبلیغ کنید",
-      "url": "https://www.zoomit.ir/ai-articles/472686-ai-prompt-luxury-3d-product-catalog/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-08T15:57:23.000Z",
-      "summary": "با یک پرامپت هوش مصنوعی، عکس‌های معمولی محصولاتتان را به کاتالوگ‌های سه‌بعدی جذابی تبدیل کنید که انگار محصولات از دل صفحات آن‌ها بیرون آمده‌اند."
-    },
-    {
-      "title": "کاربران آیفون اکنون می‌توانند حین رانندگی با هوش مصنوعی متا گفت‌وگو کنند",
-      "url": "https://www.zoomit.ir/ai-articles/472644-meta-muse-ai-carplay-support/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-08T15:10:00.000Z",
-      "summary": "متا با افزودن پشتیبانی از کارپلی به اپلیکیشن Muse، امکان گفت‌وگوی صوتی با عامل هوش مصنوعی خود را در سیستم سرگرمی خودرو فراهم کرد."
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu"
     },
     {
       "title": "Nano Banana 3 brings precise creative control to your images",
@@ -64,38 +96,6 @@
       "lang": "fa",
       "published": "2026-12-08T13:12:00.000Z",
       "summary": "این مدل می‌تواند با حفظ ثبات شخصیت‌ها، دیالوگ و موسیقی را نیز به‌صورت هم‌زمان به ۳۰ زبان تولید کند. The post علی‌بابا از هوش مصنوعی HappyWan با قابلیت ساخت ویدیوهای ۴۵ ثانیه‌ای رونمایی کرد [تماشا کنید] appeared first on "
-    },
-    {
-      "title": "آزمایش جنجالی هوش مصنوعی: GPT-5.6 و جمینای 4 نئون در شبیه‌سازی به انسان‌ها شلیک کردند",
-      "url": "https://digiato.com/artificial-intelligence/ai-delivery-robots-shoot-protester-simulation-experiment",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-08T12:39:41.000Z",
-      "summary": "آزمایشی جدید نشان داد برخی مدل‌های پیشرفته هوش مصنوعی برای تکمیل مأموریت تحویل بسته و رفع موانع، به انسان‌ها شلیک می‌کنند. The post آزمایش جنجالی هوش مصنوعی: GPT-5.6 و جمینای 4 نئون در شبیه‌سازی به انسان‌ها شلیک کردند ap"
-    },
-    {
-      "title": "هوش مصنوعی حقوقی ایرانی در ۱۴۰۵: چیستارا و هفت ابزار دیگر، و معیار انتخاب",
-      "url": "https://www.zoomit.ir/pr/472611-iranian-legal-ai-tools-guide/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-08T06:00:00.000Z",
-      "summary": "در این فهرست ۸ ابزار هوش مصنوعی حقوقی ایرانی بر پایه‌ی صفحات رسمی معرفی شده و ۳ معیار کلیدی برای انتخاب ابزار مناسب بیان شده است."
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-08T05:00:00.000Z",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
-    },
-    {
-      "title": "«ما باید واقعاً در هوش مصنوعی سرمایه‌گذاری کنیم تا واقعاً از مزایای آن بهره‌مند شویم»، رئیس گوگل در منطقه اروپا، خاورمیانه و آفریقا به برنامه The Big Question گفت و بر لزوم مقرراتی که صنعت فناوری را ترویج کند نه این‌که مانع آن شود، تأکید کرد. #TheBigQuestion",
-      "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxNSkJkT21WZFY0M09iYWJINGhyQ0FkZW1Cd0xuY3h4R3IwS3VDcGNtSV96YXdnMS04UWFDVlJOblY5T1YtTDRjUm10NGF4R0lkZTktNWRRWlBUd2FncXVpaG00TTI4eVVGenlmUW9vbDdtWDBialhRX3pzTkhLSkxUb1NVeHVNX05vb181bmJMMGM5WVphVnNpdjNUVWFfdXlSc1JIOXp4YXU1NE9vdkhNTkI0NlFBV3RtUnM0RUpScUpDRlZSVlA0VXlPalJKeW01a2FCNkU3ZUdTaHRQX2tJeXBrMVNDaGtYdDFTazJ5TVJKN2V0VERPeHFkUThDMWVza2loU0xnaEdqR0NjeUI4ZERKMWxhdVhELWtDOS1HMkpLRWpDVWpIV0pTbl9qbElBZzg2QU1mcmthWGtwbmRuY3NyUmt0TE1PQUl0Yml3OWxmY09MSVRRZ3M1VzRhNHd4YW1ELVZSRFpqMkttSS1wWmVRUk5UbGlNbWFQdWtwY1h0U2psWFdwU3RmVDZsbGZaQ1RmclhjVXhkb3pxZFdmTkRZbGhvNUljVU5RMURyVUFYbVRGbzNRbGNOTElXZjRnZnQzamptVkV6VWh1eDAzc01VbmNVZWNzTExlakpXWnV0TUQxS0hFNkdtUjhjbmdWRnhNb0ItQnR0cFNveFFWTUM3YUo0Ym9NNEpKZUZfcXdpSnc1V2U0dmF3cE9qOXBiX0g0cHNRRW5nQUQ2eThhYWhBT1BaNXI4UmJjSUFBRmVQMm1GeHNQVzlUdkVZQmthd3hlNTBaVHhiQTBlMFBvZk5KbVExMEkxYnlqdUZqQlV1RklMYTdOSjR3bzB4M1BqTmJHM1VlazRXMlFiSHFwRg?oc=5",
-      "source": "Facebook",
-      "lang": "fa",
-      "published": "2026-12-07T22:47:51.000Z",
-      "summary": "«ما باید واقعاً در هوش مصنوعی سرمایه‌گذاری کنیم تا واقعاً از مزایای آن بهره‌مند شویم»، رئیس گوگل در منطقه اروپا، خاورمیانه و آفریقا به برنامه The Big Question گفت و بر لزوم مقرراتی که صنعت فناوری را ترویج کند نه این‌که م"
     }
   ]
 }
