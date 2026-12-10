@@ -1,13 +1,69 @@
 {
-  "updated_at": "2026-12-09T19:36:28.176Z",
+  "updated_at": "2026-12-10T11:56:19.791Z",
   "items": [
     {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "title": "همکاری تیمی با هوش مصنوعی؛ قابلیت اکسپلور به کلاد اضافه شد",
+      "url": "https://www.zoomit.ir/ai-articles/472813-claude-new-explore-page-artifacts/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-10T08:50:00.000Z",
+      "summary": "آنتروپیک صفحه‌ی جدیدی در کلود راه‌اندازی کرد که به کاربران سازمانی امکان می‌دهد ساخته‌های همکارانشان را به‌سادگی بیابند و بازآفرینی کنند."
+    },
+    {
+      "title": "ایلان ماسک، سم آلتمن و داریو آمودی سال‌ها قبل درباره خطرات AI به اوباما هشدار داده بودند",
+      "url": "https://digiato.com/artificial-intelligence/obama-musk-altman-amodei-ai-dangers",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-10T08:03:07.000Z",
+      "summary": "باراک اوباما می‌گوید ایلان ماسک و سم آلتمن سال‌ها پیش درباره خطرات هوش مصنوعی به او هشدار داده بودند و این نگرانی‌ها فریبکاری نیست. The post ایلان ماسک، سم آلتمن و داریو آمودی سال‌ها قبل درباره خطرات AI به اوباما هشدار د"
+    },
+    {
+      "title": "واکنش تازه ChatGPT به تهدیدهای خشونت‌آمیز؛ از هشدار تا تعلیق حساب کاربری",
+      "url": "https://www.zoomit.ir/ai-articles/472804-openai-chatgpt-violent-content-interventions/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-10T08:00:00.000Z",
+      "summary": "اوپن‌ای‌آی سازوکارهای حفاظتی جدیدی برای قطع گفت‌و‌گو و تعلیق حساب کاربرانی معرفی کرد که به خشونت تمایل نشان می‌دهند."
+    },
+    {
+      "title": "حملات سایبری با هوش مصنوعی سامانه‌های بیمه بیکاری ۱۷ ایالت آمریکا را مختل کرد",
+      "url": "https://digiato.com/security/ai-attacks-hit-17-states-unemployment-systems",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-10T07:33:36.000Z",
+      "summary": "هکرها با استفاده از هوش مصنوعی، درخواست‌های جعلی بیمه بیکاری به نام افراد متوفی ثبت کرده و اطلاعات بانکی متقاضیان را تغییر داده‌اند. The post حملات سایبری با هوش مصنوعی سامانه‌های بیمه بیکاری ۱۷ ایالت آمریکا را مختل کرد "
+    },
+    {
+      "title": "رقیب جدی Dots؛ گوگل از ایجنت‌های هوش مصنوعی جمینای مینی رونمایی کرد [تماشا کنید]",
+      "url": "https://digiato.com/artificial-intelligence/google-gemini-minis-agent-expansion-workspace",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-10T05:35:07.000Z",
+      "summary": "مدیران سازمان‌ها می‌توانند علاوه‌بر مدل‌های جمینای 4، مدل‌های آنتروپیک و به‌زودی OpenAI را نیز در این پلتفرم فعال کنند. The post رقیب جدی Dots؛ گوگل از ایجنت‌های هوش مصنوعی جمینای مینی رونمایی کرد [تماشا کنید] appeared f"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-09T19:00:00.000Z",
-      "summary": "Anthropic is also releasing a curated page of public artifacts."
+      "published": "2026-12-10T02:00:00.000Z",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-10T00:38:14.000Z",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+    },
+    {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-09T22:26:39.000Z",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
     },
     {
       "title": "با اطلس استایل شخصی، هوش مصنوعی استایلیست شخصی شما می‌شود",
@@ -18,20 +74,12 @@
       "summary": "پرامپت اطلس استایل شخصی با تحلیل چهره، پیشنهادهای رنگ لباس، مدل مو و ست‌های پوششی را در چهار صفحه‌ی تصویری به زبان فارسی طراحی می‌کند."
     },
     {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "source": "TechCrunch AI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-09T17:50:19.000Z",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
-    },
-    {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-09T17:47:47.000Z",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+      "published": "2026-12-09T18:00:00.000Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     },
     {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -42,60 +90,12 @@
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
     },
     {
-      "title": "اپل سال آینده «نمایشگر هوشمند مجهزبه بازوی رباتیک» عرضه می‌کند",
-      "url": "https://www.zoomit.ir/appliances/472727-apple-robot-homeview-2027/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-09T15:30:00.000Z",
-      "summary": "اپل قصد دارد نسخه‌ی رباتیک نمایشگر هوشمند هوم‌ویو را با بازوی متحرک و صفحه‌ی ۹ اینچی در سال ۲۰۲۷ عرضه کند."
-    },
-    {
-      "title": "مصطفی سلیمان: هوش مصنوعی درد را حس نمی‌کند، آن را تقلید می‌کند",
-      "url": "https://digiato.com/artificial-intelligence/microsoft-ai-ceo-warns-against-illusion-of-ai-consciousness",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-09T15:30:00.000Z",
-      "summary": "مدیر بخش هوش مصنوعی مایکروسافت از پیامدهای اعطای حق رضایت و رفاه به چت‌بات‌ها سخن گفت. The post مصطفی سلیمان: هوش مصنوعی درد را حس نمی‌کند، آن را تقلید می‌کند appeared first on دیجیاتو."
-    },
-    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "source": "MIT Technology Review",
       "lang": "en",
       "published": "2026-12-09T14:54:05.000Z",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont"
-    },
-    {
-      "title": "گوگل از «جمنای مینی» رونمایی کرد؛ هوش مصنوعی بامزه و رنگارنگ در نقش همکار شما",
-      "url": "https://www.zoomit.ir/ai-articles/472782-google-gemini-minis-ai-coworkers/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-09T14:49:17.000Z",
-      "summary": "دستیارهای رنگارنگ مینی گوگل می‌توانند ایمیل اختصاصی داشته باشند، وظایف کاری کاربران را انجام دهند و مانند اعضای یک تیم فعالیت کنند."
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-09T14:22:13.000Z",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-08T18:00:00.000Z",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-08T17:00:00.000Z",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu"
     }
   ]
 }
