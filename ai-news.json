@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-11T22:36:49.242Z",
+  "updated_at": "2026-12-12T12:51:25.793Z",
   "items": [
+    {
+      "title": "فونت Sans AI معرفی شد؛ خوانا برای انسان و بی‌معنی برای ربات‌های هوش مصنوعی [تماشا کنید]",
+      "url": "https://digiato.com/internet-network/rmit-university-sans-ai-font-blocks-ai-scraping",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-12T11:40:00.000Z",
+      "summary": "فونت جدید دانشگاه RMIT با کدگذاری مخفی کاراکترها، متون آنلاین را برای ربات‌های هوش مصنوعی بی‌معنی می‌کند و برای انسان‌ها خوانا نگه می‌دارد. The post فونت Sans AI معرفی شد؛ خوانا برای انسان و بی‌معنی برای ربات‌های هوش مصن"
+    },
+    {
+      "title": "OpenAI رونمایی از نخستین سخت‌افزار هوش مصنوعی خود را تا سال ۲۰۲۷ عقب انداخت",
+      "url": "https://digiato.com/gadgets/openai-hardware-device-reveal-delayed-2027",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-12T10:49:00.000Z",
+      "summary": "نخستین محصول مشترک OpenAI و «جانی آیو» احتمالاً یک اسپیکر هوشمند بدون نمایشگر خواهد بود. The post OpenAI رونمایی از نخستین سخت‌افزار هوش مصنوعی خود را تا سال ۲۰۲۷ عقب انداخت appeared first on دیجیاتو."
+    },
+    {
+      "title": "وریفای و احراز هویت در کلاد (Claude) چگونه انجام می‌شود؟",
+      "url": "https://digiato.com/promoted/how-to-verify-and-authenticate-claude",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-12T10:30:00.000Z",
+      "summary": "چالش اصلی بسیاری از حساب‌ها در کلاد به فرایندهای Identity Verification (احراز هویت هویتی) و Portal Verification (تایید از طریق پورتال احراز هویت) برمی‌گردد. The post وریفای و احراز هویت در کلاد (Claude) چگونه انجام می‌شو"
+    },
+    {
+      "title": "روسیه می‌خواهد معادن زغال سنگ قطب شمال را به دیتاسنترهای هوش مصنوعی تبدیل کند",
+      "url": "https://www.zoomit.ir/energy-environment/472940-russia-arctic-coal-mine-data-centers/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-12T09:50:00.000Z",
+      "summary": "پوتین برای توسعه زیرساخت‌های هوش مصنوعی روسیه به‌دنبال اجرای طرحی غیرمعمول در مناطق دورافتاده قطب شمال است."
+    },
+    {
+      "title": "رقیب ۱۰ میلیارد دلاری اوپن‌ای‌آی؛ دستیار هوش مصنوعی Instinct از انحصار آی‌مسیج خارج می‌شود",
+      "url": "https://www.zoomit.ir/ai-articles/472896-instinct-ai-standalone-app-expansion/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-12T09:30:00.000Z",
+      "summary": "استارتاپ اینستینکت اپلیکیشن مستقل خود را عرضه کرده و خدمات دستیار هوش مصنوعی‌اش را به پیام‌رسان‌های اندروید، سیگنال و تلگرام گسترش می‌دهد."
+    },
+    {
+      "title": "هوش مصنوعی جدید OpenAI با مفهوم «زمان» آشنا شد",
+      "url": "https://www.zoomit.ir/ai-articles/472964-gpt-6-3-astra-time-based-prompting/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-12T07:46:58.000Z",
+      "summary": "تجربه‌ی یکی از کاربران GPT-6.3 Astra نشان می‌دهد که تعیین محدودیت زمانی در پرامپت می‌تواند بر سرعت و کیفیت پاسخ‌های مدل تأثیر بگذارد."
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-12T00:11:21.000Z",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
@@ -8,14 +64,6 @@
       "lang": "en",
       "published": "2026-12-11T20:57:05.000Z",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-    },
-    {
-      "title": "هوش مصنوعی GPT-6.3 Astra معرفی شد؛ پرچمدار تمام‌عیاری که مستقیماً می‌بیند و می‌شنود",
-      "url": "https://www.zoomit.ir/ai-articles/472934-openai-gpt-6-3-astra-announced/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-11T19:21:22.000Z",
-      "summary": "اوپن‌ای‌آی از GPT-6.3 Astra با قابلیت درک مستقیم صدا و ویدیو، عملکرد بهتر در برنامه‌نویسی و توانایی فعالیت مستقل بیش از ۲۴ ساعت رونمایی کرد."
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -26,28 +74,12 @@
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
     },
     {
-      "title": "خطر تکثیر مخفیانه‌ی هوش مصنوعی؛ آنتروپیک از ضعف سیستم‌های نظارتی خود خبر داد",
-      "url": "https://www.zoomit.ir/ai-articles/472889-anthropic-halts-model-7-rollout/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-11T18:50:00.000Z",
-      "summary": "انتروپیک استقرار داخلی پیشرفته‌ترین مدل هوش مصنوعی خود را به‌دلیل فریب‌کاری و خطر انتشار پنهانی متوقف کرد."
-    },
-    {
       "title": "Why dim software factories are the way forward",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "source": "MIT Technology Review",
       "lang": "en",
       "published": "2026-12-11T18:23:07.000Z",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a "
-    },
-    {
-      "title": "تهدید مدیران هوش مصنوعی به زندان؛ سنای آمریکا وارد عمل شد",
-      "url": "https://www.zoomit.ir/ai-articles/472918-warren-ai-investigation-nvidia-huang/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-11T16:50:00.000Z",
-      "summary": "الیزابت وارن با تکیه بر جایگاه آینده‌ی خود در کمیته‌ی بانکداری سنا، طرح‌هایی برای مهار هوش مصنوعی و پیگرد کیفری مدیران متخلف ارائه داد."
     },
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -58,44 +90,12 @@
       "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
     },
     {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-11T16:05:06.000Z",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI "
-    },
-    {
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "source": "Google DeepMind",
       "lang": "en",
       "published": "2026-12-11T14:59:34.000Z",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-11T00:00:00.000Z",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-10T17:06:40.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-10T15:00:00.000Z",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
     }
   ]
 }
