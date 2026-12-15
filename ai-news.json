@@ -1,13 +1,85 @@
 {
-  "updated_at": "2026-12-14T23:48:28.571Z",
+  "updated_at": "2026-12-15T17:28:50.872Z",
   "items": [
     {
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "تب هوش مصنوعی در بورس‌های آسیایی فروکش کرد",
+      "url": "https://www.zoomit.ir/economics/473104-asia-ai-chip-stocks-selloff-2026/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-15T15:45:00.000Z",
+      "summary": "نگرانی درباره‌ی سودآوری بلندمدت هوش مصنوعی، بازار سهام کشورهای آسیایی را متلاطم کرده و دولت‌ها را به مداخله واداشته است."
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-14T20:41:52.000Z",
-      "summary": "Perplexity's pivot to enterprise AI is working."
+      "published": "2026-12-15T15:11:14.000Z",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws."
+    },
+    {
+      "title": "رئیس مایکروسافت: هوش مصنوعی به هکرها قدرتی در سطح دولت‌ها می‌دهد",
+      "url": "https://www.zoomit.ir/ai-articles/473103-microsoft-warns-ai-cybersecurity-threats/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-15T15:10:00.000Z",
+      "summary": "رئیس مایکروسافت هشدار داد کمبود اعتماد عمومی و حملات سایبری با هوش مصنوعی، خطری بزرگ برای زیرساخت‌های حیاتی جهان به شمار می‌روند."
+    },
+    {
+      "title": "چگونه باید از آخرالزمان رباتیک اجتناب کرد؟ ظاهراً با ساخت رباتی که خوردنی است",
+      "url": "https://www.zoomit.ir/fundamental-science/473209-fully-edible-tensegrity-robot/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-15T15:00:00.000Z",
+      "summary": "پژوهشگران چینی رباتی خودران ساخته‌اند که کاملاً خوراکی است، بدون نیاز به منبع انرژی خارجی حرکت می‌کند و می‌تواند در زمان بحران غذارسانی کند."
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-15T14:00:00.000Z",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-15T12:41:58.000Z",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-15T08:24:23.000Z",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa"
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-15T08:00:00.000Z",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-15T06:00:00.000Z",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "title": "Open-weights AI model explains blood test reports - Kantesti",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVnR4Q2JrSkxNeGRWRGdEcjg1bXBrXzRhSjZtbjk5TkFFYi1YUzhoRlZ6bmk1YmtXMlF5cm1Fejd6THZNbWYzS2prdFliUm5yUm1CRThNdlAxNUd0Mkk5YjZJYUUtVzJZbWZRZHVxaUJVZnl6XzJJbURyWlRmWW5GV1F6YXZlVTktNGY4T3hMSFBnRHZnb0J4OEtMRkJUZ0V4dGZ1NnBlT3BlemhyTFRzSFBSYTF2cWp2VUMyUEtRa1dkUF9vRlFkYV9pT0UzcTNGN28zTm82Y0VEYUxyWFlHcDNHOWl0V0duS1hfVXBEd0plQ1pXbTVBUFRMNjcxMVhQdXlVUEljZVhKMVhLZWQ4bGNQcDhWTEFwZzY3V2V2X2ZySjQ5N1lzdA?oc=5",
+      "source": "AI Blood Test Analyzer",
+      "lang": "fa",
+      "published": "2026-12-15T02:26:02.000Z",
+      "summary": "Open-weights AI model explains blood test reports Kantesti - AI Blood Test Analyzer"
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -18,84 +90,12 @@
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-14T19:38:11.000Z",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-14T19:32:28.000Z",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-    },
-    {
-      "title": "نفوذ هوش مصنوعی به قلب وب‌سایت‌های دولتی آمریکا؛ نقص امنیتی مایکروسافت ابزار هکرها شد",
-      "url": "https://www.zoomit.ir/security/473139-ai-led-hacks-us-government--featured/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-14T19:15:00.000Z",
-      "summary": "دو هکر با بهره‌گیری از آسیب‌پذیری مایکروسافت و ابزار هوش مصنوعی، در کمتر از ۱۳ ساعت به ده‌ها سرور نهادهای دولتی آمریکا از جمله ناسا نفوذ کردند."
-    },
-    {
-      "title": "چرا غول‌های هوش مصنوعی به جای برنامه‌نویس، دنبال فیلسوف می‌گردند؟",
-      "url": "https://digiato.com/artificial-intelligence/why-ai-companies-are-looking-for-philosophers",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-14T18:30:00.000Z",
-      "summary": "نقش فلسفه در آموزش اخلاق، قضاوت و تفکر انسانی به هوش مصنوعی چیست؟ The post چرا غول‌های هوش مصنوعی به جای برنامه‌نویس، دنبال فیلسوف می‌گردند؟ appeared first on دیجیاتو."
-    },
-    {
-      "title": "The AI clone economy",
+      "title": "We might be easier to clone than we think",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "source": "MIT Technology Review",
       "lang": "en",
       "published": "2026-12-14T18:07:49.000Z",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret"
-    },
-    {
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-14T18:00:00.000Z",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-    },
-    {
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-14T18:00:00.000Z",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
-      "title": "Antigravity بلای جان SSD؟ هوش مصنوعی گوگل حجم عظیمی داده روی حافظه می‌نویسد",
-      "url": "https://digiato.com/artificial-intelligence/google-antigravity-ssd-writes",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-14T17:30:00.000Z",
-      "summary": "ابزار هوش مصنوعی Antigravity گوگل ظاهراً به‌دلیل بازنویسی مداوم فایل‌های گزارش، حجم زیادی داده روی SSD می‌نویسد. The post Antigravity بلای جان SSD؟ هوش مصنوعی گوگل حجم عظیمی داده روی حافظه می‌نویسد appeared first on دیجی"
-    },
-    {
-      "title": "میزیتو از نخستین قابلیت مبتنی بر هوش مصنوعی خود رونمایی کرد",
-      "url": "https://www.zoomit.ir/pr/473113-mizito-ai-chatbot-launch/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-14T13:30:00.000Z",
-      "summary": "میزیتو از چت‌بات هوش مصنوعی خود برای آموزش امکانات، راهنمایی خرید اشتراک و پاسخ‌گویی شبانه‌روزی به پرسش‌های کاربران رونمایی کرد."
-    },
-    {
-      "title": "جان ترنوس عقب‌ماندگی اپل در رقابت هوش مصنوعی را رد کرد",
-      "url": "https://www.zoomit.ir/ai-articles/473129-apple-ceo-defends-siri-ai/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-14T13:19:25.000Z",
-      "summary": "مدیرعامل اپل با رد ادعای انفعال در حوزه‌ی هوش مصنوعی، بر کاربرد روزمره و حفظ حریم خصوصی کاربران تأکید کرد."
     }
   ]
 }
