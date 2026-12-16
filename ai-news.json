@@ -1,101 +1,101 @@
 {
-  "updated_at": "2026-12-16T08:14:00.592Z",
+  "updated_at": "2026-12-16T20:32:08.072Z",
   "items": [
     {
-      "title": "تولید اولین سخت‌افزار OpenAI احتمالاً به سه‌ماهه دوم ۲۰۲۷ موکول شد",
-      "url": "https://digiato.com/gadgets/openai-smart-speaker-delay-2027",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-16T07:47:41.000Z",
-      "summary": "تولید انبوه اسپیکر هوشمند دوربین‌دار اوپن‌ای‌آی احتمالاً تا سه‌ماهه دوم ۲۰۲۷ به تأخیر می‌افتد. The post تولید اولین سخت‌افزار OpenAI احتمالاً به سه‌ماهه دوم ۲۰۲۷ موکول شد appeared first on دیجیاتو."
-    },
-    {
-      "title": "هم‌بنیان‌گذار آنتروپیک: از تابستان امسال به نقطه آغاز تکینگی هوش مصنوعی رسیدیم",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-jack-clark-ai-singularity",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-16T07:04:00.000Z",
-      "summary": "هم‌بنیان‌گذار آنتروپیک می‌گوید تکینگی هوش مصنوعی از تابستان امسال آغاز شده است؛ نقطه‌ای که انسان‌ها دیگر نمی‌توانند همپای هوش مصنوعی پیش بروند. The post هم‌بنیان‌گذار آنتروپیک: از تابستان امسال به نقطه آغاز تکینگی هوش مص"
-    },
-    {
-      "title": "ترامپ در G20 پیشنهاد کنترل ایمنی هوش مصنوعی با مشارکت چین را مطرح کرد",
-      "url": "https://digiato.com/artificial-intelligence/trump-china-ai-safety-guardrails-g20",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-16T06:23:00.000Z",
-      "summary": "ترامپ در نشست گروه ۲۰ با مقررات جهانی هوش مصنوعی مخالفت کرد، اما از احتمال تعیین چارچوب‌های ایمنی با مشارکت چین خبر داد. The post ترامپ در G20 پیشنهاد کنترل ایمنی هوش مصنوعی با مشارکت چین را مطرح کرد appeared first on دی"
-    },
-    {
-      "title": "هوش مصنوعی سامسونگ رایگان می‌ماند؟ تغییرات تازه در نسخه‌ی آزمایشی One UI",
-      "url": "https://www.zoomit.ir/ai-articles/473235-samsung-galaxy-ai-subscription-pause/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-16T06:15:00.000Z",
-      "summary": "سامسونگ ظاهرا نشانه‌های مربوط به اشتراک پولی هوش مصنوعی را از نسخه‌های آزمایشی جدید سیستم‌عامل خود حذف کرده است."
-    },
-    {
-      "title": "تصمیم‌گیری در کسری از ثانیه؛ گوگل هوش مصنوعی Gemini Decision 2 را معرفی کرد",
-      "url": "https://www.zoomit.ir/ai-articles/473233-google-gemini-decision-2-ai-model/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-16T06:00:00.000Z",
-      "summary": "مدل جدید گوگل برخلاف مدل‌های مولد، بدون تولید متن به صدها سؤال درباره‌ی تصاویر، ویدیوها، فایل‌های صوتی و اسناد در کسری از ثانیه پاسخ می‌دهد."
-    },
-    {
-      "title": "جادوی گوگل؛ هوش مصنوعی Lyria 4 زمزمه‌های شما را به آهنگ تبدیل می‌کند",
-      "url": "https://www.zoomit.ir/ai-articles/473228-google-unveils-lyria-4-music/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-16T05:50:00.000Z",
-      "summary": "گوگل مدل هوش مصنوعی Lyria 4 را با قابلیت تبدیل زمزمه به موسیقی و ویرایش ساختاریافته قطعات معرفی کرد."
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-16T03:42:00.000Z",
-      "summary": "Muse app will be available only on iOS in India at launch"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-15T23:48:41.000Z",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
-    },
-    {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-15T23:35:00.000Z",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
       "lang": "en",
-      "published": "2026-12-15T18:01:30.000Z",
+      "published": "2026-12-16T20:03:38.000Z",
       "summary": ""
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+      "title": "ترک OpenAI و نهِ میلیارددلاری به زاکربرگ؛ موراتی با مدل‌های وزن‌باز برمی‌گردد",
+      "url": "https://www.zoomit.ir/ai-articles/473296-mira-murati-intelligent-machines-featured/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-16T19:15:00.000Z",
+      "summary": "«به هیچ‌کس خیانت نکردم»؛ میرا موراتی از ساخت یکی از قدرتمندترین شرکت‌های هوش مصنوعی با مدل‌های وزن‌باز و فیلم سینمایی Artificial می‌گوید."
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-15T18:00:00.000Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+      "published": "2026-12-16T19:13:34.000Z",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+    },
+    {
+      "title": "اپ استور و اپل موزیک احتمالا به سیستم جست‌و‌جو مشابه چت‌بات‌ها مجهز می‌شوند",
+      "url": "https://www.zoomit.ir/software-news/473234-apple-conversational-ai-search-leak/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-16T18:55:00.000Z",
+      "summary": "کدهای نسخه‌ی آزمایشی iOS 27.4 از تجهیز اپل موزیک و اپ استور به قابلیت جست‌وجوی مکالمه‌محور با هوش مصنوعی خبر می‌دهند."
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-16T18:00:00.000Z",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-16T17:39:53.000Z",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+    },
+    {
+      "title": "دسترسی عمومی ممنوع؛ گوگل از هوش مصنوعی امنیتی «جمنای تیتانیوم» رونمایی کرد",
+      "url": "https://www.zoomit.ir/security/473297-google-gemini-titanium-cybersecurity-ai-model/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-16T16:32:23.000Z",
+      "summary": "گوگل از جمنای تیتانیوم، مدل اختصاصی امنیت سایبری با توانایی کشف آسیب‌پذیری‌های روز صفر، رونمایی کرد؛ مدلی که دردسترس عموم قرار نمی‌گیرد."
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "published": "2026-12-16T16:00:35.000Z",
+      "summary": ""
+    },
+    {
+      "title": "از تصرف اینترنت تا انقلاب پزشکی؛ مدیرعامل آنتروپیک برای هوش مصنوعی در ۲۰۲۷ چه پیش‌بینی می‌کند؟",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-ceo-ai-predictions-2027",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-16T15:30:00.000Z",
+      "summary": "مدیرعامل آنتروپیک ضمن صحبت درباره خطرات امنیتی و سایبری هوش مصنوعی در سال ۲۰۲۷، خواستار کاهش سرعت توسعه این فناوری برای حفظ کنترل بشر شد. The post از تصرف اینترنت تا انقلاب پزشکی؛ مدیرعامل آنتروپیک برای هوش مصنوعی در ۲۰۲"
+    },
+    {
+      "title": "اتحادیه اروپا: شرکت‌ها نباید از هوش مصنوعی برای اخراج کارکنان استفاده کنند",
+      "url": "https://digiato.com/artificial-intelligence/eu-ban-ai-firing-workers-right-disconnect",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-16T14:37:24.000Z",
+      "summary": "اتحادیه اروپا با ارائه قوانین جدید، خواستار ممنوعیت اخراج کارمندان توسط هوش مصنوعی و تضمین حق پاسخ ندادن به کارفرما خارج از ساعت کاری شد. The post اتحادیه اروپا: شرکت‌ها نباید از هوش مصنوعی برای اخراج کارکنان استفاده کنن"
+    },
+    {
+      "title": "چهار ایالت آمریکا برای توقف توسعه هوش مصنوعی پیشرفته از شرکت‌های بزرگ شکایت کردند",
+      "url": "https://digiato.com/artificial-intelligence/us-states-sue-ai-companies-safety",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-16T14:09:15.000Z",
+      "summary": "نام اوپن‌ای‌آی، آنتروپیک، گوگل، متا و اسپیس‌ایکس در فهرست شرکت‌هایی است که ایالت‌ها از آن‌ها شکایت کرده‌اند. The post چهار ایالت آمریکا برای توقف توسعه هوش مصنوعی پیشرفته از شرکت‌های بزرگ شکایت کردند appeared first on دی"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-16T14:00:00.000Z",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu"
     }
   ]
 }
