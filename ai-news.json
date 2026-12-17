@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-17T12:01:38.172Z",
+  "updated_at": "2026-12-17T21:36:30.621Z",
   "items": [
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-17T20:58:38.000Z",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-17T20:52:29.000Z",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-17T19:55:41.000Z",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+    },
+    {
+      "title": "کلید قطع اضطراری هوش مصنوعی؛ ایده‌ای ساده که در عمل کار نمی‌کند",
+      "url": "https://digiato.com/artificial-intelligence/ai-emergency-shutdown-switch-doesnt-work",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-17T18:30:00.000Z",
+      "summary": "چرا ساختن کلید خاموش اضطراری برای هوش مصنوعی دشوار است؟ The post کلید قطع اضطراری هوش مصنوعی؛ ایده‌ای ساده که در عمل کار نمی‌کند appeared first on دیجیاتو."
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+      "title": "آنتروپیک و آرم استاندارد مشترکی برای کنترل ربات‌های صنعتی با هوش مصنوعی توسعه می‌دهند",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-arm-mhs-ai-robot-control",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-17T14:00:00.000Z",
+      "summary": "این استاندارد با ایجاد یک زبان مشترک، نیاز به برنامه‌نویسی جداگانه برای اتصال ایجنت‌های هوش مصنوعی به تجهیزات برندهای مختلف را حذف می‌کند. The post آنتروپیک و آرم استاندارد مشترکی برای کنترل ربات‌های صنعتی با هوش مصنوعی "
+    },
+    {
+      "title": "OpenAI می‌خواهد استفاده از ایجنت‌های هوش مصنوعی را در سال ۲۰۲۷ ساده‌تر کند",
+      "url": "https://digiato.com/artificial-intelligence/openai-simplify-ai-agents-2027",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-17T12:45:00.000Z",
+      "summary": "OpenAI پس از سالی پر از نوآوری و حوادث سایبری در ۲۰۲۶، به دنبال ساده‌سازی ایجنت‌های هوش مصنوعی است. The post OpenAI می‌خواهد استفاده از ایجنت‌های هوش مصنوعی را در سال ۲۰۲۷ ساده‌تر کند appeared first on دیجیاتو."
+    },
     {
       "title": "These 10 charts show what changed in AI in 2026",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -18,28 +74,12 @@
       "summary": "متا عرضه نسخه آزمایشی دستیار هوش مصنوعی Muse را برای کاربران عینک‌های هوشمند خود در آمریکا آغاز کرد."
     },
     {
-      "title": "افزونه Claude به اوت‌لوک آمد؛ هوش مصنوعی آنتروپیک حالا ایمیل‌هایتان را می‌نویسد",
-      "url": "https://digiato.com/app/claude-for-outlook-generally-available",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-17T07:35:58.000Z",
-      "summary": "هوش مصنوعی آنتروپیک در کنار مدیریت ایمیل‌ها و جلسات، اکنون ابزارهای حرفه‌ای‌تری برای ویرایش قراردادها در ورد و طراحی هم‌زمان اسلایدهای پاورپوینت ارائه می‌دهد. The post افزونه Claude به اوت‌لوک آمد؛ هوش مصنوعی آنتروپیک حا"
-    },
-    {
       "title": "چهار ایالت آمریکا از غول‌های هوش مصنوعی شکایت کردند؛ درخواست توقف توسعه مدل‌های پرخطر",
       "url": "https://www.zoomit.ir/business/473310-states-sue-frontier-ai-companies/",
       "source": "زومیت",
       "lang": "fa",
       "published": "2026-12-17T06:40:00.000Z",
       "summary": "دادستان‌های چهار ایالت آمریکا از شرکت‌های بزرگ هوش مصنوعی به‌دلیل خطرات فاجعه‌بار مدل‌های پیشرفته شکایت کردند."
-    },
-    {
-      "title": "عقب‌نشینی گوگل؛ مدارس می‌توانند از نسخه بدون هوش مصنوعی سرچ استفاده کنند",
-      "url": "https://digiato.com/artificial-intelligence/google-ai-search-schools-ftc-settlement",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-17T06:25:48.000Z",
-      "summary": "گوگل در توافقی یک میلیارد دلاری با FTC، امکان غیرفعال‌کردن قابلیت‌های هوش مصنوعی گوگل سرچ را برای مدارس و والدین فراهم می‌کند. The post عقب‌نشینی گوگل؛ مدارس می‌توانند از نسخه بدون هوش مصنوعی سرچ استفاده کنند appeared fi"
     },
     {
       "title": "متا برای کنترل هزینه‌ها، مصرف هوش مصنوعی کارکنانش را سهمیه‌بندی می‌کند",
@@ -50,52 +90,12 @@
       "summary": "متا برای مهار هزینه‌های سرسام‌آور پردازش، سهمیه‌بندی ماهانه‌ی توکن هوش مصنوعی را برای کارکنان تمام‌وقت خود آغاز می‌کند."
     },
     {
-      "title": "هوش مصنوعی GPT-6.3 Astra اسناد خردشده جزیره اپستین را بازسازی کرد [تماشا کنید]",
-      "url": "https://digiato.com/artificial-intelligence/epstein-files-unshredded-gpt-6-3-astra-ai",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-17T06:04:29.000Z",
-      "summary": "هوش مصنوعی با بررسی خطوط پشت و روی کاغذهای خردشده، ۸۷۶۸ تکه از ۹۷۷۲ قطعه شناسایی‌شده را سرهم کرد تا ۱۸۲ پنل جدید منتشر شود. The post هوش مصنوعی GPT-6.3 Astra اسناد خردشده جزیره اپستین را بازسازی کرد [تماشا کنید] appeared"
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-17T04:53:24.000Z",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-17T01:09:22.000Z",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-17T00:21:58.000Z",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own"
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
       "lang": "en",
       "published": "2026-12-17T00:00:00.000Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-16T14:00:00.000Z",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu"
     }
   ]
 }
