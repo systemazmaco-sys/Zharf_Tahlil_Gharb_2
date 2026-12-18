@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T17:02:51.604Z",
+  "updated_at": "2026-12-18T21:24:24.013Z",
   "items": [
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-18T20:48:26.000Z",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
+      "title": "اوپن‌ای‌آی قابلیت تماس تصویری زنده را به ChatGPT اضافه کرد [تماشا کنید]",
+      "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-live-video-gpt-live-1-2",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-18T18:39:13.000Z",
+      "summary": "اوپن‌ای‌آی با معرفی GPT-Live-1.2 قابلیت تماس تصویری زنده و اشتراک‌گذاری صفحه‌نمایش را به ChatGPT اضافه کرد. The post اوپن‌ای‌آی قابلیت تماس تصویری زنده را به ChatGPT اضافه کرد [تماشا کنید] appeared first on دیجیاتو."
+    },
     {
       "title": "هوش مصنوعی «جمنای هلیوم» گوگل از راه رسید؛ جانشین «هیدروژن» با پنج سطح استدلال",
       "url": "https://www.zoomit.ir/ai-articles/473409-google-gemini-helium-ai-model/",
@@ -15,7 +31,7 @@
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-18T16:00:00.000Z",
-      "summary": "The feature is powered by a new model called GPT-Live-1.2"
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     },
     {
       "title": "هوش مصنوعی کلاد به «ده‌ها هزار» کشف احتمالی درباره اسرار حیات دست یافت",
@@ -50,12 +66,20 @@
       "summary": "مدیرعامل انتروپیک، Claude را به سگ گلدن رتریور تشبیه می‌کند و احتمال برخورداری AI از ادراکی شبیه حیوانات را مطرح می‌کند. The post مدیرعامل آنتروپیک: تصویر ذهنی من از Claude، یک سگ گلدن رتریور است appeared first on دیجیات"
     },
     {
-      "title": "کاربران فتوشاپ حالا می‌توانند قابلیت‌های هوش مصنوعی را خاموش کنند",
-      "url": "https://digiato.com/app/adobe-photoshop-and-lightroom-now-let-users-disable-generative-ai",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-18T11:09:25.000Z",
-      "summary": "ادوبی امکان غیرفعال‌سازی ابزارهای هوش مصنوعی مولد را به فتوشاپ و لایت‌روم اضافه کرده و این قابلیت را به‌زودی به نرم‌افزارهای دیگر می‌آورد. The post کاربران فتوشاپ حالا می‌توانند قابلیت‌های هوش مصنوعی را خاموش کنند appear"
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-18T08:00:00.000Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -71,31 +95,7 @@
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-18T01:32:25.000Z",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-18T01:02:00.000Z",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-    },
-    {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-17T17:00:00.000Z",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     }
   ]
 }
