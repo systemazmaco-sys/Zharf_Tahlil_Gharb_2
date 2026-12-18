@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-18T03:03:09.838Z",
+  "updated_at": "2026-12-18T11:44:13.785Z",
   "items": [
+    {
+      "title": "هوش مصنوعی جدید میرا موراتی هم‌زمان گوش می‌دهد، حرف می‌زند و کار می‌کند",
+      "url": "https://www.zoomit.ir/ai-articles/473387-thinking-machines-launches-inkling-interaction/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-18T11:10:00.000Z",
+      "summary": "استارتاپ تینکینگ ماشینز لب با مدیریت میرا موراتی، نسخه پیش‌نمایش عمومی و محدود مدل هوش مصنوعی بی‌درنگ خود را منتشر کرد."
+    },
+    {
+      "title": "کاربران فتوشاپ حالا می‌توانند قابلیت‌های هوش مصنوعی را خاموش کنند",
+      "url": "https://digiato.com/app/adobe-photoshop-and-lightroom-now-let-users-disable-generative-ai",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-18T11:09:25.000Z",
+      "summary": "ادوبی امکان غیرفعال‌سازی ابزارهای هوش مصنوعی مولد را به فتوشاپ و لایت‌روم اضافه کرده و این قابلیت را به‌زودی به نرم‌افزارهای دیگر می‌آورد. The post کاربران فتوشاپ حالا می‌توانند قابلیت‌های هوش مصنوعی را خاموش کنند appear"
+    },
+    {
+      "title": "با قابلیت جدید هوش مصنوعی کلاد، به‌جای تایپ کردن فقط حرف بزنید",
+      "url": "https://www.zoomit.ir/ai-articles/473385-anthropic-claude-quick-write-dictation/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-18T08:30:00.000Z",
+      "summary": "آنتروپیک هوش مصنوعی کلود را به قابلیت‌های صوتی جدید شامل تایپ سریع، ویرایش خودکار و ترجمه زنده مجهز کرد."
+    },
+    {
+      "title": "لب‌خوانی، حدس رمز عبور و بازسازی اسناد؛ هوش مصنوعی جنجالی GPT-6.3 Astra اینترنت را منفجر کرد",
+      "url": "https://www.zoomit.ir/ai-articles/473361-gpt-63-astra-surveillance-capabilities/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-18T07:30:00.000Z",
+      "summary": "آزمایش‌های جدید نشان می‌دهد ادعاهای وایرال درباره تبدیل GPT-6.3 Astra به ابزار جاسوسی نتایج متفاوتی به همراه داشته است."
+    },
+    {
+      "title": "آنتروپیک صدها فرضیه زیست‌شناسی تولیدشده با هوش مصنوعی را منتشر کرد",
+      "url": "https://digiato.com/interdisciplinary/anthropic-unveils-potential-biological-ai-discoveries",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-18T06:49:55.000Z",
+      "summary": "این شرکت تا ۱۰۰ میلیون دلار کمک هزینه پژوهشی برای بررسی این فرضیه‌ها ارائه می‌دهد. The post آنتروپیک صدها فرضیه زیست‌شناسی تولیدشده با هوش مصنوعی را منتشر کرد appeared first on دیجیاتو."
+    },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -26,36 +66,12 @@
       "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
-      "title": "کلید قطع اضطراری هوش مصنوعی؛ ایده‌ای ساده که در عمل کار نمی‌کند",
-      "url": "https://digiato.com/artificial-intelligence/ai-emergency-shutdown-switch-doesnt-work",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-17T18:30:00.000Z",
-      "summary": "چرا ساختن کلید خاموش اضطراری برای هوش مصنوعی دشوار است؟ The post کلید قطع اضطراری هوش مصنوعی؛ ایده‌ای ساده که در عمل کار نمی‌کند appeared first on دیجیاتو."
-    },
-    {
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
       "source": "OpenAI",
       "lang": "en",
       "published": "2026-12-17T17:00:00.000Z",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-    },
-    {
-      "title": "آنتروپیک و آرم استاندارد مشترکی برای کنترل ربات‌های صنعتی با هوش مصنوعی توسعه می‌دهند",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-arm-mhs-ai-robot-control",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-17T14:00:00.000Z",
-      "summary": "این استاندارد با ایجاد یک زبان مشترک، نیاز به برنامه‌نویسی جداگانه برای اتصال ایجنت‌های هوش مصنوعی به تجهیزات برندهای مختلف را حذف می‌کند. The post آنتروپیک و آرم استاندارد مشترکی برای کنترل ربات‌های صنعتی با هوش مصنوعی "
-    },
-    {
-      "title": "OpenAI می‌خواهد استفاده از ایجنت‌های هوش مصنوعی را در سال ۲۰۲۷ ساده‌تر کند",
-      "url": "https://digiato.com/artificial-intelligence/openai-simplify-ai-agents-2027",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-17T12:45:00.000Z",
-      "summary": "OpenAI پس از سالی پر از نوآوری و حوادث سایبری در ۲۰۲۶، به دنبال ساده‌سازی ایجنت‌های هوش مصنوعی است. The post OpenAI می‌خواهد استفاده از ایجنت‌های هوش مصنوعی را در سال ۲۰۲۷ ساده‌تر کند appeared first on دیجیاتو."
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -66,36 +82,20 @@
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
     },
     {
-      "title": "از خرید تا برنامه‌ریزی سفر؛ هوش مصنوعی میوس روی عینک‌های هوشمند متا فعال شد",
-      "url": "https://www.zoomit.ir/wearables/473315-meta-glasses-muse-ai-rollout/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-17T08:10:00.000Z",
-      "summary": "متا عرضه نسخه آزمایشی دستیار هوش مصنوعی Muse را برای کاربران عینک‌های هوشمند خود در آمریکا آغاز کرد."
-    },
-    {
-      "title": "چهار ایالت آمریکا از غول‌های هوش مصنوعی شکایت کردند؛ درخواست توقف توسعه مدل‌های پرخطر",
-      "url": "https://www.zoomit.ir/business/473310-states-sue-frontier-ai-companies/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-17T06:40:00.000Z",
-      "summary": "دادستان‌های چهار ایالت آمریکا از شرکت‌های بزرگ هوش مصنوعی به‌دلیل خطرات فاجعه‌بار مدل‌های پیشرفته شکایت کردند."
-    },
-    {
-      "title": "متا برای کنترل هزینه‌ها، مصرف هوش مصنوعی کارکنانش را سهمیه‌بندی می‌کند",
-      "url": "https://www.zoomit.ir/business/473317-meta-ai-token-budgets-employees/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-17T06:20:00.000Z",
-      "summary": "متا برای مهار هزینه‌های سرسام‌آور پردازش، سهمیه‌بندی ماهانه‌ی توکن هوش مصنوعی را برای کارکنان تمام‌وقت خود آغاز می‌کند."
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
       "lang": "en",
       "published": "2026-12-17T00:00:00.000Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-16T14:00:00.000Z",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu"
     }
   ]
 }
