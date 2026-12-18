@@ -1,13 +1,53 @@
 {
-  "updated_at": "2026-12-18T11:44:13.785Z",
+  "updated_at": "2026-12-18T17:02:51.604Z",
   "items": [
     {
-      "title": "هوش مصنوعی جدید میرا موراتی هم‌زمان گوش می‌دهد، حرف می‌زند و کار می‌کند",
-      "url": "https://www.zoomit.ir/ai-articles/473387-thinking-machines-launches-inkling-interaction/",
+      "title": "هوش مصنوعی «جمنای هلیوم» گوگل از راه رسید؛ جانشین «هیدروژن» با پنج سطح استدلال",
+      "url": "https://www.zoomit.ir/ai-articles/473409-google-gemini-helium-ai-model/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-18T11:10:00.000Z",
-      "summary": "استارتاپ تینکینگ ماشینز لب با مدیریت میرا موراتی، نسخه پیش‌نمایش عمومی و محدود مدل هوش مصنوعی بی‌درنگ خود را منتشر کرد."
+      "published": "2026-12-18T16:13:54.000Z",
+      "summary": "گوگل، جمنای هلیوم را با سرعت بالاتر، پنج سطح استدلال و پنجره‌ی زمینه‌ی یک‌میلیون توکنی، جایگزین جمنای ۴ هیدروژن کرد."
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-18T16:00:00.000Z",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2"
+    },
+    {
+      "title": "هوش مصنوعی کلاد به «ده‌ها هزار» کشف احتمالی درباره اسرار حیات دست یافت",
+      "url": "https://www.zoomit.ir/ai-articles/473401-anthropic-claude-conjectures-biology-discoveries/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-18T13:57:10.000Z",
+      "summary": "هوش مصنوعی کلاد ده‌ها هزار یافته‌ی احتمالی در زیست‌شناسی ارائه کرده است و آنتروپیک برای آزمایش آن‌ها تا ۱۰۰ میلیون دلار بودجه اختصاص می‌دهد."
+    },
+    {
+      "title": "پلتفرم جدید پرپلکسیتی برای کدنویسی با چند ایجنت هوش مصنوعی معرفی شد [تماشا کنید]",
+      "url": "https://digiato.com/artificial-intelligence/perplexity-for-engineering-launched",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-18T13:17:38.000Z",
+      "summary": "با این پلتفرم می‌توانید چند ایجنت هوش مصنوعی و مدل مختلف را برای انجام وظایف کدنویسی مدیریت کنید. The post پلتفرم جدید پرپلکسیتی برای کدنویسی با چند ایجنت هوش مصنوعی معرفی شد [تماشا کنید] appeared first on دیجیاتو."
+    },
+    {
+      "title": "اسکن سه‌بعدی با دقتی در حد ضخامت موی انسان؛ دستاورد جدید هوش مصنوعی",
+      "url": "https://www.zoomit.ir/ai-articles/473329-ai-smartphone-3d-scanning-breakthrough/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-18T13:00:00.000Z",
+      "summary": "پژوهشگران روشی نوآورانه برای سنجش ابعاد سه‌بعدی قطعات تنها با یک عکس معمولی و هوش مصنوعی ابداع کردند."
+    },
+    {
+      "title": "مدیرعامل آنتروپیک: تصویر ذهنی من از Claude، یک سگ گلدن رتریور است",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-ceo-sees-claude-as-a-loyal-golden-retriever",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-18T12:46:13.000Z",
+      "summary": "مدیرعامل انتروپیک، Claude را به سگ گلدن رتریور تشبیه می‌کند و احتمال برخورداری AI از ادراکی شبیه حیوانات را مطرح می‌کند. The post مدیرعامل آنتروپیک: تصویر ذهنی من از Claude، یک سگ گلدن رتریور است appeared first on دیجیات"
     },
     {
       "title": "کاربران فتوشاپ حالا می‌توانند قابلیت‌های هوش مصنوعی را خاموش کنند",
@@ -18,31 +58,15 @@
       "summary": "ادوبی امکان غیرفعال‌سازی ابزارهای هوش مصنوعی مولد را به فتوشاپ و لایت‌روم اضافه کرده و این قابلیت را به‌زودی به نرم‌افزارهای دیگر می‌آورد. The post کاربران فتوشاپ حالا می‌توانند قابلیت‌های هوش مصنوعی را خاموش کنند appear"
     },
     {
-      "title": "با قابلیت جدید هوش مصنوعی کلاد، به‌جای تایپ کردن فقط حرف بزنید",
-      "url": "https://www.zoomit.ir/ai-articles/473385-anthropic-claude-quick-write-dictation/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-18T08:30:00.000Z",
-      "summary": "آنتروپیک هوش مصنوعی کلود را به قابلیت‌های صوتی جدید شامل تایپ سریع، ویرایش خودکار و ترجمه زنده مجهز کرد."
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
     },
     {
-      "title": "لب‌خوانی، حدس رمز عبور و بازسازی اسناد؛ هوش مصنوعی جنجالی GPT-6.3 Astra اینترنت را منفجر کرد",
-      "url": "https://www.zoomit.ir/ai-articles/473361-gpt-63-astra-surveillance-capabilities/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-18T07:30:00.000Z",
-      "summary": "آزمایش‌های جدید نشان می‌دهد ادعاهای وایرال درباره تبدیل GPT-6.3 Astra به ابزار جاسوسی نتایج متفاوتی به همراه داشته است."
-    },
-    {
-      "title": "آنتروپیک صدها فرضیه زیست‌شناسی تولیدشده با هوش مصنوعی را منتشر کرد",
-      "url": "https://digiato.com/interdisciplinary/anthropic-unveils-potential-biological-ai-discoveries",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-18T06:49:55.000Z",
-      "summary": "این شرکت تا ۱۰۰ میلیون دلار کمک هزینه پژوهشی برای بررسی این فرضیه‌ها ارائه می‌دهد. The post آنتروپیک صدها فرضیه زیست‌شناسی تولیدشده با هوش مصنوعی را منتشر کرد appeared first on دیجیاتو."
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "lang": "en",
@@ -56,14 +80,6 @@
       "lang": "en",
       "published": "2026-12-18T01:02:00.000Z",
       "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-17T22:16:36.000Z",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
       "title": "Global post-election report",
@@ -80,22 +96,6 @@
       "lang": "en",
       "published": "2026-12-17T09:40:09.000Z",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-16T14:00:00.000Z",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu"
     }
   ]
 }
