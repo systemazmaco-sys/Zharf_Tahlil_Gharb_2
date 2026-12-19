@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-19T11:11:58.648Z",
+  "updated_at": "2026-12-19T16:12:43.870Z",
   "items": [
+    {
+      "title": "رفع چالش وریفای اکانت Claude با خدمات KYC کایا",
+      "url": "https://www.zoomit.ir/pr/473479-claude-account-verification-kaya-kyc/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-19T14:15:06.000Z",
+      "summary": "سیاست امنیتی آنتروپیک برخی کاربران کلاد را ملزم به احراز هویت کرده است و گروه کایا خدمات KYC را برای همراهی کاربران ایرانی ارائه می‌دهد."
+    },
+    {
+      "title": "هوش مصنوعی می‌تواند بی‌نظمی شرکت شما را بیشتر کند",
+      "url": "https://digiato.com/artificial-intelligence/ai-can-lead-to-more-chaos-in-your-organization",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-19T14:14:38.000Z",
+      "summary": "هوش مصنوعی ابزار بسیار قدرتمندی است، اما قدرت آن به‌تنهایی مزیت ایجاد نمی‌کند. The post هوش مصنوعی می‌تواند بی‌نظمی شرکت شما را بیشتر کند appeared first on دیجیاتو."
+    },
+    {
+      "title": "آنتروپیک بالاتر از OpenAI نزدیک به نیمی از درآمد بازار هوش مصنوعی را تصاحب کرد",
+      "url": "https://digiato.com/artificial-intelligence/ai-firms-revenue-from-large-language-models",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-19T13:23:52.000Z",
+      "summary": "درآمد آنتروپیک به‌ازای هر کاربر ۷ برابر OpenAI است. The post آنتروپیک بالاتر از OpenAI نزدیک به نیمی از درآمد بازار هوش مصنوعی را تصاحب کرد appeared first on دیجیاتو."
+    },
     {
       "title": "خداحافظی با حصارهای هوش مصنوعی؛ پروژه‌ای متن‌باز برای یکپارچه کردن ChatGPT و Claude",
       "url": "https://www.zoomit.ir/ai-articles/473327-magpie-open-source-unified-ai-gateway/",
@@ -16,14 +40,6 @@
       "lang": "fa",
       "published": "2026-12-19T07:29:33.000Z",
       "summary": "معاونت علمی اعتراض بخش خصوصی به شروط سنگین مجوز اپراتور هوش مصنوعی را وارد دانست و از دستور معاون اول رئیس‌جمهور برای بررسی مجدد آن خبر داد."
-    },
-    {
-      "title": "یکی از معروف‌ترین تولیدکنندگان جارو رباتیک از نمایشگاه CES کنار کشید",
-      "url": "https://www.zoomit.ir/business/473374-dreame-cancels-ces-2027-trouble/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-19T06:40:00.000Z",
-      "summary": "دریمی در پی انتشار گزارش‌هایی از مشکلات مالی و بدهی به تامین‌کنندگان، حضورش در نمایشگاه CES 2027 را لغو کرد."
     },
     {
       "title": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد.",
@@ -80,22 +96,6 @@
       "lang": "en",
       "published": "2026-12-18T08:00:00.000Z",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-16T20:03:38.000Z",
-      "summary": ""
     }
   ]
 }
