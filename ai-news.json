@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-12-19T02:58:37.103Z",
+  "updated_at": "2026-12-19T11:11:58.648Z",
   "items": [
     {
-      "title": "اشتهای سیری‌ناپذیر هوش مصنوعی؛ دیتاسنتر عظیم متا به ۱۰ نیروگاه اختصاصی نیاز دارد",
-      "url": "https://www.zoomit.ir/ai-articles/473371-meta-ai-data-center-power-plants/",
+      "title": "خداحافظی با حصارهای هوش مصنوعی؛ پروژه‌ای متن‌باز برای یکپارچه کردن ChatGPT و Claude",
+      "url": "https://www.zoomit.ir/ai-articles/473327-magpie-open-source-unified-ai-gateway/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-19T02:30:00.000Z",
-      "summary": "رگولاتورهای لوئیزیانا طرح ساخت هفت نیروگاه گازی جدید را برای تأمین برق دیتاسنتر هوش مصنوعی متا تصویب کردند."
+      "published": "2026-12-19T11:00:00.000Z",
+      "summary": "ابزار رایگان و متن‌باز Magpie امکان استفاده از اشتراک‌ها و مدل‌های هوش مصنوعی شرکت‌های مختلف را در دستیارهای برنامه‌نویسی فراهم می‌کند."
+    },
+    {
+      "title": "عضو معاونت علمی: اعتراض بخش خصوصی به مجوز اپراتور هوش مصنوعی وارد است؛ دستور بررسی مجدد صادر شده",
+      "url": "https://www.zoomit.ir/iran-news/473437-ai-operator-license-review-iran/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-19T07:29:33.000Z",
+      "summary": "معاونت علمی اعتراض بخش خصوصی به شروط سنگین مجوز اپراتور هوش مصنوعی را وارد دانست و از دستور معاون اول رئیس‌جمهور برای بررسی مجدد آن خبر داد."
+    },
+    {
+      "title": "یکی از معروف‌ترین تولیدکنندگان جارو رباتیک از نمایشگاه CES کنار کشید",
+      "url": "https://www.zoomit.ir/business/473374-dreame-cancels-ces-2027-trouble/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-19T06:40:00.000Z",
+      "summary": "دریمی در پی انتشار گزارش‌هایی از مشکلات مالی و بدهی به تامین‌کنندگان، حضورش در نمایشگاه CES 2027 را لغو کرد."
     },
     {
       "title": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد.",
@@ -42,46 +58,6 @@
       "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
     },
     {
-      "title": "اوپن‌ای‌آی قابلیت تماس تصویری زنده را به ChatGPT اضافه کرد [تماشا کنید]",
-      "url": "https://digiato.com/artificial-intelligence/openai-chatgpt-live-video-gpt-live-1-2",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-18T18:39:13.000Z",
-      "summary": "اوپن‌ای‌آی با معرفی GPT-Live-1.2 قابلیت تماس تصویری زنده و اشتراک‌گذاری صفحه‌نمایش را به ChatGPT اضافه کرد. The post اوپن‌ای‌آی قابلیت تماس تصویری زنده را به ChatGPT اضافه کرد [تماشا کنید] appeared first on دیجیاتو."
-    },
-    {
-      "title": "هوش مصنوعی «جمنای هلیوم» گوگل از راه رسید؛ جانشین «هیدروژن» با پنج سطح استدلال",
-      "url": "https://www.zoomit.ir/ai-articles/473409-google-gemini-helium-ai-model/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-18T16:13:54.000Z",
-      "summary": "گوگل، جمنای هلیوم را با سرعت بالاتر، پنج سطح استدلال و پنجره‌ی زمینه‌ی یک‌میلیون توکنی، جایگزین جمنای ۴ هیدروژن کرد."
-    },
-    {
-      "title": "هوش مصنوعی کلاد به «ده‌ها هزار» کشف احتمالی درباره اسرار حیات دست یافت",
-      "url": "https://www.zoomit.ir/ai-articles/473401-anthropic-claude-conjectures-biology-discoveries/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-18T13:57:10.000Z",
-      "summary": "هوش مصنوعی کلاد ده‌ها هزار یافته‌ی احتمالی در زیست‌شناسی ارائه کرده است و آنتروپیک برای آزمایش آن‌ها تا ۱۰۰ میلیون دلار بودجه اختصاص می‌دهد."
-    },
-    {
-      "title": "پلتفرم جدید پرپلکسیتی برای کدنویسی با چند ایجنت هوش مصنوعی معرفی شد [تماشا کنید]",
-      "url": "https://digiato.com/artificial-intelligence/perplexity-for-engineering-launched",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-18T13:17:38.000Z",
-      "summary": "با این پلتفرم می‌توانید چند ایجنت هوش مصنوعی و مدل مختلف را برای انجام وظایف کدنویسی مدیریت کنید. The post پلتفرم جدید پرپلکسیتی برای کدنویسی با چند ایجنت هوش مصنوعی معرفی شد [تماشا کنید] appeared first on دیجیاتو."
-    },
-    {
-      "title": "مدیرعامل آنتروپیک: تصویر ذهنی من از Claude، یک سگ گلدن رتریور است",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-ceo-sees-claude-as-a-loyal-golden-retriever",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-18T12:46:13.000Z",
-      "summary": "مدیرعامل انتروپیک، Claude را به سگ گلدن رتریور تشبیه می‌کند و احتمال برخورداری AI از ادراکی شبیه حیوانات را مطرح می‌کند. The post مدیرعامل آنتروپیک: تصویر ذهنی من از Claude، یک سگ گلدن رتریور است appeared first on دیجیات"
-    },
-    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI",
@@ -96,6 +72,30 @@
       "lang": "en",
       "published": "2026-12-18T08:00:00.000Z",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-17T09:40:09.000Z",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "published": "2026-12-16T20:03:38.000Z",
+      "summary": ""
     }
   ]
 }
