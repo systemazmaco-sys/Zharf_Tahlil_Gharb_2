@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-19T16:12:43.870Z",
+  "updated_at": "2026-12-19T20:40:48.984Z",
   "items": [
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-19T20:05:57.000Z",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
+      "title": "رمزگشایی از ذهن سگ‌ها با کلاه هوشمند مجهز به هوش مصنوعی",
+      "url": "https://www.zoomit.ir/gadget/473426-woofen-eeg-cap-dogs/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-19T19:00:00.000Z",
+      "summary": "گجت پوشیدنی جدید ووفن با ثبت امواج مغزی سگ‌ها، وضعیت خلقی، الگوهای خواب و علایق غذایی آن‌ها را تحلیل می‌کند."
+    },
+    {
+      "title": "چت‌بات‌های آموزشی به یادگیری نوجوانان آسیب می‌زنند",
+      "url": "https://www.zoomit.ir/human-science/473460-educational-ai-chatbots-teen-cognitive-performance/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-19T17:25:00.000Z",
+      "summary": "پژوهشی روی ۷۸۰ نوجوان، میان استفاده از چت‌بات‌های آموزشی و عملکرد ضعیف‌تر در حافظه، زبان و درک مطلب ارتباط یافته است."
+    },
+    {
+      "title": "زبان جدید Rattle آنتروپیک چیست؟ ابزاری برای اثبات ریاضی کدهای هوش مصنوعی",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-rattle-programming-language-ai-verification",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-19T15:30:00.000Z",
+      "summary": "زبان Rattle با الگوبرداری از Rust، به‌جای تست‌های محدود، درستی کدهای نوشته‌شده توسط هوش مصنوعی را با ریاضی ثابت می‌کند. The post زبان جدید Rattle آنتروپیک چیست؟ ابزاری برای اثبات ریاضی کدهای هوش مصنوعی appeared first on "
+    },
     {
       "title": "رفع چالش وریفای اکانت Claude با خدمات KYC کایا",
       "url": "https://www.zoomit.ir/pr/473479-claude-account-verification-kaya-kyc/",
@@ -24,22 +56,6 @@
       "lang": "fa",
       "published": "2026-12-19T13:23:52.000Z",
       "summary": "درآمد آنتروپیک به‌ازای هر کاربر ۷ برابر OpenAI است. The post آنتروپیک بالاتر از OpenAI نزدیک به نیمی از درآمد بازار هوش مصنوعی را تصاحب کرد appeared first on دیجیاتو."
-    },
-    {
-      "title": "خداحافظی با حصارهای هوش مصنوعی؛ پروژه‌ای متن‌باز برای یکپارچه کردن ChatGPT و Claude",
-      "url": "https://www.zoomit.ir/ai-articles/473327-magpie-open-source-unified-ai-gateway/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-19T11:00:00.000Z",
-      "summary": "ابزار رایگان و متن‌باز Magpie امکان استفاده از اشتراک‌ها و مدل‌های هوش مصنوعی شرکت‌های مختلف را در دستیارهای برنامه‌نویسی فراهم می‌کند."
-    },
-    {
-      "title": "عضو معاونت علمی: اعتراض بخش خصوصی به مجوز اپراتور هوش مصنوعی وارد است؛ دستور بررسی مجدد صادر شده",
-      "url": "https://www.zoomit.ir/iran-news/473437-ai-operator-license-review-iran/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-19T07:29:33.000Z",
-      "summary": "معاونت علمی اعتراض بخش خصوصی به شروط سنگین مجوز اپراتور هوش مصنوعی را وارد دانست و از دستور معاون اول رئیس‌جمهور برای بررسی مجدد آن خبر داد."
     },
     {
       "title": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد.",
@@ -66,14 +82,6 @@
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-18T20:48:26.000Z",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
-    },
-    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI",
@@ -88,14 +96,6 @@
       "lang": "en",
       "published": "2026-12-18T08:00:00.000Z",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-18T08:00:00.000Z",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
     }
   ]
 }
