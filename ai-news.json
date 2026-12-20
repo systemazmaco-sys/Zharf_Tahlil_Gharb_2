@@ -1,37 +1,53 @@
 {
-  "updated_at": "2026-12-20T11:20:28.385Z",
+  "updated_at": "2026-12-20T16:28:56.096Z",
   "items": [
     {
-      "title": "تاکید مدیرعامل نوبیتکس بر توکنیزه‌شدن دارایی‌ها و نقش هوش مصنوعی",
-      "url": "https://www.zoomit.ir/iran-news/473512-nobitex-digital-economy-tokenized-assets/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-20T10:40:00.000Z",
-      "summary": "علی خویی در رویداد اقتصاد دیجیتال ایران بر تسهیل جریان سرمایه، توکنیزه‌شدن دارایی‌های واقعی و نقش هوش مصنوعی در بازارهای مالی تأکید کرد."
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-20T16:10:00.000Z",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
     },
     {
-      "title": "شیخی: ارزیابی امنیتی اپلیکیشن‌های پرکاربر در راه است؛ برنامه پژوهشگاه ارتباطات برای هوش مصنوعی و امنیت سایبری",
-      "url": "https://www.zoomit.ir/report/473519-iran-popular-apps-security-assessment/",
+      "title": "گراک از ChatGPT یک قدم فراتر رفت؛ معامله در بازارهای مالی بدون تأیید انسان",
+      "url": "https://www.zoomit.ir/ai-articles/473457-robinhood-enables-grok-automated-trading/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-20T10:20:00.000Z",
-      "summary": "پژوهشگاه ارتباطات از مصوبه مرکز ملی فضای مجازی برای الزام اپلیکیشن‌های پرکاربر به دریافت تاییدیه امنیتی و ابلاغ قریب‌الوقوع آن خبر داد."
+      "published": "2026-12-20T15:50:00.000Z",
+      "summary": "کاربران کارگزاری رابین‌هود از این پس می‌توانند مدیریت و انجام معاملات خود را بدون نیاز به تأیید نهایی به گراک بسپارند."
     },
     {
-      "title": "اپل نسل جدید ایجنت‌های هوش مصنوعی را برای سیری توسعه می‌دهد",
-      "url": "https://digiato.com/artificial-intelligence/apple-siri-on-device-ai-agents",
+      "title": "هوش مصنوعی هزاران تناقض در قوانین آمریکا پیدا کرد؛ پس چرا نمی‌تواند جای قاضی را بگیرد؟",
+      "url": "https://www.zoomit.ir/ai-articles/473455-ai-us-law-logical-contradictions/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-20T15:10:00.000Z",
+      "summary": "بررسی میلیون‌ها بند قانونی با ابزارهای استدلال ریاضی، هزاران تناقض را در قوانین آمریکا آشکار کرد؛ اما قضاوت حقوقی پیچیده‌تر از حل معادلات است."
+    },
+    {
+      "title": "مطالعه جدید: نوجوانانی که از چت‌بات‌های آموزشی استفاده می‌کنند، عملکرد شناختی ضعیف‌تری دارند",
+      "url": "https://digiato.com/artificial-intelligence/teens-educational-ai-chatbots-cognitive-performance",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-20T09:39:24.000Z",
-      "summary": "آگهی استخدام جدید اپل نشان می‌دهد تیم سیری درحال توسعه نسل جدید ایجنت‌های هوش مصنوعی است. The post اپل نسل جدید ایجنت‌های هوش مصنوعی را برای سیری توسعه می‌دهد appeared first on دیجیاتو."
+      "published": "2026-12-20T13:44:00.000Z",
+      "summary": "پژوهشی نشان می‌دهد نوجوانانی که از چت‌بات‌های آموزشی هوش مصنوعی استفاده می‌کنند، در آزمون‌های شناختی امتیاز کمتری از همسالان خود کسب می‌کنند. The post مطالعه جدید: نوجوانانی که از چت‌بات‌های آموزشی استفاده می‌کنند، عملکر"
     },
     {
-      "title": "وقتی هوش مصنوعی خودش را توسعه می‌دهد؛ پژوهشگران از نیمی از تصمیم‌ها بی‌خبرند",
-      "url": "https://www.zoomit.ir/ai-articles/473451-openai-researchers-ai-decisions-codex/",
+      "title": "هوش مصنوعی اوپن‌ای‌آی به حل یکی از سخت‌ترین مسائل ریاضی جهان نزدیک شد",
+      "url": "https://www.zoomit.ir/ai-articles/473530-openai-millennium-math-problem/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-20T08:50:00.000Z",
-      "summary": "یافته‌های جدید نشان می‌دهد پژوهشگران اوپن‌ای‌آی در جریان نیمی از تصمیم‌های کلیدی ابزارهای خودکار خود نیستند."
+      "published": "2026-12-20T13:15:43.000Z",
+      "summary": "اوپن‌ای‌آی مدعی است که هوش مصنوعی‌اش بخش اصلی یکی از مسائل میلیون‌دلاری ریاضیات را پس از ۶۰ سال اثبات کرد."
+    },
+    {
+      "title": "Educational AI Chatbot Use Linked to Cognitive Decline in Adolescents",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ESmRONXhxLWV4X1JXQzgzWmNaeld5M0p2bUZPMDBjY3hRRVZMcmt0R2ViV0xwYVo2cVVYYjBoN1FxQW9ibXdBSjlmY3dFWXEzSUI1bDlYQQ?oc=5",
+      "source": "OECD AI Policy Observatory",
+      "lang": "fa",
+      "published": "2026-12-20T10:49:31.000Z",
+      "summary": "Educational AI Chatbot Use Linked to Cognitive Decline in Adolescents OECD AI Policy Observatory"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -50,12 +66,12 @@
       "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-18T23:43:27.000Z",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+      "title": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد.",
+      "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxOd3V3X1hweWNiUHlmb1NRUHdYd1RKMWtINngtRWxmZDBTOVN0bDBNaWZtdGUzMkw2Wng2NDJxZzVqMC1yQ2NKQVhkN3NyTzdYRW11MXZYNjF2MTB5R3JQc1BpOTg3N1NLOW5iS2pZM3daUmdYNmNla3g4ZFVlemh4M3BqR0RzSW52Wm5YWHQwT25yMHVBRzlWWDQwQWtfc05UT1ZCUW9EeEk5aU9ndUFaTVdIZnFOR1B5VDRLOUF2VTNrVDFBSTJ2OXJCZHMxQXdhYzBKV1JHTXNleEZVTFFwT3lPc09EMmlra3pkNlJjYmhwWXo0dnFjMDBzQ1E2WEtSWXd3SldOeG9kOXNRU2RVaGNCUjRsUVo4TkxYNFZjMkV4NF9hN2gyejJnS3BIQ3RKOGVDanczZ0dmVDZybU9QTEVmWFliSy1NNkpBbkdNUjczOTVwUWtRa25ldHFhUUUwdXRVQ3JtY3RLb290RlFhQkhXQjJfY0lFNnVGVEw0dE9ZTllCa2xtYU5VUHY4WHl6dmxkZWt4VUdCSVdua2R0MlNIbFdUVkhhTEpKLWJkTUk5NXducHVmS1lHSG1UUlVsczZZeFpEdnNraFZ6eEpHb2syUVpSczFwWUFNQjBsNXBBbE51alJIckZ0M2pHOHZvSTJUMmZDSVF2SWhjVWxXSzZTSDQ4X1hWWVZxNU5vNHZDRUJLV2IwSjRkTS1JWjBwY21NaDVfTUgzbXBTc2NQcm1uSVVCNXR5SFhJeC1zZWtPelp6X1BPTFVKTktuM2ZENm9ucndod0hsbjR3c2pKc3o5c3hLU1YxUkNuRDVuLW5hX0lweXhaWnkxbHdqZE96Q3V1ZTluUm1wY18xTnJSUg?oc=5",
+      "source": "Facebook",
+      "lang": "fa",
+      "published": "2026-12-19T00:19:25.000Z",
+      "summary": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد. Facebook"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -80,22 +96,6 @@
       "lang": "en",
       "published": "2026-12-18T08:00:00.000Z",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-17T09:40:09.000Z",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-16T20:03:38.000Z",
-      "summary": ""
     }
   ]
 }
