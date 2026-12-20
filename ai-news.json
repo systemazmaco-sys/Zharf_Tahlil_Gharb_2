@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T20:40:48.984Z",
+  "updated_at": "2026-12-20T02:43:45.855Z",
   "items": [
+    {
+      "title": "چت‌هایتان با هوش مصنوعی متا ممکن است به تبلیغات اینستاگرام تبدیل شوند",
+      "url": "https://www.zoomit.ir/ai-articles/473422-meta-muse-ai-ad-targeting/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-19T21:40:00.000Z",
+      "summary": "متا قصد دارد خلاصه‌ای از علایق و خریدهای کاربران در چت‌بات Muse را برای نمایش تبلیغات هدفمند به فیسبوک و اینستاگرام منتقل کند."
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-19T20:43:28.000Z",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -34,14 +50,6 @@
       "summary": "زبان Rattle با الگوبرداری از Rust، به‌جای تست‌های محدود، درستی کدهای نوشته‌شده توسط هوش مصنوعی را با ریاضی ثابت می‌کند. The post زبان جدید Rattle آنتروپیک چیست؟ ابزاری برای اثبات ریاضی کدهای هوش مصنوعی appeared first on "
     },
     {
-      "title": "رفع چالش وریفای اکانت Claude با خدمات KYC کایا",
-      "url": "https://www.zoomit.ir/pr/473479-claude-account-verification-kaya-kyc/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-19T14:15:06.000Z",
-      "summary": "سیاست امنیتی آنتروپیک برخی کاربران کلاد را ملزم به احراز هویت کرده است و گروه کایا خدمات KYC را برای همراهی کاربران ایرانی ارائه می‌دهد."
-    },
-    {
       "title": "هوش مصنوعی می‌تواند بی‌نظمی شرکت شما را بیشتر کند",
       "url": "https://digiato.com/artificial-intelligence/ai-can-lead-to-more-chaos-in-your-organization",
       "source": "دیجیاتو",
@@ -72,14 +80,6 @@
       "lang": "en",
       "published": "2026-12-18T23:43:27.000Z",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-18T22:19:44.000Z",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
