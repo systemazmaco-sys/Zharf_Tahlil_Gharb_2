@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-20T20:52:46.057Z",
+  "updated_at": "2026-12-21T02:59:26.066Z",
   "items": [
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-21T01:00:00.000Z",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
+    {
+      "title": "جنگ مدل‌های زبانی؛ Mistral AI در پلتفرم Arena رتبه اول را از OpenAI ربود",
+      "url": "https://www.zoomit.ir/ai-articles/473467-mistral-5-flash-nano-released/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-20T23:15:00.000Z",
+      "summary": "میسترال دو مدل جدید Mistral 5 Flash و Nano را با سرعت بالاتر و هزینه‌ای بسیار کمتر روانه‌ی رقابت هوش مصنوعی کرد."
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-20T21:48:42.000Z",
+      "summary": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-20T21:05:06.000Z",
+      "summary": "The House could take up the bill on Monday."
+    },
     {
       "title": "تب هوش مصنوعی به بازار خودرو رسید؛ جیپ و رم احتمالاً گران‌تر می‌شوند",
       "url": "https://www.zoomit.ir/economics/473464-stellantis-us-vehicle-price-hike/",
@@ -34,44 +66,12 @@
       "summary": "ببینید جک دورسی چگونه در شرکت بلاک با هوش سازمانی، حافظه مشترک می‌سازد و نقش مدیران را تغییر می‌دهد. The post ساخت مغز هوش مصنوعی برای شرکت؛ در آزمایشگاه عجیب بنیان‌گذار توییتر چه می‌گذرد؟ appeared first on دیجیاتو."
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-20T17:26:34.000Z",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-20T16:10:00.000Z",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
-    },
-    {
-      "title": "گراک از ChatGPT یک قدم فراتر رفت؛ معامله در بازارهای مالی بدون تأیید انسان",
-      "url": "https://www.zoomit.ir/ai-articles/473457-robinhood-enables-grok-automated-trading/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-20T15:50:00.000Z",
-      "summary": "کاربران کارگزاری رابین‌هود از این پس می‌توانند مدیریت و انجام معاملات خود را بدون نیاز به تأیید نهایی به گراک بسپارند."
-    },
-    {
       "title": "Educational AI Chatbot Use Linked to Cognitive Decline in Adolescents",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ESmRONXhxLWV4X1JXQzgzWmNaeld5M0p2bUZPMDBjY3hRRVZMcmt0R2ViV0xwYVo2cVVYYjBoN1FxQW9ibXdBSjlmY3dFWXEzSUI1bDlYQQ?oc=5",
       "source": "OECD AI Policy Observatory",
       "lang": "fa",
       "published": "2026-12-20T10:49:31.000Z",
       "summary": "Educational AI Chatbot Use Linked to Cognitive Decline in Adolescents OECD AI Policy Observatory"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-19T20:43:28.000Z",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
     },
     {
       "title": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد.",
