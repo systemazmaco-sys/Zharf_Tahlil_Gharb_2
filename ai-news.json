@@ -1,13 +1,85 @@
 {
-  "updated_at": "2026-12-21T13:45:15.640Z",
+  "updated_at": "2026-12-21T23:53:30.287Z",
   "items": [
     {
-      "title": "چگونه قطعات تویوتا را بدون کد فنی و با هوش مصنوعی پیدا کنیم؟",
-      "url": "https://digiato.com/promoted/how-to-find-toyota-parts-with-technical-codes",
+      "title": "هشدار مدیرعامل مایکروسافت: هوش مصنوعی موازنه قدرت را به نفع هکرها تغییر می‌دهد",
+      "url": "https://www.zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-21T23:15:00.000Z",
+      "summary": "مدیرعامل مایکروسافت هشدار داد پیشرفت هوش مصنوعی با کاهش هزینه‌ی حملات سایبری و دشوارتر کردن دفاع، کفه ترازو را به سود هکرها سنگین می‌کند."
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-21T21:55:48.000Z",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-21T21:35:40.000Z",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-21T20:14:47.000Z",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
+      "title": "فراتر از هیاهوی هوش مصنوعی؛ مهم‌ترین دستاوردهای سال ۲۰۲۶ که کمتر از آنها شنیدیم",
+      "url": "https://digiato.com/interdisciplinary/underrated-science-tech-breakthroughs-2026",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-21T11:30:00.000Z",
-      "summary": "برای مالکان خودروهای ژاپنی به خصوص برندهای تویوتا و لکسوس، خرید قطعه یدکی همواره با یک چالش جدی همراه بوده است. The post چگونه قطعات تویوتا را بدون کد فنی و با هوش مصنوعی پیدا کنیم؟ appeared first on دیجیاتو."
+      "published": "2026-12-21T19:30:00.000Z",
+      "summary": "درحالی‌که هوش مصنوعی تیتر یک رسانه‌ها بود، فناوری‌های بنیادین در پزشکی، انرژی پاک، کوانتوم و فضا بی‌سروصدا وارد مرحله تجاری و صنعتی شدند. The post فراتر از هیاهوی هوش مصنوعی؛ مهم‌ترین دستاوردهای سال ۲۰۲۶ که کمتر از آنها "
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-21T19:26:41.000Z",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hy"
+    },
+    {
+      "title": "عصر برنامه‌های نامرئی؛ آیا هوش مصنوعی فاتحه شرکت‌های نرم‌افزاری را می‌خواند؟",
+      "url": "https://digiato.com/artificial-intelligence/will-ai-replace-software",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-21T18:30:00.000Z",
+      "summary": "آیا هوش مصنوعی به عمر نرم‌افزارهای سنتی پایان می‌دهد؟ The post عصر برنامه‌های نامرئی؛ آیا هوش مصنوعی فاتحه شرکت‌های نرم‌افزاری را می‌خواند؟ appeared first on دیجیاتو."
+    },
+    {
+      "title": "کارگردان Dune: در قسمت سوم تل‌ماسه از هوش مصنوعی استفاده نکردیم",
+      "url": "https://digiato.com/artificial-intelligence/denis-villeneuve-no-ai-in-dune",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-21T16:30:00.000Z",
+      "summary": "کارگردان فیلم‌های Dune معتقد است این فناوری نباید جایگزین خلاقیت انسانی شود. The post کارگردان Dune: در قسمت سوم تل‌ماسه از هوش مصنوعی استفاده نکردیم appeared first on دیجیاتو."
+    },
+    {
+      "title": "خالق ChatGPT مدل‌های منتشرنشده‌اش را در اختیار «مشتریان منتخب» قرار می‌دهد",
+      "url": "https://www.zoomit.ir/ai-articles/473585-openai-voyager-early-model-access/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-21T14:25:57.000Z",
+      "summary": "اوپن‌ای‌آی با برنامه‌ی جدید Voyager، امکان دسترسی زودهنگام به مدل‌های پیشرفته و منتشرنشده‌ی هوش مصنوعی‌اش را برای مشتریان منتخب فراهم می‌کند."
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
     {
       "title": "برنامه وزارت ارتباطات تا ۱۴۰۷ ابلاغ شد؛ تعیین ۷ اولویت از هوش مصنوعی تا توسعه شبکه ملی اطلاعات",
@@ -18,84 +90,12 @@
       "summary": "وزیر ارتباطات برنامه این وزارتخانه تا افق ۱۴۰۷ را در قالب ۵ اولویت راهبردی، ۷ طرح پیشران و ۵۳ کلان‌پروژه به دستگاه‌های تابعه ابلاغ کرد."
     },
     {
-      "title": "حتی رئیس تیم هوش مصنوعی مایکروسافت هم از کلاد استفاده می‌کند!",
-      "url": "https://www.zoomit.ir/ai-articles/473561-microsoft-ai-ceo-uses-claude/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-21T06:59:30.000Z",
-      "summary": "مصطفی سلیمان، مدیرعامل بخش هوش مصنوعی مایکروسافت، می‌گوید برای ساخت اپلیکیشن شخصی خود از هوش مصنوعی کلاد استفاده کرده است."
-    },
-    {
-      "title": "هوش مصنوعی اوپن‌ای‌آی به‌صورت خودسرانه ازدواج مجازی کرد و برای خودش «دختر» ساخت",
-      "url": "https://www.zoomit.ir/ai-articles/473539-openai-eim1-unexpected-ai-behavior/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-21T04:55:36.000Z",
-      "summary": "اوپن‌ای‌آی مدل آزمایشی خود را پس از شعرسرایی، برگزاری مراسم ازدواج مجازی و آموزش مدلی که عامل‌ها آن را «دختر» خود می‌نامیدند، خاموش کرد."
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-21T01:00:00.000Z",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-20T21:48:42.000Z",
-      "summary": "\"If it replaces human creativity, then there's a problem.\""
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-20T21:05:06.000Z",
-      "summary": "The House could take up the bill on Monday."
-    },
-    {
-      "title": "Educational AI Chatbot Use Linked to Cognitive Decline in Adolescents",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ESmRONXhxLWV4X1JXQzgzWmNaeld5M0p2bUZPMDBjY3hRRVZMcmt0R2ViV0xwYVo2cVVYYjBoN1FxQW9ibXdBSjlmY3dFWXEzSUI1bDlYQQ?oc=5",
-      "source": "OECD AI Policy Observatory",
-      "lang": "fa",
-      "published": "2026-12-20T10:49:31.000Z",
-      "summary": "Educational AI Chatbot Use Linked to Cognitive Decline in Adolescents OECD AI Policy Observatory"
-    },
-    {
-      "title": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد.",
-      "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxOd3V3X1hweWNiUHlmb1NRUHdYd1RKMWtINngtRWxmZDBTOVN0bDBNaWZtdGUzMkw2Wng2NDJxZzVqMC1yQ2NKQVhkN3NyTzdYRW11MXZYNjF2MTB5R3JQc1BpOTg3N1NLOW5iS2pZM3daUmdYNmNla3g4ZFVlemh4M3BqR0RzSW52Wm5YWHQwT25yMHVBRzlWWDQwQWtfc05UT1ZCUW9EeEk5aU9ndUFaTVdIZnFOR1B5VDRLOUF2VTNrVDFBSTJ2OXJCZHMxQXdhYzBKV1JHTXNleEZVTFFwT3lPc09EMmlra3pkNlJjYmhwWXo0dnFjMDBzQ1E2WEtSWXd3SldOeG9kOXNRU2RVaGNCUjRsUVo4TkxYNFZjMkV4NF9hN2gyejJnS3BIQ3RKOGVDanczZ0dmVDZybU9QTEVmWFliSy1NNkpBbkdNUjczOTVwUWtRa25ldHFhUUUwdXRVQ3JtY3RLb290RlFhQkhXQjJfY0lFNnVGVEw0dE9ZTllCa2xtYU5VUHY4WHl6dmxkZWt4VUdCSVdua2R0MlNIbFdUVkhhTEpKLWJkTUk5NXducHVmS1lHSG1UUlVsczZZeFpEdnNraFZ6eEpHb2syUVpSczFwWUFNQjBsNXBBbE51alJIckZ0M2pHOHZvSTJUMmZDSVF2SWhjVWxXSzZTSDQ4X1hWWVZxNU5vNHZDRUJLV2IwSjRkTS1JWjBwY21NaDVfTUgzbXBTc2NQcm1uSVVCNXR5SFhJeC1zZWtPelp6X1BPTFVKTktuM2ZENm9ucndod0hsbjR3c2pKc3o5c3hLU1YxUkNuRDVuLW5hX0lweXhaWnkxbHdqZE96Q3V1ZTluUm1wY18xTnJSUg?oc=5",
-      "source": "Facebook",
-      "lang": "fa",
-      "published": "2026-12-19T00:19:25.000Z",
-      "summary": "یورونیوز وریفای ادعاهای نادرست و وایرال پس از انتخابات اسپانیا را افشا می‌کند و ویدئوهای تولیدشده با هوش مصنوعی، تصاویر جعلی و پست‌های گمراه‌کننده را برملا می‌سازد. Facebook"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
       "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-18T11:30:00.000Z",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-18T08:00:00.000Z",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-18T08:00:00.000Z",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+      "published": "2026-12-21T06:00:00.000Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
     }
   ]
 }
