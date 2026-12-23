@@ -1,29 +1,77 @@
 {
-  "updated_at": "2026-12-23T12:51:02.821Z",
+  "updated_at": "2026-12-23T22:23:19.619Z",
   "items": [
     {
-      "title": "ضربه سخت به انویدیا؛ غول‌های چینی به سراغ تراشه‌های هوش مصنوعی اینتل رفتند",
-      "url": "https://digiato.com/growth-hacking/intel-wins-china-ai-chip-commitments",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-23T11:49:45.000Z",
-      "summary": "توقف ارسال تراشه‌های انویدیا به چین به دلیل کنترل‌های صادراتی آمریکا، فرصتی بی‌سابقه برای بازگشت اینتل به رقابت هوش مصنوعی فراهم کرده است. The post ضربه سخت به انویدیا؛ غول‌های چینی به سراغ تراشه‌های هوش مصنوعی اینتل رفت"
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-23T22:19:38.000Z",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
     },
     {
-      "title": "اپیک گیمز استفاده از کد و محتوای بازی‌های خود را برای آموزش هوش مصنوعی ممنوع کرد",
-      "url": "https://digiato.com/artificial-intelligence/epic-games-bans-ai-training-game-code",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-23T10:10:34.000Z",
-      "summary": "مدیرعامل اپیک گیمز می‌گوید این ممنوعیت برای محافظت از حقوق سایر سازندگان در فورتنایت وضع شده و آنریل انجین را شامل نمی‌شود. The post اپیک گیمز استفاده از کد و محتوای بازی‌های خود را برای آموزش هوش مصنوعی ممنوع کرد appear"
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-23T18:51:10.000Z",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f"
     },
     {
-      "title": "۱۰ هزار مهارت مخرب هوش مصنوعی با هدف سرقت اطلاعات کاربران ویندوز کشف شد",
-      "url": "https://digiato.com/artificial-intelligence/10000-malicious-ai-agent-skills-windows-vercel",
+      "title": "از لب‌خوانی تا کشف رمز؛ ادعاها درباره هوش مصنوعی جدید اوپن‌ای‌آی واقعی است؟",
+      "url": "https://digiato.com/artificial-intelligence/openai-ai-claims-fact-check",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-23T08:24:28.000Z",
-      "summary": "مهاجمان با ساخت نسخه‌های هم‌نام مهارت‌های محبوب و دستکاری آمار نصب، فهرست‌های پلتفرم skills.sh را هدف قرار داده‌اند. The post ۱۰ هزار مهارت مخرب هوش مصنوعی با هدف سرقت اطلاعات کاربران ویندوز کشف شد appeared first on دیجی"
+      "published": "2026-12-23T18:30:00.000Z",
+      "summary": "هوش مصنوعی GPT-6.3 Astra؛ از لب‌خوانی تا کشف رمز گوشی، واقعیت یا اغراق؟ The post از لب‌خوانی تا کشف رمز؛ ادعاها درباره هوش مصنوعی جدید اوپن‌ای‌آی واقعی است؟ appeared first on دیجیاتو."
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-23T17:00:00.000Z",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-23T17:00:00.000Z",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had "
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-23T16:43:29.000Z",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "title": "۵ پرسش مهم درباره آینده علم؛ آیا هوش مصنوعی جای دانشمندان را می‌گیرد؟",
+      "url": "https://digiato.com/interdisciplinary/will-ai-replace-scientists-five-challenges-facing-modern-research",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-23T16:30:00.000Z",
+      "summary": "هوش مصنوعی می‌تواند کشف‌های علمی را سرعت ببخشد؛ اما آینده پژوهشگران، کیفیت مقالات و نقش انسان در علم را با پرسش‌هایی جدی روبه‌رو می‌کند. The post ۵ پرسش مهم درباره آینده علم؛ آیا هوش مصنوعی جای دانشمندان را می‌گیرد؟ appe"
+    },
+    {
+      "title": "هوش مصنوعی می‌تواند انتشار کربن جهان را تا سال ۲۰۴۰ حدود ۱۱ درصد افزایش دهد",
+      "url": "https://www.zoomit.ir/energy-environment/473640-ai-global-carbon-emissions-2040/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-23T15:35:00.000Z",
+      "summary": "مطالعه‌ای جدید نشان می‌دهد بدون مداخله‌ی دولت‌ها، مصرف برق دیتاسنترها و نقش هوش مصنوعی در استخراج سوخت فسیلی، انتشار کربن را به‌شدت بالا می‌برد."
+    },
+    {
+      "title": "پروژه لوپ؛ ۴۰۰ ربات انسان‌نمای Figure AI در مرکزی جدید کارهای خانه را یاد می‌گیرند [تماشا کنید]",
+      "url": "https://digiato.com/robotics/figure-ai-the-loop-400-humanoid-robots",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-23T13:05:38.000Z",
+      "summary": "ربات‌ها با اشتراک‌گذاری خطاها و موفقیت‌های خود در هر ۵ دقیقه، فرایند یادگیری را به‌صورت جمعی سرعت می‌بخشند. The post پروژه لوپ؛ ۴۰۰ ربات انسان‌نمای Figure AI در مرکزی جدید کارهای خانه را یاد می‌گیرند [تماشا کنید] appeare"
     },
     {
       "title": "ریاضی‌دانان، سازنده ChatGPT را به چالش کشیدند: راه‌حل مسائل میلیون‌دلاری را توضیح دهید",
@@ -34,20 +82,12 @@
       "summary": "ریاضی‌دانان شرکت‌های اوپن‌ای‌آی و آنتروپیک را به دلیل منتشر نکردن جزئیات حل مسائل بزرگ ریاضی به چالش کشیدند."
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-22T21:13:30.000Z",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-22T20:43:51.000Z",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -56,46 +96,6 @@
       "lang": "en",
       "published": "2026-12-22T19:00:00.000Z",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "title": "مجوزهای گران، ترس از انحصار و رقابت نابرابر؛ بخش خصوصی خواستار توقف طرح اپراتوری هوش مصنوعی است",
-      "url": "https://www.zoomit.ir/report/472689-iran-ai-operators-private-sector-concerns/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-22T17:30:00.000Z",
-      "summary": "نمایندگان اتاق تهران و نصر تهران با انتقاد از گستردگی دامنه پروانه اپراتور هوش مصنوعی و شروط سنگین آن، خواستار توقف اجرا و بازنگری مصوبه شدند."
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-22T16:41:50.000Z",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-    },
-    {
-      "title": "مدیرعامل اپیک گیمز در دفاع از هوش مصنوعی: ساخت بازی‌ها بیش‌ازحد پرهزینه و زمان‌بر شده است",
-      "url": "https://www.zoomit.ir/ai-articles/473566-epic-games-tim-sweeney-ai/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-22T15:10:00.000Z",
-      "summary": "تیم سوئینی هشداری جدی به منتقدان هوش مصنوعی داد و ادعا کرد نادیده گرفتن این فناوری توسعه‌دهندگان بازی را به نابودی می‌کشاند."
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-22T12:00:00.000Z",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba"
     }
   ]
 }
