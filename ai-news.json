@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:23:19.619Z",
+  "updated_at": "2026-12-24T03:59:16.618Z",
   "items": [
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -26,6 +26,14 @@
       "summary": "هوش مصنوعی GPT-6.3 Astra؛ از لب‌خوانی تا کشف رمز گوشی، واقعیت یا اغراق؟ The post از لب‌خوانی تا کشف رمز؛ ادعاها درباره هوش مصنوعی جدید اوپن‌ای‌آی واقعی است؟ appeared first on دیجیاتو."
     },
     {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-23T18:12:10.000Z",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
       "title": "See the data behind our investigation of deaths at the border",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "source": "MIT Technology Review",
@@ -40,14 +48,6 @@
       "lang": "en",
       "published": "2026-12-23T17:00:00.000Z",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had "
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-23T16:43:29.000Z",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
     },
     {
       "title": "۵ پرسش مهم درباره آینده علم؛ آیا هوش مصنوعی جای دانشمندان را می‌گیرد؟",
@@ -90,12 +90,12 @@
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI",
       "lang": "en",
-      "published": "2026-12-22T19:00:00.000Z",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ]
 }
