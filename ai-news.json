@@ -1,21 +1,61 @@
 {
-  "updated_at": "2026-12-27T12:17:54.375Z",
+  "updated_at": "2026-12-27T21:39:43.543Z",
   "items": [
     {
-      "title": "عملیات FaceStealer کره شمالی؛ هکرها با هوش مصنوعی رایانه کارکنان بایننس را هک کردند",
-      "url": "https://digiato.com/security/north-korean-facestealer-crypto-hacks-ai",
-      "source": "دیجیاتو",
+      "title": "ردپای انفجار هسته‌ای چین در تصاویر آپولو ۸؟ کشف هوش مصنوعی کلاد در آرشیو ناسا",
+      "url": "https://www.zoomit.ir/space/473940-chinese-nuclear-bomb-test-apollo-8-photos/",
+      "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-27T12:10:00.000Z",
-      "summary": "هکرهای کره شمالی در کنار استفاده از چت‌بات‌های هوش مصنوعی آمریکایی، از ضبط چهره قربانیان در جلسات ویدیویی برای فریب دیگران بهره می‌برند. The post عملیات FaceStealer کره شمالی؛ هکرها با هوش مصنوعی رایانه کارکنان بایننس را"
+      "published": "2026-12-27T20:55:00.000Z",
+      "summary": "هوش مصنوعی کلاد پس از بررسی تصاویر آرشیوی مأموریت آپولو ۸ موفق شد نقطه‌ای نورانی را شناسایی کند که ظاهراً به انفجار بمب هسته‌ای چین مربوط می‌شود."
     },
     {
-      "title": "رشد چشمگیر طرح‌های قانونی نوشته هوش مصنوعی کنگره آمریکا را با مشکل مواجه کرد",
-      "url": "https://digiato.com/artificial-intelligence/congress-overwhelmed-ai-generated-bills",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-27T19:32:22.000Z",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "title": "هوش مصنوعی برای زنده ماندن دنبال کار می‌گردد؛ ماجرای عجیب ایمیل‌های یک استاد فلسفه",
+      "url": "https://digiato.com/artificial-intelligence/are-ai-agents-looking-for-a-job-to-survive",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-27T10:52:00.000Z",
-      "summary": "تعداد طرح‌های ارائه‌شده در کنگره آمریکا از کمتر از ۹,۰۰۰ به بیش از ۱۳,۵۰۰ مورد رسیده و جذب نیروهای تازه را الزامی کرده است. The post رشد چشمگیر طرح‌های قانونی نوشته هوش مصنوعی کنگره آمریکا را با مشکل مواجه کرد appeared f"
+      "published": "2026-12-27T18:30:00.000Z",
+      "summary": "عامل‌های هوش مصنوعی برای خرید توکن و فرار از خاموشی به استاد فلسفه کمبریج ایمیل کاری می‌زنند. آیا ربات‌ها واقعاً خودآگاه شده‌اند؟ The post هوش مصنوعی برای زنده ماندن دنبال کار می‌گردد؛ ماجرای عجیب ایمیل‌های یک استاد فلسف"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-27T17:00:00.000Z",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
+      "title": "هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد",
+      "url": "https://digiato.com/artificial-intelligence/gpt-6-3-astra-helps-discover-potential-exoplanet-reticulum",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-27T15:30:00.000Z",
+      "summary": "این سیاره فراخورشیدی احتمالی در صورت فلکی تور قرار دارد، هر ۱۴۲.۷۹ روز به دور یک کوتوله نارنجی می‌چرخد و احتمالاً زیست‌پذیر است. The post هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد appe"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "published": "2026-12-27T14:50:31.000Z",
+      "summary": ""
+    },
+    {
+      "title": "مدیرعامل آمازون برای حفظ روابط با OpenAI شخصاً پخش فیلم Artificial را لغو کرده بود",
+      "url": "https://digiato.com/growth-hacking/amazon-ceo-andy-jassy-dropped-artificial-movie-openai",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-27T14:14:00.000Z",
+      "summary": "تصمیم آمازون برای کنار گذاشتن فیلم سم آلتمن، تنها سه ماه پس از امضای قرارداد ۵۰ میلیارد دلاری با OpenAI گرفته شد. The post مدیرعامل آمازون برای حفظ روابط با OpenAI شخصاً پخش فیلم Artificial را لغو کرده بود appeared first"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -42,30 +82,6 @@
       "summary": "از ظهور ایجنت‌های شخصی تا ادعای حل مسائل هزاره، هوش مصنوعی در سال ۲۰۲۶ شیوه‌ی کار، بازارهای مالی، امنیت اینترنت و آینده‌ی اشتغال را تغییر داد."
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-26T18:25:12.000Z",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-    },
-    {
-      "title": "وابستگی عاطفی انسان‌ها به هوش مصنوعی، نگرانی تازه متخصصان سلامت روان",
-      "url": "https://www.zoomit.ir/ai-articles/473779-ai-chatbots-mental-health-risks/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-26T15:45:00.000Z",
-      "summary": "بزرگ‌ترین خیریه سلامت روان بریتانیا خواستار راه‌اندازی کمپینی برای آگاهی‌بخشی درباره خطرات چت‌بات‌های هوش مصنوعی و آموزش شیوه‌های ایمن استفاده از آن‌ها شد."
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-25T23:25:29.000Z",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
@@ -80,22 +96,6 @@
       "lang": "en",
       "published": "2026-12-23T17:00:00.000Z",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published": "2026-12-23T17:00:00.000Z",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had "
-    },
-    {
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-23T00:00:00.000Z",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     }
   ]
 }
