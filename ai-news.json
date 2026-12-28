@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-28T03:47:48.493Z",
+  "updated_at": "2026-12-28T15:01:27.166Z",
   "items": [
+    {
+      "title": "وقتی هوش مصنوعی برای درمان بیماران تصمیم می‌گیرد؛ کنگره آمریکا به‌دنبال وضع محدودیت است",
+      "url": "https://www.zoomit.ir/ai-articles/473908-congress-ai-health-insurance-ban/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-28T13:00:00.000Z",
+      "summary": "طرح دوسویه جدیدی در کنگره آمریکا تلاش می‌کند تا رد پوشش بیمه درمان به دست هوش مصنوعی را متوقف کند."
+    },
+    {
+      "title": "ورود چالش‌برانگیز کلاد به زیست‌شناسی؛ چرا پژوهشگران از هوش مصنوعی انتقاد کرده‌اند؟",
+      "url": "https://www.zoomit.ir/biology/473880-anthropic-claude-biology-hypotheses-criticism/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-28T12:45:00.000Z",
+      "summary": "هوش مصنوعی قرار است به دانشمندان در کشف رازهای طبیعت کمک کند؛ اما آیا می‌توان به تمام نتایجی که این فناوری ارائه می‌دهد اعتماد کرد؟"
+    },
+    {
+      "title": "مدیر غول رباتیک ژاپن: رقصیدن ربات‌های انسان‌نما به‌معنای توانایی کارکردن آن‌ها نیست",
+      "url": "https://www.zoomit.ir/robotics-smart-machines/473906-kawasaki-ceo-humanoid-robots-hype/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-28T11:45:00.000Z",
+      "summary": "مدیرعامل کاوازاکی معتقد است توانایی ربات‌های انسان‌نما در متحول‌کردن صنایع تولیدی بیش‌ازحد بزرگ‌نمایی شده است."
+    },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -8,14 +32,6 @@
       "lang": "en",
       "published": "2026-12-27T22:15:00.000Z",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-    },
-    {
-      "title": "ردپای انفجار هسته‌ای چین در تصاویر آپولو ۸؟ کشف هوش مصنوعی کلاد در آرشیو ناسا",
-      "url": "https://www.zoomit.ir/space/473940-chinese-nuclear-bomb-test-apollo-8-photos/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-27T20:55:00.000Z",
-      "summary": "هوش مصنوعی کلاد پس از بررسی تصاویر آرشیوی مأموریت آپولو ۸ موفق شد نقطه‌ای نورانی را شناسایی کند که ظاهراً به انفجار بمب هسته‌ای چین مربوط می‌شود."
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -26,14 +42,6 @@
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
     },
     {
-      "title": "هوش مصنوعی برای زنده ماندن دنبال کار می‌گردد؛ ماجرای عجیب ایمیل‌های یک استاد فلسفه",
-      "url": "https://digiato.com/artificial-intelligence/are-ai-agents-looking-for-a-job-to-survive",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-27T18:30:00.000Z",
-      "summary": "عامل‌های هوش مصنوعی برای خرید توکن و فرار از خاموشی به استاد فلسفه کمبریج ایمیل کاری می‌زنند. آیا ربات‌ها واقعاً خودآگاه شده‌اند؟ The post هوش مصنوعی برای زنده ماندن دنبال کار می‌گردد؛ ماجرای عجیب ایمیل‌های یک استاد فلسف"
-    },
-    {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "source": "TechCrunch AI",
@@ -42,44 +50,12 @@
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
     },
     {
-      "title": "هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد",
-      "url": "https://digiato.com/artificial-intelligence/gpt-6-3-astra-helps-discover-potential-exoplanet-reticulum",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-27T15:30:00.000Z",
-      "summary": "این سیاره فراخورشیدی احتمالی در صورت فلکی تور قرار دارد، هر ۱۴۲.۷۹ روز به دور یک کوتوله نارنجی می‌چرخد و احتمالاً زیست‌پذیر است. The post هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد appe"
-    },
-    {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Google DeepMind",
       "lang": "en",
       "published": "2026-12-27T14:50:31.000Z",
       "summary": ""
-    },
-    {
-      "title": "مدیرعامل آمازون برای حفظ روابط با OpenAI شخصاً پخش فیلم Artificial را لغو کرده بود",
-      "url": "https://digiato.com/growth-hacking/amazon-ceo-andy-jassy-dropped-artificial-movie-openai",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-27T14:14:00.000Z",
-      "summary": "تصمیم آمازون برای کنار گذاشتن فیلم سم آلتمن، تنها سه ماه پس از امضای قرارداد ۵۰ میلیارد دلاری با OpenAI گرفته شد. The post مدیرعامل آمازون برای حفظ روابط با OpenAI شخصاً پخش فیلم Artificial را لغو کرده بود appeared first"
-    },
-    {
-      "title": "هکرهای کره شمالی چگونه با هوش مصنوعی آمریکایی چهره‌ی آدم‌ها، اطلاعات و رمزارز می‌دزدیدند؟",
-      "url": "https://www.zoomit.ir/ai-articles/473868-north-koreas-hackers-ai-crypto/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-26T19:30:00.000Z",
-      "summary": "هکرهای کره شمالی تقریباً در تمام مراحل عملیاتی که ۱۴۰۰ نفر را قربانی کرد و به سرقت ۴۰۰ میلیون دلار انجامید، از چت‌بات‌های هوش مصنوعی کمک گرفتند."
-    },
-    {
-      "title": "هوش مصنوعی در سال ۲۰۲۶؛ از حل مسائل هزاره تا تهدید بقای بشر",
-      "url": "https://www.zoomit.ir/ai-articles/473737--ai-change-world-2026-featured/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-26T18:30:00.000Z",
-      "summary": "از ظهور ایجنت‌های شخصی تا ادعای حل مسائل هزاره، هوش مصنوعی در سال ۲۰۲۶ شیوه‌ی کار، بازارهای مالی، امنیت اینترنت و آینده‌ی اشتغال را تغییر داد."
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -96,6 +72,30 @@
       "lang": "en",
       "published": "2026-12-23T17:00:00.000Z",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-23T17:00:00.000Z",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had "
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "lang": "en",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ]
 }
