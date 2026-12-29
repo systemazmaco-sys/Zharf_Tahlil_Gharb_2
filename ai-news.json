@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-28T15:01:27.166Z",
+  "updated_at": "2026-12-29T01:21:11.021Z",
   "items": [
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-28T21:27:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-28T20:33:01.000Z",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
+      "title": "API آزمایش خون با هوش مصنوعی: گزارش به JSON - Kantesti",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LeW1NMkZkZFlPLXJxaXdGTDd1LTYtdjNJYmVuei1GWHRLbE9IOHZWMlpCM3FWdnRhS0l4Y2FQWnNKRFFmV25ta1VlcGhzNFAxZXNZUkxoVWwwU3NBbmdEX2VUa1Y?oc=5",
+      "source": "AI Blood Test Analyzer",
+      "lang": "fa",
+      "published": "2026-12-28T18:39:15.000Z",
+      "summary": "API آزمایش خون با هوش مصنوعی: گزارش به JSON Kantesti - AI Blood Test Analyzer"
+    },
+    {
+      "title": "گرگ‌های رباتیک چین با یک مغز مشترک به‌صورت گله‌ای شکار می‌کنند",
+      "url": "https://www.zoomit.ir/robotics-smart-machines/473948-china-robot-wolves-shared-brain/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-28T17:20:00.000Z",
+      "summary": "چین نسل جدیدی از ربات‌های نظامی چهارپا را توسعه داده است که با اشتراک‌گذاری اطلاعات و تصمیم‌گیری جمعی، مانند گله‌ای از گرگ‌ها عمل می‌کنند."
+    },
+    {
+      "title": "پیامد پیشرفت‌های هوش مصنوعی در پزشکی؛ قیمت میمون‌های آزمایشگاهی تا ۴۵ هزار دلار بالا رفت",
+      "url": "https://digiato.com/artificial-intelligence/ai-drug-design-sparks-lab-monkey-shortage-price-spike",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2026-12-28T15:30:00.000Z",
+      "summary": "سرعت بالای طراحی دارو با کمک هوش مصنوعی، یک گلوگاه تازه و غیرمنتظره در تحقیقات پزشکی و تأمین حیوانات آزمایشگاهی ایجاد کرده است. The post پیامد پیشرفت‌های هوش مصنوعی در پزشکی؛ قیمت میمون‌های آزمایشگاهی تا ۴۵ هزار دلار بال"
+    },
+    {
+      "title": "حتی مدیرعامل مایکروسافت هم مطمئن نیست هوش مصنوعی زندگی انسان‌ها را بهتر کند",
+      "url": "https://www.zoomit.ir/ai-articles/473947-satya-nadella-questions-ai-impact/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-28T15:10:00.000Z",
+      "summary": "مدیرعامل مایکروسافت با انتشار یادداشتی از بهبود واقعی کیفیت زندگی مردم به‌واسطه‌ی هوش مصنوعی ابراز تردید کرد."
+    },
     {
       "title": "وقتی هوش مصنوعی برای درمان بیماران تصمیم می‌گیرد؛ کنگره آمریکا به‌دنبال وضع محدودیت است",
       "url": "https://www.zoomit.ir/ai-articles/473908-congress-ai-health-insurance-ban/",
@@ -8,54 +64,6 @@
       "lang": "fa",
       "published": "2026-12-28T13:00:00.000Z",
       "summary": "طرح دوسویه جدیدی در کنگره آمریکا تلاش می‌کند تا رد پوشش بیمه درمان به دست هوش مصنوعی را متوقف کند."
-    },
-    {
-      "title": "ورود چالش‌برانگیز کلاد به زیست‌شناسی؛ چرا پژوهشگران از هوش مصنوعی انتقاد کرده‌اند؟",
-      "url": "https://www.zoomit.ir/biology/473880-anthropic-claude-biology-hypotheses-criticism/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-28T12:45:00.000Z",
-      "summary": "هوش مصنوعی قرار است به دانشمندان در کشف رازهای طبیعت کمک کند؛ اما آیا می‌توان به تمام نتایجی که این فناوری ارائه می‌دهد اعتماد کرد؟"
-    },
-    {
-      "title": "مدیر غول رباتیک ژاپن: رقصیدن ربات‌های انسان‌نما به‌معنای توانایی کارکردن آن‌ها نیست",
-      "url": "https://www.zoomit.ir/robotics-smart-machines/473906-kawasaki-ceo-humanoid-robots-hype/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-28T11:45:00.000Z",
-      "summary": "مدیرعامل کاوازاکی معتقد است توانایی ربات‌های انسان‌نما در متحول‌کردن صنایع تولیدی بیش‌ازحد بزرگ‌نمایی شده است."
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-27T22:15:00.000Z",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-27T19:32:22.000Z",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-27T17:00:00.000Z",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind",
-      "lang": "en",
-      "published": "2026-12-27T14:50:31.000Z",
-      "summary": ""
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -88,14 +96,6 @@
       "lang": "en",
       "published": "2026-12-23T00:00:00.000Z",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "lang": "en",
-      "published": "2026-12-23T00:00:00.000Z",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ]
 }
