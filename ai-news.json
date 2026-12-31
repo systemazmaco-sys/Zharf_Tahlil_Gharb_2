@@ -1,29 +1,61 @@
 {
-  "updated_at": "2026-12-31T13:37:57.687Z",
+  "updated_at": "2026-12-31T22:55:32.866Z",
   "items": [
     {
-      "title": "ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید]",
-      "url": "https://digiato.com/robotics/xiaomi-robotics-2-foundation-model-unveiled",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-31T11:30:00.000Z",
-      "summary": "این مدل می‌تواند وظایف جدید را بدون نیاز به آموزش دوباره در محیط‌های واقعی و ناآشنا انجام دهد. The post ربات‌های شیائومی با مدل هوش مصنوعی جدید در ۲۰ ساعت ۳۲۹۴ جعبه تا کردند [تماشا کنید] appeared first on دیجیاتو."
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-31T19:27:58.000Z",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
     },
     {
-      "title": "آنتروپیک به اتهام استفاده از ابزار جاسوسی با شکایت کاربران Claude مواجه شد",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-class-action-lawsuit-claude-desktop-scan",
+      "title": "آیا وقتی هوش مصنوعی مسائل دشوار ریاضی را حل می‌کند، انسان می‌تواند پاسخ‌ها بفهمد؟",
+      "url": "https://digiato.com/artificial-intelligence/ai-mathematical-proofs-human-understanding",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-31T10:24:28.000Z",
-      "summary": "مشترکین Claude آنتروپیک را متهم کردند که از طریق به‌روزرسانی‌های عادی دسکتاپ، برنامه‌ای پنهانی برای بررسی دستگاه کاربران توزیع کرده است. The post آنتروپیک به اتهام استفاده از ابزار جاسوسی با شکایت کاربران Claude مواجه شد"
+      "published": "2026-12-31T18:30:00.000Z",
+      "summary": "هوش مصنوعی در سال ۲۰۲۶ مدعی حل چند مسئله دشوار ریاضی شده است؛ اما آیا تولید و تأیید اثبات‌ها به معنای درک ریاضیات است؟ The post آیا وقتی هوش مصنوعی مسائل دشوار ریاضی را حل می‌کند، انسان می‌تواند پاسخ‌ها بفهمد؟ appeared f"
     },
     {
-      "title": "هشدار ادوارد اسنودن: هوش مصنوعی می‌تواند نظارت بر همه انسان‌ها را ممکن کند",
-      "url": "https://digiato.com/artificial-intelligence/snowden-ai-mass-surveillance-warning",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2026-12-31T18:30:00.000Z",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "title": "دنیا درگیر هوش مصنوعی و ما درگیر گوجه! | اون‌ساید",
+      "url": "https://digiato.com/oon-side/oon-side-episode-28",
       "source": "دیجیاتو",
       "lang": "fa",
-      "published": "2026-12-31T10:22:21.000Z",
-      "summary": "در این مطلب نکات مهم گفتگوی ادوارد اسنودن با جک دورسی را بخوانید. The post هشدار ادوارد اسنودن: هوش مصنوعی می‌تواند نظارت بر همه انسان‌ها را ممکن کند appeared first on دیجیاتو."
+      "published": "2026-12-31T17:30:00.000Z",
+      "summary": "چرا چیزهای ساده مانند گوجه فرنگی در این کشور باید به یک بحران ملی تبدیل شود درصورتی‌که دنیا درگیر هوش مصنوعی‌ست؟ The post دنیا درگیر هوش مصنوعی و ما درگیر گوجه! | اون‌ساید appeared first on دیجیاتو."
+    },
+    {
+      "title": "هوش مصنوعی با یک عکس از چهره، خطر مرگتان در ۳۰ روز آینده را پیش‌بینی می‌کند",
+      "url": "https://www.zoomit.ir/health-medical/474197-ai-face-photo-predicts-mortality-risk/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-31T16:50:00.000Z",
+      "summary": "پژوهش جدید محققان دانشگاه کپنهاگ نشان می‌دهد هوش مصنوعی با تحلیل تصاویر ساده از صورت بیماران می‌تواند خطر مرگ آن‌ها را ارزیابی کند."
+    },
+    {
+      "title": "هوش مصنوعی را مسئول جنگ کردند؛ در ۹۵ درصد سناریوها به حمله هسته‌ای تهدید کرد",
+      "url": "https://www.zoomit.ir/ai-articles/474181-ai-models-nuclear-war-simulation-study/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-31T16:50:00.000Z",
+      "summary": "پژوهشگران سه مدل شناخته‌شده‌ی هوش مصنوعی را در نقش رهبران قدرت‌های هسته‌ای قرار دادند؛ نتیجه‌ی آزمایش نگران‌کننده بود."
+    },
+    {
+      "title": "هوش مصنوعی «گراک ۵» ایلان ماسک با ادعایی شگفت‌انگیز در دسترس کاربران منتخب قرار گرفت",
+      "url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-31T14:14:24.000Z",
+      "summary": "ایلان ماسک از عرضه‌ی آزمایشی گراک ۵ خبر داد و مدعی شد که این مدل هوش مصنوعی در برخی از آزمون‌های مهندسی، تمام رقبایش را شکست داده است."
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -32,46 +64,6 @@
       "lang": "en",
       "published": "2026-12-30T15:27:00.000Z",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-    },
-    {
-      "title": "تپسی‌فود امکان سفارش و پرداخت غذا از طریق ChatGPT را فراهم کرد",
-      "url": "https://www.zoomit.ir/iran-news/474143--tepsifood-order-payment-through-chatgpt-befd9680-2df8-4d0a-9528-9c1c33662571-chatgpt-conversational-commerce-agentic-commerce-chatgpt-apps-chatgpt-10-blocks-/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-30T15:11:59.000Z",
-      "summary": "تپسی‌فود با اتصال به ChatGPT امکان جست‌وجو، انتخاب، ثبت سفارش، پرداخت و پیگیری سفارش غذا را از طریق گفت‌وگو با هوش مصنوعی فراهم کرد."
-    },
-    {
-      "title": "کشف چهار ابزار مخرب هوش مصنوعی؛ هک صرافی بیت‌گت تکذیب شد",
-      "url": "https://www.zoomit.ir/ai-articles/474029-bitget-wallet-denies-breach-fake-ai/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-30T10:15:00.000Z",
-      "summary": "کیف پول بیت‌گت با انتشار بیانیه‌ای، هرگونه نفوذ به زیرساخت‌ها یا وقوع حمله به زنجیره‌ی تأمین را رد کرد."
-    },
-    {
-      "title": "مایکروسافت: هوش مصنوعی‌ای که برای خودش پول درمی‌آورد، باید ممنوع شود",
-      "url": "https://www.zoomit.ir/ai-articles/474093-microsoft-ai-ceo-ban-agents/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-30T06:40:00.000Z",
-      "summary": "مدیرعامل هوش مصنوعی مایکروسافت هشدار داد عامل‌های هوشمندی که توانایی کسب درآمد مستقل و پرداخت هزینه‌های پردازشی خود را دارند باید فورا ممنوع شوند."
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-30T00:02:26.000Z",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-29T23:23:56.000Z",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
     },
     {
       "title": "API آزمایش خون با هوش مصنوعی: گزارش به JSON - Kantesti",
@@ -96,6 +88,14 @@
       "lang": "en",
       "published": "2026-12-24T10:00:00.000Z",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-23T17:00:00.000Z",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
     }
   ]
 }
