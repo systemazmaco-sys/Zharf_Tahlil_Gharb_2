@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T22:55:32.866Z",
+  "updated_at": "2027-01-01T04:30:32.527Z",
   "items": [
+    {
+      "title": "آمریکا الگوریتم‌های رمزنگاری در معرض تهدید هوش مصنوعی را معرفی کرد",
+      "url": "https://www.zoomit.ir/ai-articles/474162-us-agencies-warn-cryptography-risks/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2026-12-31T23:15:00.000Z",
+      "summary": "پنج آژانس امنیتی آمریکا از آسیب‌پذیری چند الگوریتم رمزنگاری در برابر پیشرفت‌های هوش مصنوعی پرده برداشتند."
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -48,14 +56,6 @@
       "lang": "fa",
       "published": "2026-12-31T16:50:00.000Z",
       "summary": "پژوهشگران سه مدل شناخته‌شده‌ی هوش مصنوعی را در نقش رهبران قدرت‌های هسته‌ای قرار دادند؛ نتیجه‌ی آزمایش نگران‌کننده بود."
-    },
-    {
-      "title": "هوش مصنوعی «گراک ۵» ایلان ماسک با ادعایی شگفت‌انگیز در دسترس کاربران منتخب قرار گرفت",
-      "url": "https://www.zoomit.ir/ai-articles/474194-elon-musk-grok-5-beta-release-/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-31T14:14:24.000Z",
-      "summary": "ایلان ماسک از عرضه‌ی آزمایشی گراک ۵ خبر داد و مدعی شد که این مدل هوش مصنوعی در برخی از آزمون‌های مهندسی، تمام رقبایش را شکست داده است."
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
