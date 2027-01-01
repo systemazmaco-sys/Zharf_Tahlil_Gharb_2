@@ -1,13 +1,45 @@
 {
-  "updated_at": "2027-01-01T04:30:32.527Z",
+  "updated_at": "2027-01-01T22:58:53.098Z",
   "items": [
     {
-      "title": "آمریکا الگوریتم‌های رمزنگاری در معرض تهدید هوش مصنوعی را معرفی کرد",
-      "url": "https://www.zoomit.ir/ai-articles/474162-us-agencies-warn-cryptography-risks/",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published": "2027-01-01T18:00:00.000Z",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+    },
+    {
+      "title": "هوش مصنوعی هزاران پژوهش علمی مشکوک را رسوا کرد، مقالات پزشکی در صدر فهرست‌اند",
+      "url": "https://www.zoomit.ir/ai-articles/474205-ai-scientific-papers-fraud-featured/",
       "source": "زومیت",
       "lang": "fa",
-      "published": "2026-12-31T23:15:00.000Z",
-      "summary": "پنج آژانس امنیتی آمریکا از آسیب‌پذیری چند الگوریتم رمزنگاری در برابر پیشرفت‌های هوش مصنوعی پرده برداشتند."
+      "published": "2027-01-01T17:30:00.000Z",
+      "summary": "ابزارهای هوش مصنوعی با بررسی بیش از یک میلیون پژوهش، ردپای داده‌های ساختگی و تصاویر مشکوک را در هزاران مقاله‌ی معتبر علمی کشف کردند."
+    },
+    {
+      "title": "چرا نباید در شرایط اورژانسی به مشاوره پزشکی هوش مصنوعی اعتماد کرد؟",
+      "url": "https://www.zoomit.ir/health-medical/474238-ai-chatbots-fail-medical-advice/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2027-01-01T14:00:00.000Z",
+      "summary": "پژوهشی تازه نشان می‌دهد که چت‌بات‌های هوش مصنوعی ممکن است با اصرار کاربران بر نادیده گرفتن توصیه‌های پزشکی، به‌تدریج پاسخ‌های خطرناکی ارائه کنند."
+    },
+    {
+      "title": "ایلان ماسک: گراک ۵ هیچ محدودیتی برای کمک به توسعه هوش مصنوعی رقبا ندارد",
+      "url": "https://digiato.com/artificial-intelligence/spacex-wont-limit-new-grok-model-in-rival-ai-research",
+      "source": "دیجیاتو",
+      "lang": "fa",
+      "published": "2027-01-01T13:34:57.000Z",
+      "summary": "اختلاف بر سر استفاده از خروجی مدل‌های هوش مصنوعی برای آموزش مدل‌های دیگر به یکی از بحث‌های جدی صنعت تبدیل شده است. The post ایلان ماسک: گراک ۵ هیچ محدودیتی برای کمک به توسعه هوش مصنوعی رقبا ندارد appeared first on دیجیات"
+    },
+    {
+      "title": "بخشنامه استفاده از هوش مصنوعی در دانشگاه‌ها این ترم هم پابرجاست؟",
+      "url": "https://www.zoomit.ir/iran-news/474236-azad-university-ai-phd-exams/",
+      "source": "زومیت",
+      "lang": "fa",
+      "published": "2027-01-01T10:30:00.000Z",
+      "summary": "رئیس دانشگاه آزاد با تاکید بر پابرجا بودن بخشنامه‌ی هوش مصنوعی برای دوره‌ی دکتری اعلام کرد اختیار مجاز یا ممنوع کردن آن همچنان با استادان است."
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -18,52 +50,12 @@
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
     },
     {
-      "title": "آیا وقتی هوش مصنوعی مسائل دشوار ریاضی را حل می‌کند، انسان می‌تواند پاسخ‌ها بفهمد؟",
-      "url": "https://digiato.com/artificial-intelligence/ai-mathematical-proofs-human-understanding",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-31T18:30:00.000Z",
-      "summary": "هوش مصنوعی در سال ۲۰۲۶ مدعی حل چند مسئله دشوار ریاضی شده است؛ اما آیا تولید و تأیید اثبات‌ها به معنای درک ریاضیات است؟ The post آیا وقتی هوش مصنوعی مسائل دشوار ریاضی را حل می‌کند، انسان می‌تواند پاسخ‌ها بفهمد؟ appeared f"
-    },
-    {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-31T18:30:00.000Z",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-    },
-    {
-      "title": "دنیا درگیر هوش مصنوعی و ما درگیر گوجه! | اون‌ساید",
-      "url": "https://digiato.com/oon-side/oon-side-episode-28",
-      "source": "دیجیاتو",
-      "lang": "fa",
-      "published": "2026-12-31T17:30:00.000Z",
-      "summary": "چرا چیزهای ساده مانند گوجه فرنگی در این کشور باید به یک بحران ملی تبدیل شود درصورتی‌که دنیا درگیر هوش مصنوعی‌ست؟ The post دنیا درگیر هوش مصنوعی و ما درگیر گوجه! | اون‌ساید appeared first on دیجیاتو."
-    },
-    {
-      "title": "هوش مصنوعی با یک عکس از چهره، خطر مرگتان در ۳۰ روز آینده را پیش‌بینی می‌کند",
-      "url": "https://www.zoomit.ir/health-medical/474197-ai-face-photo-predicts-mortality-risk/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-31T16:50:00.000Z",
-      "summary": "پژوهش جدید محققان دانشگاه کپنهاگ نشان می‌دهد هوش مصنوعی با تحلیل تصاویر ساده از صورت بیماران می‌تواند خطر مرگ آن‌ها را ارزیابی کند."
-    },
-    {
-      "title": "هوش مصنوعی را مسئول جنگ کردند؛ در ۹۵ درصد سناریوها به حمله هسته‌ای تهدید کرد",
-      "url": "https://www.zoomit.ir/ai-articles/474181-ai-models-nuclear-war-simulation-study/",
-      "source": "زومیت",
-      "lang": "fa",
-      "published": "2026-12-31T16:50:00.000Z",
-      "summary": "پژوهشگران سه مدل شناخته‌شده‌ی هوش مصنوعی را در نقش رهبران قدرت‌های هسته‌ای قرار دادند؛ نتیجه‌ی آزمایش نگران‌کننده بود."
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-30T15:27:00.000Z",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
     },
     {
       "title": "API آزمایش خون با هوش مصنوعی: گزارش به JSON - Kantesti",
@@ -96,6 +88,14 @@
       "lang": "en",
       "published": "2026-12-23T17:00:00.000Z",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "published": "2026-12-23T17:00:00.000Z",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had "
     }
   ]
 }
